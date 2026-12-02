@@ -128,3 +128,8 @@ details.script li{margin:6px 0}
   .sc,.sc *{animation:none!important;transition:none!important}
   .sc .a-out{opacity:0}
 }
+
+/* ===== 病院でつながる ===== */
+.cards.two{grid-template-columns:repeat(2,1fr)}
+.sengen.face{margin-top:22px;border-left-color:var(--midori)}
+@media(max-width:760px){.cards.two{grid-template-columns:1fr}}
