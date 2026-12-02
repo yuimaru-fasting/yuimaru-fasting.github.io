@@ -10,6 +10,11 @@
   const startBtn = $("movie-start"), playBtn = $("movie-play"), voiceBtn = $("movie-voice");
   const chaps = $("movie-chaps");
   const canSpeak = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+  // 英語ページ（<html lang="en">）では英語の表示と読み上げにする
+  const EN = document.documentElement.lang === "en";
+  const L = EN
+    ? { play: "▶ Play", pause: "❚❚ Pause", again: "↺ Watch again", voice: "Voice guide: ", on: "on", off: "off", lang: "en-US" }
+    : { play: "▶ 再生", pause: "❚❚ 一時停止", again: "↺ もう一度見る", voice: "音声ガイド：", on: "オン", off: "オフ", lang: "ja-JP" };
 
   let idx = 0, elapsed = 0, playing = false, last = null, voice = false, speaking = false, ended = false;
 
@@ -43,10 +48,10 @@
   function speak() {
     if (!canSpeak) return;
     speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(data[idx].cap.replace(/DX/g, "ディーエックス"));
-    u.lang = "ja-JP";
+    const u = new SpeechSynthesisUtterance(EN ? data[idx].cap : data[idx].cap.replace(/DX/g, "ディーエックス"));
+    u.lang = L.lang;
     u.rate = 0.95;
-    const jp = speechSynthesis.getVoices().find(v => /^ja/i.test(v.lang));
+    const jp = speechSynthesis.getVoices().find(v => v.lang.replace("_", "-").toLowerCase().startsWith(L.lang.slice(0, 2)));
     if (jp) u.voice = jp;
     speaking = true;
     u.onend = u.onerror = () => { speaking = false; };
@@ -69,7 +74,7 @@
     // 読み上げ中は、言い終わるまで次の場面へ進まない（念のため最大12秒まで）
     if (elapsed >= d && (!speaking || elapsed >= d + 12)) {
       if (idx < data.length - 1) show(idx + 1);
-      else { elapsed = d; ended = true; pause(); playBtn.textContent = "↺ もう一度見る"; }
+      else { elapsed = d; ended = true; pause(); playBtn.textContent = L.again; }
     }
     drawBar();
     if (playing) requestAnimationFrame(tick);
@@ -80,14 +85,14 @@
     startBtn.hidden = true;
     playing = true; last = null;
     box.classList.remove("paused");
-    playBtn.textContent = "❚❚ 一時停止";
+    playBtn.textContent = L.pause;
     if (voice) speak();
     requestAnimationFrame(tick);
   }
   function pause() {
     playing = false;
     box.classList.add("paused");
-    if (!ended) playBtn.textContent = "▶ 再生";
+    if (!ended) playBtn.textContent = L.play;
     hush();
   }
 
@@ -100,7 +105,7 @@
   voiceBtn.addEventListener("click", () => {
     voice = !voice;
     voiceBtn.setAttribute("aria-pressed", String(voice));
-    voiceBtn.textContent = "音声ガイド：" + (voice ? "オン" : "オフ");
+    voiceBtn.textContent = L.voice + (voice ? L.on : L.off);
     if (voice && playing) speak(); else hush();
   });
 

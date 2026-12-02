@@ -237,6 +237,18 @@
   .omoi-item small{font-size:12.5px;line-height:1.6;color:var(--hai)}
   .omoi-link{text-align:center;margin-top:24px}
   .omoi-link a{font-weight:700}
+  .dx-link{display:flex;align-items:center;gap:18px;max-width:640px;margin:28px auto 0;background:#fff;border-radius:16px;padding:18px 22px;text-decoration:none;color:var(--umi-deep);border-left:6px solid var(--sango);box-shadow:0 6px 18px rgba(90,60,0,.12);transition:transform .2s}
+  .dx-link:hover{transform:translateY(-3px)}
+  .dx-link .ic{position:relative;flex-shrink:0;display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--sora);color:var(--kusa)}
+  .dx-link .ic svg{width:38px;height:38px}
+  .dx-link .ic .play{position:absolute;right:-4px;bottom:-4px;width:28px;height:28px;border-radius:50%;background:var(--sango);display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
+  .dx-link .ic .play svg{width:12px;height:12px;margin-left:2px}
+  .dx-link .tx{flex:1;display:flex;flex-direction:column;gap:2px;line-height:1.6}
+  .dx-link .tx em{font-style:normal;font-size:12px;font-weight:700;color:var(--sango);letter-spacing:.06em}
+  .dx-link .tx b{font-size:19px}
+  .dx-link .tx small{font-size:13px;color:var(--hai)}
+  .dx-link .go{flex-shrink:0;font-size:22px;font-weight:900;color:var(--sango)}
+  @media(max-width:520px){.dx-link{gap:14px;padding:16px}.dx-link .ic{width:60px;height:60px}.dx-link .ic svg{width:32px;height:32px}.dx-link .tx b{font-size:17px}.dx-link .go{display:none}}
 
 
   /* プラン比較 */
@@ -582,6 +594,7 @@
       <li><a href="#cost">Obesity &amp; Medical Costs</a></li>
       <li><a href="#course">Prevention Program</a></li>
       <li><a href="philosophy-en.html">My Philosophy</a></li>
+      <li><a href="dx-hospital-en.html">The Ideal DX Hospital</a></li>
       <li><a href="#ichibun">In 1 Minute</a></li>
       <li><a href="#ippo">Start Tonight</a></li>
       <li><a href="#about">What Is Fasting?</a></li>
@@ -687,6 +700,11 @@
       <a class="omoi-item" href="philosophy-en.html#message"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.6A7.5 7.5 0 1 1 20 12z"/><path d="M9 11h6M9 14h4"/></svg></span><b>A Message from the Founder</b><small>From pharmacist SHOKO</small></a>
     </div>
     <p class="omoi-link"><a href="philosophy-en.html">Read my full philosophy →</a></p>
+    <a class="dx-link" href="dx-hospital-en.html">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-4 8 4v13"/><path d="M2 21h20M12 8.5v5M9.5 11h5M10 21v-4h4v4"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
+      <span class="tx"><em>With an image movie</em><b>A Pharmacist's Vision: The Ideal DX Hospital</b><small>No waiting · Careful talk · Safety first · Compassion</small></span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
   </div>
 </section>
 
@@ -1410,7 +1428,7 @@ setTimeout(() => document.getElementById("pFill").style.width = rate + "%", 200)
 (function(){
   if (!window.matchMedia || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   document.documentElement.classList.add("js-anim");
-  const sel = ".sec-head,.sub-head,.card,.step,.ippo,.faq details,.herb-card,.cost-stat,.cost-msg,.profile,.sengen,.alert,.note-card,.course-cycle,.omoi-item";
+  const sel = ".sec-head,.sub-head,.card,.step,.ippo,.faq details,.herb-card,.cost-stat,.cost-msg,.profile,.sengen,.alert,.note-card,.course-cycle,.omoi-item,.dx-link";
   const els = document.querySelectorAll(sel);
   els.forEach(el => {
     el.classList.add("reveal");
