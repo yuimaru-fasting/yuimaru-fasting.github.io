@@ -1,11 +1,14 @@
-// 理想のDX病院ページ：イメージ動画（SVGの場面を順番に再生する）
+// 理想のDX病院ページ・GLP-1のページ：解説動画（SVGの場面を順番に再生する）
+// 1ページに動画が2つ以上あるときは、id の後ろに同じ語尾をつける（例：movie-box-alli, movie-cap-alli）
 (function () {
-  const box = document.getElementById("movie-box");
-  if (!box) return;
+  const players = [];
+  document.querySelectorAll('.movie[id^="movie-box"]').forEach(box => setup(box, box.id.slice("movie-box".length)));
+
+  function setup(box, sfx) {
   const scenes = Array.from(box.querySelectorAll(".sc"));
   const data = scenes.map(s => ({ title: s.dataset.title, cap: s.dataset.cap, dur: parseFloat(s.dataset.dur) || 8 }));
   const total = data.reduce((a, d) => a + d.dur, 0);
-  const $ = id => document.getElementById(id);
+  const $ = id => document.getElementById(id + sfx);
   const cap = $("movie-cap"), label = $("movie-label"), bar = $("movie-bar");
   const startBtn = $("movie-start"), playBtn = $("movie-play"), voiceBtn = $("movie-voice");
   const chaps = $("movie-chaps");
@@ -81,6 +84,7 @@
   }
 
   function play() {
+    players.forEach(p => { if (p !== self) p.pause(); }); // ほかの動画は止める
     if (ended) show(0);
     startBtn.hidden = true;
     playing = true; last = null;
@@ -90,6 +94,7 @@
     requestAnimationFrame(tick);
   }
   function pause() {
+    if (!playing) return;
     playing = false;
     box.classList.add("paused");
     if (!ended) playBtn.textContent = L.play;
@@ -117,5 +122,8 @@
   }
   document.addEventListener("visibilitychange", () => { if (document.hidden && playing) pause(); });
 
+  const self = { pause };
+  players.push(self);
   show(0);
+  }
 })();
