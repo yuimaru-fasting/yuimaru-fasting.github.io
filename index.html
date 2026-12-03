@@ -38,7 +38,7 @@
     --kusa:#3f8f5a;     /* 薬草の緑 */
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  html{scroll-behavior:smooth;scroll-padding-top:100px}
   body{font-family:"Zen Maru Gothic",sans-serif;color:var(--sumi);background:var(--ki);line-height:1.9;font-size:16px}
   h1,h2,h3,.mincho{font-family:"Zen Maru Gothic",sans-serif}
   a{color:var(--umi)}
@@ -584,37 +584,6 @@
   .ichibun .more{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 14px}
   .ichibun .more a{font-weight:700;font-size:14px;color:var(--aka);text-decoration:none;border-bottom:2px solid var(--kiiro)}
   .ichibun .cards{margin-top:10px}
-
-  /* もくじ（アイコンで開く） */
-  .menu-sec{padding:56px 0 64px}
-  .menu-sec .sec-head{margin-bottom:26px}
-  .menu-group{margin-top:18px}
-  .menu-group h3{font-size:14px;color:#4a3d0c;letter-spacing:.12em;margin:0 0 10px 4px}
-  .menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:12px}
-  .tile{display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff;border-radius:14px;padding:16px 10px 14px;text-align:center;text-decoration:none;color:var(--umi-deep);box-shadow:0 4px 14px rgba(90,60,0,.08);transition:transform .2s,box-shadow .2s,background .2s;position:relative}
-  .tile:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(90,60,0,.14)}
-  .tile .ic{width:50px;height:50px;border-radius:50%;background:#e3f3ea;color:var(--kusa);display:flex;align-items:center;justify-content:center}
-  .tile .ic svg{width:26px;height:26px}
-  .tile b{font-size:14.5px;line-height:1.4}
-  .tile small{font-size:12px;color:var(--hai);line-height:1.3}
-  .tile.ext::after{content:"↗";position:absolute;top:8px;right:11px;font-size:13px;color:var(--hai)}
-  .tile.is-open{background:var(--umi-deep);color:#fff}
-  .tile.is-open .ic{background:var(--kiiro);color:var(--umi-deep)}
-  .tile.is-open small{color:#d8e6ec}
-  @media(max-width:600px){
-    .menu-grid{grid-template-columns:repeat(3,1fr);gap:8px}
-    .tile{padding:12px 4px 10px;gap:4px}
-    .tile .ic{width:42px;height:42px}.tile .ic svg{width:22px;height:22px}
-    .tile b{font-size:12.5px}.tile small{display:none}
-  }
-  .js-fold section.fold:not(.is-open){display:none}
-  .fold-bar{display:flex;justify-content:flex-end;margin:-50px 0 10px}
-  .fold-btn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:14px;font-weight:700;color:var(--umi-deep);background:#fff;border:2px solid var(--umi-deep);border-radius:999px;padding:6px 16px;cursor:pointer;text-decoration:none}
-  .fold-btn:hover{background:var(--umi-deep);color:#fff}
-  .fold-end{text-align:center;margin-top:36px}
-  .fab-menu{position:fixed;right:16px;bottom:18px;z-index:9;display:flex;align-items:center;gap:6px;background:var(--umi-deep);color:#fff;font-weight:700;font-size:14px;text-decoration:none;border-radius:999px;padding:11px 18px;box-shadow:0 6px 18px rgba(0,0,0,.2);opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s}
-  .fab-menu.show{opacity:1;pointer-events:auto;transform:none}
-  .fab-menu svg{width:18px;height:18px}
 </style>
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 </head>
@@ -632,6 +601,28 @@
       <a href="#course" class="nav-cta">予防プログラム</a>
     </div>
   </div>
+  <div class="nav-menu">
+    <ul>
+      <li><a href="#cost">沖縄の肥満と医療費</a></li>
+      <li><a href="#course">予防プログラム</a></li>
+      <li><a href="#ichibun">1分でわかる</a></li>
+      <li><a href="#ippo">まずは今夜から</a></li>
+      <li><a href="#about">ファスティングとは・やり方</a></li>
+      <li><a href="#history">断食の歴史</a></li>
+      <li><a href="#faq">よくある質問</a></li>
+      <li><a href="#research">研究のいま</a></li>
+      <li><a href="manabi.html">中高生向け：教科と薬学</a></li>
+      <li><a href="dx-hospital.html">理想のDX病院</a></li>
+      <li><a href="glp1.html">マンジャロ・GLP-1とアライ</a></li>
+      <li><a href="#herb">果実図鑑</a></li>
+      <li><a href="#herb-effect">断食と果実</a></li>
+      <li><a href="#story">痛みと体重</a></li>
+      <li><a href="#note">note記事</a></li>
+      <li><a href="#profile">プロフィール</a></li>
+      <li><a href="philosophy.html">私の想い</a></li>
+      <li><a href="#kiroku">体重の記録</a></li>
+    </ul>
+  </div>
 </nav>
 
 <header class="hero" id="top">
@@ -643,6 +634,9 @@
     <div class="hero-actions">
       <a href="#cost" class="btn btn-main">沖縄の肥満と医療費を知る</a>
       <a href="#course" class="btn btn-sub">予防プログラムを見る</a>
+      <a href="#ippo" class="hero-link">まずは今夜から、12時間 →</a>
+      <a href="#ichibun" class="hero-link">1分でわかるファスティング →</a>
+      <a href="#herb-effect" class="hero-link">断食中に果実を取り入れる効果 →</a>
     </div>
    </div>
     <img class="hero-photo" src="profile.jpg" alt="薬剤師 SHOKO の写真">
@@ -655,55 +649,8 @@
 
 <div class="minsa"></div>
 
-<!-- もくじ -->
-<section id="menu" class="menu-sec bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">MENU</span>
-      <h2>知りたいところを、ひらいてみる</h2>
-      <p>アイコンをタップすると、くわしい内容が開きます</p>
-    </div>
-    <div class="menu-group">
-      <h3>知る</h3>
-      <div class="menu-grid">
-        <a class="tile" href="#cost" data-open="cost"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M7 16v-5M12 16V7M17 16v-9"/></svg></span><b>沖縄の肥満と医療費</b><small>数字で見るいま</small></a>
-        <a class="tile" href="#ichibun" data-open="ichibun"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2.5h4"/></svg></span><b>1分でわかる</b><small>まずはここから</small></a>
-        <a class="tile" href="#about" data-open="about"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C5 10 10 5 20 4c0 10-5 15-14 15"/><path d="M5 19l8-8"/></svg></span><b>ファスティングとは・やり方</b><small>3日間と回復期</small></a>
-        <a class="tile" href="#history" data-open="history"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 21h12M8 3v3l4 6 4-6V3M8 21v-3l4-6 4 6v3"/></svg></span><b>断食の歴史</b><small>世界と沖縄</small></a>
-        <a class="tile" href="#research" data-open="research"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7.5 15h9"/></svg></span><b>研究のいま</b><small>論文から</small></a>
-        <a class="tile" href="#faq" data-open="faq"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.5 7.2L4 20l1-4.2A8 8 0 1 1 20 12z"/><path d="M9.8 9.5a2.3 2.3 0 1 1 3.2 2.1c-.6.3-1 .8-1 1.4M12 16h.01"/></svg></span><b>よくある質問</b><small>不安なこと</small></a>
-      </div>
-    </div>
-    <div class="menu-group">
-      <h3>はじめる</h3>
-      <div class="menu-grid">
-        <a class="tile" href="#ippo" data-open="ippo"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span><b>まずは今夜から</b><small>12時間だけ</small></a>
-        <a class="tile" href="#course" data-open="course"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2c3 .1 5.5 2.4 5.5 5.8"/></svg></span><b>予防プログラム</b><small>薬剤師が伴走</small></a>
-        <a class="tile" href="#herb" data-open="herb"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14" r="7"/><path d="M12 7c0-2 1-3.5 3-4M12 7C10.5 5.5 8.5 5 7 5.5c.5 2 2.5 2.5 5 1.5"/></svg></span><b>果実図鑑</b><small>断食と果実</small></a>
-      </div>
-    </div>
-    <div class="menu-group">
-      <h3>わたしのこと</h3>
-      <div class="menu-grid">
-        <a class="tile" href="#profile" data-open="profile"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span><b>プロフィール</b><small>体重の記録</small></a>
-        <a class="tile" href="#story" data-open="story"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4" width="17" height="16" rx="3"/><path d="M8 10a5 5 0 0 1 8 0M12 10l1.8-2.2"/></svg></span><b>痛みと体重</b><small>わたしの体験</small></a>
-        <a class="tile" href="#omoi" data-open="omoi"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><b>私の想い</b><small>理念と約束</small></a>
-        <a class="tile" href="#note" data-open="note"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></span><b>note記事</b><small>最新の記事</small></a>
-      </div>
-    </div>
-    <div class="menu-group">
-      <h3>ほかのページ</h3>
-      <div class="menu-grid">
-        <a class="tile ext" href="manabi.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/></svg></span><b>中高生向け</b><small>教科と薬学</small></a>
-        <a class="tile ext" href="dx-hospital.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-4 8 4v13"/><path d="M2 21h20M12 8.5v5M9.5 11h5M10 21v-4h4v4"/></svg></span><b>理想のDX病院</b><small>動画つき</small></a>
-        <a class="tile ext" href="glp1.html"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 3.5a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7-7z"/><path d="M7 7l7 7"/></svg></span><b>GLP-1とアライ</b><small>お薬の話</small></a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- 肥満改善と医療費削減 -->
-<section id="cost" class="fold bg-midori">
+<section id="cost" class="bg-midori">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">WHY OKINAWA</span>
@@ -752,7 +699,7 @@
 </section>
 
 <!-- 1分でわかるファスティング -->
-<section id="ichibun" class="fold ichibun bg-ki">
+<section id="ichibun" class="ichibun bg-ki">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">IN 1 MINUTE</span>
@@ -783,7 +730,7 @@
 </section>
 
 <!-- まずは今夜から＋島の断食ごよみ -->
-<section id="ippo" class="fold goyomi bg-ki">
+<section id="ippo" class="goyomi bg-ki">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">FIRST STEP</span>
@@ -838,7 +785,7 @@
 </section>
 
 <!-- ファスティングとは・やり方 -->
-<section id="about" class="fold bg-midori">
+<section id="about" class="bg-midori">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">ABOUT &amp; HOW TO</span>
@@ -894,7 +841,7 @@
 </section>
 
 <!-- 断食の歴史 -->
-<section id="history" class="fold bg-ki">
+<section id="history" class="bg-ki">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">HISTORY</span>
@@ -929,7 +876,7 @@
 </section>
 
 <!-- よくある質問 -->
-<section id="faq" class="fold bg-ki">
+<section id="faq" class="bg-ki">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">Q&amp;A</span>
@@ -971,7 +918,7 @@
 </section>
 
 <!-- 研究 -->
-<section id="research" class="fold research bg-shiro">
+<section id="research" class="research bg-shiro">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">RESEARCH</span>
@@ -1008,7 +955,7 @@
 </section>
 
 <!-- ぬちぐすい果実（キャラクター図鑑） -->
-<section id="herb" class="fold herb bg-ki">
+<section id="herb" class="herb bg-ki">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">NUCHIGUSUI FRUITS</span>
@@ -1129,7 +1076,7 @@
 </section>
 
 <!-- 体重と体の痛み（根拠＋わたしの体験） -->
-<section id="story" class="fold bg-aka">
+<section id="story" class="bg-aka">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">BODY &amp; PAIN</span>
@@ -1171,7 +1118,7 @@
 </section>
 
 <!-- noteの記事（notes.json から自動で表示） -->
-<section id="note" class="fold bg-ki">
+<section id="note" class="bg-ki">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">NOTE</span>
@@ -1186,7 +1133,7 @@
 </section>
 
 <!-- 生活習慣病予防プログラム -->
-<section id="course" class="fold bg-midori">
+<section id="course" class="bg-midori">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">PREVENTION PROGRAM</span>
@@ -1227,7 +1174,7 @@
 <div class="minsa"></div>
 
 <!-- プロフィール -->
-<section id="profile" class="fold bg-ki">
+<section id="profile" class="bg-ki">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">PROFILE</span>
@@ -1286,7 +1233,7 @@
 </section>
 
 <!-- 私の想い（理念ページへの入口） -->
-<section id="omoi" class="fold bg-ki">
+<section id="omoi" class="bg-ki">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">OUR PHILOSOPHY</span>
@@ -1312,8 +1259,6 @@
     </a>
   </div>
 </section>
-
-<a href="#menu" class="fab-menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>もくじ</a>
 
 <footer>
   <div class="wrap">
@@ -1420,67 +1365,21 @@ setTimeout(() => document.getElementById("pFill").style.width = rate + "%", 200)
   svg.innerHTML = s;
 })();
 
-/* もくじ：アイコンでコーナーを開く（ひとつだけ開く） */
+/* メニュー：いま見ているコーナーを黄色で表示 */
 (function(){
-  const T = {close:"閉じる", back:"もくじへ"};
-  document.documentElement.classList.add("js-fold");
-  const secs = [...document.querySelectorAll("section.fold")];
-  const tiles = [...document.querySelectorAll(".tile[data-open]")];
-  const menu = document.getElementById("menu");
-  secs.forEach(sec => {
-    const wrap = sec.querySelector(".wrap");
-    const bar = document.createElement("div");
-    bar.className = "fold-bar";
-    bar.innerHTML = `<button type="button" class="fold-btn">✕ ${T.close}</button>`;
-    wrap.prepend(bar);
-    const end = document.createElement("p");
-    end.className = "fold-end";
-    end.innerHTML = `<button type="button" class="fold-btn">↑ ${T.back}</button>`;
-    wrap.append(end);
-    sec.querySelectorAll(".fold-btn").forEach(b => b.addEventListener("click", () => closeAll(true)));
-  });
-  function mark(){
-    tiles.forEach(t => t.classList.toggle("is-open", !!document.getElementById(t.dataset.open)?.classList.contains("is-open")));
-  }
-  function closeAll(toMenu){
-    secs.forEach(s => s.classList.remove("is-open"));
-    mark();
-    if (toMenu) menu.scrollIntoView({behavior: "smooth"});
-    history.replaceState(null, "", location.pathname + location.search);
-  }
-  function openFor(id, smooth){
-    const target = document.getElementById(id);
-    if (!target) return false;
-    const sec = target.closest("section.fold");
-    if (sec && !sec.classList.contains("is-open")) {
-      secs.forEach(s => s.classList.toggle("is-open", s === sec));
-      mark();
-      dispatchEvent(new Event("scroll"));
-    }
-    requestAnimationFrame(() => target.scrollIntoView({behavior: smooth ? "smooth" : "auto"}));
-    return true;
-  }
-  document.addEventListener("click", e => {
-    const a = e.target.closest('a[href^="#"]');
-    if (!a) return;
-    const id = a.getAttribute("href").slice(1);
-    if (!id) return;
-    const t = document.getElementById(id);
-    if (!t) return;
-    if (a.classList.contains("tile") && t.classList.contains("is-open")) { e.preventDefault(); closeAll(false); return; }
-    if (!t.closest("section.fold")) return;
-    e.preventDefault();
-    openFor(id, true);
-    history.replaceState(null, "", "#" + id);
-  });
-  if (location.hash) openFor(decodeURIComponent(location.hash.slice(1)), false);
-  addEventListener("hashchange", () => openFor(decodeURIComponent(location.hash.slice(1)), true));
-  // 下にスクロールしたら「もくじ」ボタンを出す
-  const fab = document.querySelector(".fab-menu");
-  if (fab && "IntersectionObserver" in window) {
-    new IntersectionObserver(es => es.forEach(e => fab.classList.toggle("show", !e.isIntersecting && e.boundingClientRect.top < 0)))
-      .observe(menu);
-  }
+  const links = [...document.querySelectorAll(".nav-menu a")];
+  const map = new Map(links.map(a => [a.getAttribute("href").slice(1), a]));
+  const secs = [...map.keys()].map(id => document.getElementById(id)).filter(Boolean);
+  if (!("IntersectionObserver" in window)) return;
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      links.forEach(a => a.classList.remove("active"));
+      const a = map.get(e.target.id);
+      if (a) { a.classList.add("active"); const ul = a.closest("ul"); ul.scrollTo({left: a.offsetLeft - (ul.clientWidth - a.offsetWidth) / 2, behavior: "smooth"}); }
+    });
+  }, {rootMargin: "-45% 0px -50% 0px"});
+  secs.forEach(s => io.observe(s));
 })();
 
 /* noteの記事：GitHubが3時間ごとに notes.json を更新します */
@@ -1539,7 +1438,6 @@ setTimeout(() => document.getElementById("pFill").style.width = rate + "%", 200)
     const h = window.innerHeight;
     const atBottom = h + window.scrollY >= document.documentElement.scrollHeight - 4;
     pending = pending.filter(el => {
-      if (!el.getClientRects().length) return true;
       if (atBottom || el.getBoundingClientRect().top < h * 0.92) { show(el); return false; }
       return true;
     });
