@@ -175,6 +175,18 @@
   .step ul{padding-left:1.2em;margin-top:6px}
   .course-cycle{margin-top:16px;background:#fff;color:var(--umi-deep);border:3px solid var(--ki);border-radius:14px;padding:14px 18px;text-align:center;font-size:17px}
   .course-cycle b{color:var(--sango)}
+  /* ファスティングとは・やり方（まとめ） */
+  .about-lead{max-width:780px;margin:-26px auto 22px;text-align:center;font-size:16px}
+  .about-lead b{color:var(--sango)}
+  #about .med-check{padding:18px 22px;margin-bottom:18px}
+  #about .med-check ul{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+  #about .med-check li{margin-bottom:6px;font-size:14.5px}
+  .steps-row{grid-template-columns:repeat(3,1fr);align-items:stretch;gap:14px}
+  .steps-row .step{grid-template-columns:40px 1fr;gap:12px;padding:18px 16px}
+  .steps-row .step::before{width:38px;height:38px;font-size:19px}
+  .steps-row .step h3{font-size:16.5px;line-height:1.5}
+  .steps-row .step p,.steps-row .step li{font-size:14.5px}
+  @media(max-width:820px){.steps-row,#about .med-check ul{grid-template-columns:1fr}.about-lead{text-align:left}}
 
   /* 医療情報 */
   .med-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -593,12 +605,10 @@
     <ul>
       <li><a href="#cost">沖縄の肥満と医療費</a></li>
       <li><a href="#course">予防プログラム</a></li>
-      <li><a href="philosophy.html">私の想い</a></li>
       <li><a href="#ichibun">1分でわかる</a></li>
       <li><a href="#ippo">まずは今夜から</a></li>
-      <li><a href="#about">ファスティング（断食）とは</a></li>
+      <li><a href="#about">ファスティングとは・やり方</a></li>
       <li><a href="#history">断食の歴史</a></li>
-      <li><a href="#howto">やり方・注意点</a></li>
       <li><a href="#faq">よくある質問</a></li>
       <li><a href="#research">研究のいま</a></li>
       <li><a href="manabi.html">中高生向け：教科と薬学</a></li>
@@ -609,6 +619,7 @@
       <li><a href="#story">痛みと体重</a></li>
       <li><a href="#note">note記事</a></li>
       <li><a href="#profile">プロフィール</a></li>
+      <li><a href="philosophy.html">私の想い</a></li>
       <li><a href="#kiroku">体重の記録</a></li>
     </ul>
   </div>
@@ -684,34 +695,6 @@
       <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">薬剤師が伴走する予防プログラムを見る</a></p>
     </div>
     <p class="cost-src">出典：<a href="https://ryukyushimpo.jp/national/entry-5035817.html" target="_blank" rel="noopener">沖縄県 県民健康・栄養調査 2024年度（琉球新報）</a>／<a href="https://www.mhlw.go.jp/stf/newpage_45540.html" target="_blank" rel="noopener">厚生労働省「令和5年 国民健康・栄養調査」</a>／<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-iryohi/23/" target="_blank" rel="noopener">厚生労働省「令和5年度 国民医療費の概況」</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/12119572/" target="_blank" rel="noopener">Int J Obes 2002（大崎研究）</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/25263836/" target="_blank" rel="noopener">Obes Res Clin Pract 2014</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/21593294/" target="_blank" rel="noopener">Diabetes Care 2011</a></p>
-  </div>
-</section>
-
-<!-- 私の想い（理念ページへの入口） -->
-<section id="omoi" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">OUR PHILOSOPHY</span>
-      <h2>私の想い</h2>
-      <p>なぜ、断食を「みんなの文化」にしたいのか</p>
-    </div>
-    <div class="omoi-grid">
-      <a class="omoi-item" href="philosophy.html#rinen"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><b>理念</b><small>大切にしていること</small></a>
-      <a class="omoi-item" href="philosophy.html#rules"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 9l1.5 1.5 3-3M8.5 15l1.5 1.5 3-3M15 9.5h1M15 15.5h1"/></svg></span><b>8つの行動指針</b><small>日々の約束ごと</small></a>
-      <a class="omoi-item" href="philosophy.html#story"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/></svg></span><b>はじまりの物語</b><small>この活動が生まれるまで</small></a>
-      <a class="omoi-item" href="philosophy.html#message"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.6A7.5 7.5 0 1 1 20 12z"/><path d="M9 11h6M9 14h4"/></svg></span><b>代表メッセージ</b><small>薬剤師 SHOKO から</small></a>
-    </div>
-    <p class="omoi-link"><a href="philosophy.html">私の想いをすべて読む →</a></p>
-    <a class="dx-link" href="dx-hospital.html">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-4 8 4v13"/><path d="M2 21h20M12 8.5v5M9.5 11h5M10 21v-4h4v4"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
-      <span class="tx"><em>イメージ動画つき</em><b>薬剤師が描く、理想のDX病院</b><small>待たせない・ていねいに話す・安全第一・思いやり</small></span>
-      <span class="go" aria-hidden="true">→</span>
-    </a>
-    <a class="dx-link" href="glp1.html">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
-      <span class="tx"><em>解説動画つき</em><b>マンジャロ・最新のGLP-1作動薬とアライ</b><small>薬理作用を動画で・薬局で買えるアライも</small></span>
-      <span class="go" aria-hidden="true">→</span>
-    </a>
   </div>
 </section>
 
@@ -801,31 +784,59 @@
   </div>
 </section>
 
-<!-- ファスティングとは -->
-<section id="about" class="bg-ki">
+<!-- ファスティングとは・やり方 -->
+<section id="about" class="bg-midori">
   <div class="wrap">
     <div class="sec-head">
-      <span class="en">ABOUT</span>
-      <h2>ファスティング（断食）とは</h2>
+      <span class="en">ABOUT &amp; HOW TO</span>
+      <h2>ファスティング（断食）とは・やり方</h2>
       <p>「食べない」ではなく「整える」時間</p>
     </div>
-    <div class="cards">
-      <div class="card">
-        <span class="tag">基本</span>
-        <h3>一定期間、食事を控える</h3>
-        <p>決めた期間、固形の食事を控えて、食習慣を見直すきっかけにする方法です。</p>
+    <p class="about-lead" id="howto">決めた期間、固形の食事を控えて、食習慣を見直すきっかけにする方法です。大切なのは<b>「最初の3日間」と「回復期」</b>。効果をあおらず、注意点もお伝えします。体調が最優先です。</p>
+    <div class="med med-list med-check" id="medical">
+      <h3>始める前に｜薬剤師からの確認事項</h3>
+      <ul>
+        <li><b>医師に相談してから：</b>妊娠中・授乳中、持病がある・通院中、成長期・ご高齢、やせ型の方</li>
+        <li><b>お薬を飲んでいる方：</b>血糖値・血圧のお薬などは効き方が変わることも。自己判断せず相談を</li>
+        <li><b>すぐ中止するサイン：</b>強いめまい・冷や汗・手のふるえ・動悸・頭痛・吐き気など。続くときは受診を</li>
+        <li><b>情報の見極め：</b>「必ず痩せる」などの断定や商品のすすめは慎重に</li>
+      </ul>
+    </div>
+    <div class="steps steps-row">
+      <div class="step" style="background:var(--suna)">
+        <div>
+          <h3>1日目｜準備期</h3>
+          <ul>
+            <li>夜だけ断食（夕食を抜く）</li>
+          </ul>
+        </div>
       </div>
-      <div class="card">
-        <span class="tag">大切なこと</span>
-        <h3>最初の3日間と回復期</h3>
-        <p>最初の3日間で食欲を落ち着かせ、回復期はゆっくり食事を戻します。</p>
+      <div class="step" style="background:var(--suna)">
+        <div>
+          <h3>2〜3日目｜ファスティング期（液体だけで過ごす）</h3>
+          <ul>
+            <li>野菜ジュース＋プロテイン＋整腸剤</li>
+            <li>水分をしっかりとる（グァバ葉茶やキンカンの香りのお湯をはさむと飲みやすい <a href="#herb-effect" class="herb-link">効果を見る →</a>）</li>
+            <li>めまい・強いだるさがあれば中止</li>
+          </ul>
+        </div>
       </div>
-      <div class="card">
-        <span class="tag">わたしの考え</span>
-        <h3>正しい情報で、安全に</h3>
-        <p>効果をあおらず、注意点もお伝えします。体調が最優先です。</p>
+      <div class="step" style="background:var(--suna)">
+        <div>
+          <h3>4日目から｜回復期（夕食だけ断食）</h3>
+          <p>その月の終わりまで続けます。</p>
+          <ul>
+            <li>朝・昼はおかゆ・味噌汁など消化のよいものから</li>
+            <li>よく噛んで、ゆっくり食べる</li>
+            <li>夜の空腹には炭酸水</li>
+            <li>食事と一緒にグァバ葉茶を飲むと、血糖値の上がり方がおだやかに <a href="#herb-effect" class="herb-link">効果を見る →</a></li>
+            <li>運動は軽いストレッチや散歩程度に</li>
+          </ul>
+        </div>
       </div>
     </div>
+    <p class="course-cycle"><b>1か月を1クール</b>として、<b>3か月</b>くり返します。</p>
+    <div class="alert">一般的な情報です。診断・治療に代わるものではありません。不安な方は医師・薬剤師・管理栄養士にご相談ください。</div>
   </div>
 </section>
 
@@ -861,61 +872,6 @@
         <p style="margin-top:10px;font-size:13px;color:var(--hai)">出典：<a href="https://www.okinawaprogram.com/study.html" target="_blank" rel="noopener" style="color:var(--umi)">沖縄百寿者研究</a>／<a href="https://sp.m.jiji.com/english/show/19768" target="_blank" rel="noopener" style="color:var(--umi)">時事通信「長寿県沖縄」今は昔</a></p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- やり方 -->
-<section id="howto" class="bg-midori">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">HOW TO</span>
-      <h2>やり方とスケジュール</h2>
-      <p>大切なのは「最初の3日間」と「回復期」</p>
-    </div>
-    <div class="med med-list med-check" id="medical">
-      <h3>始める前に｜薬剤師からの確認事項</h3>
-      <ul>
-        <li><b>医師に相談してから：</b>妊娠中・授乳中、持病がある・通院中、成長期・ご高齢、やせ型の方</li>
-        <li><b>お薬を飲んでいる方：</b>血糖値・血圧のお薬などは効き方が変わることも。自己判断せず相談を</li>
-        <li><b>すぐ中止するサイン：</b>強いめまい・冷や汗・手のふるえ・動悸・頭痛・吐き気など。続くときは受診を</li>
-        <li><b>情報の見極め：</b>「必ず痩せる」などの断定や商品のすすめは慎重に</li>
-      </ul>
-    </div>
-    <div class="steps">
-      <div class="step" style="background:var(--suna)">
-        <div>
-          <h3>1日目｜準備期</h3>
-          <ul>
-            <li>夜だけ断食（夕食を抜く）</li>
-          </ul>
-        </div>
-      </div>
-      <div class="step" style="background:var(--suna)">
-        <div>
-          <h3>2〜3日目｜ファスティング期（液体だけで過ごす）</h3>
-          <ul>
-            <li>野菜ジュース＋プロテイン＋整腸剤</li>
-            <li>水分をしっかりとる（グァバ葉茶やキンカンの香りのお湯をはさむと飲みやすい <a href="#herb-effect" class="herb-link">効果を見る →</a>）</li>
-            <li>めまい・強いだるさがあれば中止</li>
-          </ul>
-        </div>
-      </div>
-      <div class="step" style="background:var(--suna)">
-        <div>
-          <h3>4日目から｜回復期（夕食だけ断食）</h3>
-          <p>その月の終わりまで続けます。</p>
-          <ul>
-            <li>朝・昼はおかゆ・味噌汁など消化のよいものから</li>
-            <li>よく噛んで、ゆっくり食べる</li>
-            <li>夜の空腹には炭酸水</li>
-            <li>食事と一緒にグァバ葉茶を飲むと、血糖値の上がり方がおだやかに <a href="#herb-effect" class="herb-link">効果を見る →</a></li>
-            <li>運動は軽いストレッチや散歩程度に</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <p class="course-cycle"><b>1か月を1クール</b>として、<b>3か月</b>くり返します。</p>
-    <div class="alert">一般的な情報です。診断・治療に代わるものではありません。不安な方は医師・薬剤師・管理栄養士にご相談ください。</div>
   </div>
 </section>
 
@@ -1273,6 +1229,34 @@
       <svg id="chart" viewBox="0 0 800 340" role="img" aria-label="体重の推移グラフ"></svg>
       <p class="note">※ 点線は目標体重です。</p>
     </div>
+  </div>
+</section>
+
+<!-- 私の想い（理念ページへの入口） -->
+<section id="omoi" class="bg-ki">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">OUR PHILOSOPHY</span>
+      <h2>私の想い</h2>
+      <p>なぜ、断食を「みんなの文化」にしたいのか</p>
+    </div>
+    <div class="omoi-grid">
+      <a class="omoi-item" href="philosophy.html#rinen"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><b>理念</b><small>大切にしていること</small></a>
+      <a class="omoi-item" href="philosophy.html#rules"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 9l1.5 1.5 3-3M8.5 15l1.5 1.5 3-3M15 9.5h1M15 15.5h1"/></svg></span><b>8つの行動指針</b><small>日々の約束ごと</small></a>
+      <a class="omoi-item" href="philosophy.html#story"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/></svg></span><b>はじまりの物語</b><small>この活動が生まれるまで</small></a>
+      <a class="omoi-item" href="philosophy.html#message"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.6A7.5 7.5 0 1 1 20 12z"/><path d="M9 11h6M9 14h4"/></svg></span><b>代表メッセージ</b><small>薬剤師 SHOKO から</small></a>
+    </div>
+    <p class="omoi-link"><a href="philosophy.html">私の想いをすべて読む →</a></p>
+    <a class="dx-link" href="dx-hospital.html">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-4 8 4v13"/><path d="M2 21h20M12 8.5v5M9.5 11h5M10 21v-4h4v4"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
+      <span class="tx"><em>イメージ動画つき</em><b>薬剤師が描く、理想のDX病院</b><small>待たせない・ていねいに話す・安全第一・思いやり</small></span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+    <a class="dx-link" href="glp1.html">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
+      <span class="tx"><em>解説動画つき</em><b>マンジャロ・最新のGLP-1作動薬とアライ</b><small>薬理作用を動画で・薬局で買えるアライも</small></span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
   </div>
 </section>
 

@@ -175,6 +175,18 @@
   .step ul{padding-left:1.2em;margin-top:6px}
   .course-cycle{margin-top:16px;background:#fff;color:var(--umi-deep);border:3px solid var(--ki);border-radius:14px;padding:14px 18px;text-align:center;font-size:17px}
   .course-cycle b{color:var(--sango)}
+  /* ファスティングとは・やり方（まとめ） */
+  .about-lead{max-width:780px;margin:-26px auto 22px;text-align:center;font-size:16px}
+  .about-lead b{color:var(--sango)}
+  #about .med-check{padding:18px 22px;margin-bottom:18px}
+  #about .med-check ul{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+  #about .med-check li{margin-bottom:6px;font-size:14.5px}
+  .steps-row{grid-template-columns:repeat(3,1fr);align-items:stretch;gap:14px}
+  .steps-row .step{grid-template-columns:40px 1fr;gap:12px;padding:18px 16px}
+  .steps-row .step::before{width:38px;height:38px;font-size:19px}
+  .steps-row .step h3{font-size:16.5px;line-height:1.5}
+  .steps-row .step p,.steps-row .step li{font-size:14.5px}
+  @media(max-width:820px){.steps-row,#about .med-check ul{grid-template-columns:1fr}.about-lead{text-align:left}}
 
   /* 医療情報 */
   .med-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -593,14 +605,12 @@
     <ul>
       <li><a href="#cost">Obesity &amp; Medical Costs</a></li>
       <li><a href="#course">Prevention Program</a></li>
-      <li><a href="philosophy-en.html">My Philosophy</a></li>
       <li><a href="dx-hospital-en.html">The Ideal DX Hospital</a></li>
       <li><a href="glp1-en.html">Mounjaro, GLP-1 &amp; Alli</a></li>
       <li><a href="#ichibun">In 1 Minute</a></li>
       <li><a href="#ippo">Start Tonight</a></li>
-      <li><a href="#about">What Is Fasting?</a></li>
+      <li><a href="#about">What Is Fasting? &amp; How-To</a></li>
       <li><a href="#history">History of Fasting</a></li>
-      <li><a href="#howto">How-To &amp; Cautions</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="#research">Research Today</a></li>
       <li><a href="#herb">Fruit Guide</a></li>
@@ -608,6 +618,7 @@
       <li><a href="#story">Pain &amp; Weight</a></li>
       <li><a href="#note">note Articles</a></li>
       <li><a href="#profile">Profile</a></li>
+      <li><a href="philosophy-en.html">My Philosophy</a></li>
       <li><a href="#kiroku">Weight Log</a></li>
     </ul>
   </div>
@@ -683,34 +694,6 @@
       <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">See the pharmacist-guided prevention program</a></p>
     </div>
     <p class="cost-src">Sources: <a href="https://ryukyushimpo.jp/national/entry-5035817.html" target="_blank" rel="noopener">Okinawa Prefectural Health and Nutrition Survey FY2024 (Ryukyu Shimpo)</a> / <a href="https://www.mhlw.go.jp/stf/newpage_45540.html" target="_blank" rel="noopener">Ministry of Health, Labour and Welfare: National Health and Nutrition Survey 2023</a> / <a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-iryohi/23/" target="_blank" rel="noopener">Ministry of Health, Labour and Welfare: Overview of National Medical Care Expenditure FY2023</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/12119572/" target="_blank" rel="noopener">Int J Obes 2002 (Ohsaki Study)</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/25263836/" target="_blank" rel="noopener">Obes Res Clin Pract 2014</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/21593294/" target="_blank" rel="noopener">Diabetes Care 2011</a></p>
-  </div>
-</section>
-
-<!-- 私の想い（理念ページへの入口） -->
-<section id="omoi" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">OUR PHILOSOPHY</span>
-      <h2>My Philosophy</h2>
-      <p>Why I want fasting to become a shared culture</p>
-    </div>
-    <div class="omoi-grid">
-      <a class="omoi-item" href="philosophy-en.html#rinen"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><b>What We Believe</b><small>Our core values</small></a>
-      <a class="omoi-item" href="philosophy-en.html#rules"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 9l1.5 1.5 3-3M8.5 15l1.5 1.5 3-3M15 9.5h1M15 15.5h1"/></svg></span><b>Our Eight Rules</b><small>Promises we keep every day</small></a>
-      <a class="omoi-item" href="philosophy-en.html#story"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/></svg></span><b>How It Began</b><small>The story behind this project</small></a>
-      <a class="omoi-item" href="philosophy-en.html#message"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.6A7.5 7.5 0 1 1 20 12z"/><path d="M9 11h6M9 14h4"/></svg></span><b>A Message from the Founder</b><small>From pharmacist SHOKO</small></a>
-    </div>
-    <p class="omoi-link"><a href="philosophy-en.html">Read my full philosophy →</a></p>
-    <a class="dx-link" href="dx-hospital-en.html">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-4 8 4v13"/><path d="M2 21h20M12 8.5v5M9.5 11h5M10 21v-4h4v4"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
-      <span class="tx"><em>With an image movie</em><b>A Pharmacist's Vision: The Ideal DX Hospital</b><small>No waiting · Careful talk · Safety first · Compassion</small></span>
-      <span class="go" aria-hidden="true">→</span>
-    </a>
-    <a class="dx-link" href="glp1-en.html">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
-      <span class="tx"><em>With an explainer movie</em><b>Mounjaro, the Latest GLP-1 Medicines and Alli</b><small>How they work, in movies · including pharmacy-available Alli</small></span>
-      <span class="go" aria-hidden="true">→</span>
-    </a>
   </div>
 </section>
 
@@ -800,31 +783,59 @@
   </div>
 </section>
 
-<!-- ファスティングとは -->
-<section id="about" class="bg-ki">
+<!-- ファスティングとは・やり方 -->
+<section id="about" class="bg-midori">
   <div class="wrap">
     <div class="sec-head">
-      <span class="en">ABOUT</span>
-      <h2>What Is Fasting?</h2>
+      <span class="en">ABOUT &amp; HOW TO</span>
+      <h2>What Is Fasting? &amp; How to Do It</h2>
       <p>Not "not eating," but time to "reset"</p>
     </div>
-    <div class="cards">
-      <div class="card">
-        <span class="tag">The basics</span>
-        <h3>Holding off on food for a set time</h3>
-        <p>For a period you decide, you skip solid food and use it as a chance to rethink your eating habits.</p>
+    <p class="about-lead" id="howto">For a period you decide, you skip solid food and use it as a chance to rethink your eating habits. What matters most: <b>"the first 3 days" and "the recovery period."</b> No hype about results, and I'll tell you the cautions too. Your health always comes first.</p>
+    <div class="med med-list med-check" id="medical">
+      <h3>Before you start | A pharmacist's checklist</h3>
+      <ul>
+        <li><b>Talk to a doctor first if: </b>you are pregnant or breastfeeding, have a chronic condition or are under treatment, are still growing or elderly, or are underweight</li>
+        <li><b>If you take medication: </b>drugs for blood sugar or blood pressure may work differently. Don't decide on your own — ask first</li>
+        <li><b>Stop immediately if you notice: </b>severe dizziness, cold sweats, shaky hands, palpitations, headache, nausea, etc. See a doctor if it persists</li>
+        <li><b>Judge information carefully: </b>be wary of claims like "guaranteed weight loss" and product pitches</li>
+      </ul>
+    </div>
+    <div class="steps steps-row">
+      <div class="step" style="background:var(--suna)">
+        <div>
+          <h3>Day 1 | Preparation</h3>
+          <ul>
+            <li>Evening-only fast (skip dinner)</li>
+          </ul>
+        </div>
       </div>
-      <div class="card">
-        <span class="tag">What matters</span>
-        <h3>The first 3 days and the recovery period</h3>
-        <p>The first 3 days calm your appetite, and in the recovery period you slowly return to normal meals.</p>
+      <div class="step" style="background:var(--suna)">
+        <div>
+          <h3>Days 2–3 | Fasting phase (liquids only)</h3>
+          <ul>
+            <li>Vegetable juice + protein + probiotics</li>
+            <li>Drink plenty of fluids (guava leaf tea or hot water with a hint of kumquat makes it easier <a href="#herb-effect" class="herb-link">See how →</a>)</li>
+            <li>Stop if you feel dizzy or very fatigued</li>
+          </ul>
+        </div>
       </div>
-      <div class="card">
-        <span class="tag">My approach</span>
-        <h3>Safely, with accurate information</h3>
-        <p>No hype about results, and I'll tell you the cautions too. Your health always comes first.</p>
+      <div class="step" style="background:var(--suna)">
+        <div>
+          <h3>Day 4 onward | Recovery phase (skip dinner only)</h3>
+          <p>Continue until the end of the month.</p>
+          <ul>
+            <li>For breakfast and lunch, start with easy-to-digest food like rice porridge and miso soup</li>
+            <li>Chew well and eat slowly</li>
+            <li>Sparkling water for hunger at night</li>
+            <li>Guava leaf tea with meals helps blood sugar rise more gently <a href="#herb-effect" class="herb-link">See how →</a></li>
+            <li>Keep exercise light — stretching or a walk</li>
+          </ul>
+        </div>
       </div>
     </div>
+    <p class="course-cycle">Treat <b>one month as one cycle</b>, and repeat it for <b>3 months</b>.</p>
+    <div class="alert">This is general information and not a substitute for diagnosis or treatment. If you have concerns, please consult a doctor, pharmacist or registered dietitian.</div>
   </div>
 </section>
 
@@ -860,61 +871,6 @@
         <p style="margin-top:10px;font-size:13px;color:var(--hai)">Sources: <a href="https://www.okinawaprogram.com/study.html" target="_blank" rel="noopener" style="color:var(--umi)">Okinawa Centenarian Study</a> / <a href="https://sp.m.jiji.com/english/show/19768" target="_blank" rel="noopener" style="color:var(--umi)">Jiji Press: "Longevity prefecture Okinawa" a thing of the past</a></p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- やり方 -->
-<section id="howto" class="bg-midori">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">HOW TO</span>
-      <h2>Method &amp; Schedule</h2>
-      <p>What matters most: "the first 3 days" and "the recovery period"</p>
-    </div>
-    <div class="med med-list med-check" id="medical">
-      <h3>Before you start | A pharmacist's checklist</h3>
-      <ul>
-        <li><b>Talk to a doctor first if: </b>you are pregnant or breastfeeding, have a chronic condition or are under treatment, are still growing or elderly, or are underweight</li>
-        <li><b>If you take medication: </b>drugs for blood sugar or blood pressure may work differently. Don't decide on your own — ask first</li>
-        <li><b>Stop immediately if you notice: </b>severe dizziness, cold sweats, shaky hands, palpitations, headache, nausea, etc. See a doctor if it persists</li>
-        <li><b>Judge information carefully: </b>be wary of claims like "guaranteed weight loss" and product pitches</li>
-      </ul>
-    </div>
-    <div class="steps">
-      <div class="step" style="background:var(--suna)">
-        <div>
-          <h3>Day 1 | Preparation</h3>
-          <ul>
-            <li>Evening-only fast (skip dinner)</li>
-          </ul>
-        </div>
-      </div>
-      <div class="step" style="background:var(--suna)">
-        <div>
-          <h3>Days 2–3 | Fasting phase (liquids only)</h3>
-          <ul>
-            <li>Vegetable juice + protein + probiotics</li>
-            <li>Drink plenty of fluids (guava leaf tea or hot water with a hint of kumquat makes it easier <a href="#herb-effect" class="herb-link">See how →</a>)</li>
-            <li>Stop if you feel dizzy or very fatigued</li>
-          </ul>
-        </div>
-      </div>
-      <div class="step" style="background:var(--suna)">
-        <div>
-          <h3>Day 4 onward | Recovery phase (skip dinner only)</h3>
-          <p>Continue until the end of the month.</p>
-          <ul>
-            <li>For breakfast and lunch, start with easy-to-digest food like rice porridge and miso soup</li>
-            <li>Chew well and eat slowly</li>
-            <li>Sparkling water for hunger at night</li>
-            <li>Guava leaf tea with meals helps blood sugar rise more gently <a href="#herb-effect" class="herb-link">See how →</a></li>
-            <li>Keep exercise light — stretching or a walk</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <p class="course-cycle">Treat <b>one month as one cycle</b>, and repeat it for <b>3 months</b>.</p>
-    <div class="alert">This is general information and not a substitute for diagnosis or treatment. If you have concerns, please consult a doctor, pharmacist or registered dietitian.</div>
   </div>
 </section>
 
@@ -1271,6 +1227,34 @@
       <svg id="chart" viewBox="0 0 800 340" role="img" aria-label="Weight trend chart"></svg>
       <p class="note">* The dotted line shows the goal weight.</p>
     </div>
+  </div>
+</section>
+
+<!-- 私の想い（理念ページへの入口） -->
+<section id="omoi" class="bg-ki">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">OUR PHILOSOPHY</span>
+      <h2>My Philosophy</h2>
+      <p>Why I want fasting to become a shared culture</p>
+    </div>
+    <div class="omoi-grid">
+      <a class="omoi-item" href="philosophy-en.html#rinen"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><b>What We Believe</b><small>Our core values</small></a>
+      <a class="omoi-item" href="philosophy-en.html#rules"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 9l1.5 1.5 3-3M8.5 15l1.5 1.5 3-3M15 9.5h1M15 15.5h1"/></svg></span><b>Our Eight Rules</b><small>Promises we keep every day</small></a>
+      <a class="omoi-item" href="philosophy-en.html#story"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/></svg></span><b>How It Began</b><small>The story behind this project</small></a>
+      <a class="omoi-item" href="philosophy-en.html#message"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.6A7.5 7.5 0 1 1 20 12z"/><path d="M9 11h6M9 14h4"/></svg></span><b>A Message from the Founder</b><small>From pharmacist SHOKO</small></a>
+    </div>
+    <p class="omoi-link"><a href="philosophy-en.html">Read my full philosophy →</a></p>
+    <a class="dx-link" href="dx-hospital-en.html">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-4 8 4v13"/><path d="M2 21h20M12 8.5v5M9.5 11h5M10 21v-4h4v4"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
+      <span class="tx"><em>With an image movie</em><b>A Pharmacist's Vision: The Ideal DX Hospital</b><small>No waiting · Careful talk · Safety first · Compassion</small></span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+    <a class="dx-link" href="glp1-en.html">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
+      <span class="tx"><em>With an explainer movie</em><b>Mounjaro, the Latest GLP-1 Medicines and Alli</b><small>How they work, in movies · including pharmacy-available Alli</small></span>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
   </div>
 </section>
 
