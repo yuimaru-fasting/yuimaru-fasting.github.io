@@ -47,6 +47,7 @@ details.script li{margin:6px 0}
 .sc.on .a-steam{animation:dxSteam 2.4s ease-in-out var(--dl,0s) infinite}
 .sc.on .a-draw{stroke-dasharray:60;animation:dxDraw .5s ease var(--dl,0s) both}
 .sc.on .a-line{stroke-dasharray:90;animation:dxLine .9s ease var(--dl,0s) both}
+.sc.on .a-drive{animation:dxDrive 3s ease-out var(--dl,0s) both}
 .sc.on .a-nod{animation:dxNod .7s ease-in-out var(--dl,0s) 2;transform-box:fill-box;transform-origin:50% 100%}
 .movie.paused .sc *{animation-play-state:paused!important}
 @keyframes dxFade{from{opacity:0}}
@@ -63,6 +64,7 @@ details.script li{margin:6px 0}
 @keyframes dxSteam{0%{opacity:0;transform:translateY(6px)}50%{opacity:.8}100%{opacity:0;transform:translateY(-14px)}}
 @keyframes dxDraw{from{stroke-dashoffset:60}}
 @keyframes dxLine{from{stroke-dashoffset:90}}
+@keyframes dxDrive{from{transform:translateX(-560px)}}
 @keyframes dxNod{50%{transform:rotate(6deg)}}
 
 /* ===== 受診の一日 ===== */
@@ -131,5 +133,6 @@ details.script li{margin:6px 0}
 
 /* ===== 病院でつながる ===== */
 .cards.two{grid-template-columns:repeat(2,1fr)}
+.cards.two + .cards.two{margin-top:18px}
 .sengen.face{margin-top:22px;border-left-color:var(--midori)}
 @media(max-width:760px){.cards.two{grid-template-columns:1fr}}
