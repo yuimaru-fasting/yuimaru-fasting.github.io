@@ -622,6 +622,11 @@
   .faq-more{display:grid;gap:12px}
   .faq .more-wrap{margin-top:6px}
   @media(max-width:720px){.profile .more-wrap{text-align:center}}
+  /* 実際の写真 */
+  .goyomi-cards .card{overflow:hidden}
+  .goyomi-photo{display:block;width:calc(100% + 28px);max-width:none;height:auto;aspect-ratio:16/10;object-fit:cover;margin:-16px -14px 12px}
+  .chara .fruit-photo{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 12px rgba(90,60,0,.18)}
+  .herb-card:hover .chara .fruit-photo{animation:boing .7s ease}
 </style>
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 </head>
@@ -799,23 +804,27 @@
     </div>
     <div class="cards goyomi-cards">
       <div class="card">
+        <img class="goyomi-photo" src="photos/goyomi-harahachibu.jpg" alt="An Okinawan set meal" width="640" height="400" loading="lazy">
         <span class="tag">Hara hachi bu (80% full)</span>
         <h3>Put down your chopsticks while you "could eat a bit more"</h3>
         <p>The way of eating cherished by elders on this island of longevity. Before fasting, start by cutting just one bite from your usual meal.</p>
       </div>
       <div class="card">
+        <img class="goyomi-photo" src="photos/goyomi-kachuyu.jpg" alt="Bonito flakes (katsuobushi)" width="640" height="400" loading="lazy">
         <span class="tag">Kachu-yu</span>
         <h3>Hungry? Try bonito-flake broth</h3>
         <p>Just pour hot water over bonito flakes. The aroma of the broth is calming. If you're watching your blood pressure, go easy on the miso and soy sauce.</p>
         <a href="https://note.com/ichariba_fasting/n/n6f89f28e904c" target="_blank" rel="noopener">Read on note →</a>
       </div>
       <div class="card">
+        <img class="goyomi-photo" src="photos/goyomi-sanshin.jpg" alt="A sanshin" width="640" height="400" loading="lazy">
         <span class="tag">Time to get absorbed</span>
         <h3>Forget your hunger with sanshin, gardening, or a walk</h3>
         <p>Hunger comes and goes like a wave while your hands and body are busy. Having one thing you can lose yourself in makes it easier.</p>
         <a href="https://note.com/ichariba_fasting/n/n3c94ecd7a4ac" target="_blank" rel="noopener">Read on note →</a>
       </div>
       <div class="card">
+        <img class="goyomi-photo" src="photos/goyomi-okayu.jpg" alt="Rice porridge" width="640" height="400" loading="lazy">
         <span class="tag">After festivities</span>
         <h3>The day after a feast is a day to rest your stomach</h3>
         <p>After a run of feasts — New Year, Shimi, Obon — switch to light meals like rice porridge and soups. A gentle "island reset."</p>
@@ -1018,19 +1027,7 @@
       <!-- キンカンにぃにぃ -->
       <article class="herb-card">
         <div class="chara">
-          <svg viewBox="0 0 120 120" role="img" aria-label="Illustration of Big Bro Kinkan">
-            <path d="M60 34 Q60 26 63 20" stroke="#6b5a3a" stroke-width="3" fill="none" stroke-linecap="round"/>
-            <path d="M62 22 Q78 6 94 16 Q80 30 62 22 Z" fill="#4f9a6a" stroke="#3f8f5a" stroke-width="2"/>
-            <path d="M64 21 Q78 16 90 16" stroke="#3f8f5a" stroke-width="1.5" fill="none"/>
-            <ellipse cx="60" cy="72" rx="31" ry="37" fill="#f6a623" stroke="#d9801a" stroke-width="2"/>
-            <circle cx="60" cy="36" r="3" fill="#8fae42"/>
-            <g fill="#f8c15a"><circle cx="42" cy="56" r="1.6"/><circle cx="78" cy="56" r="1.6"/><circle cx="46" cy="96" r="1.6"/><circle cx="74" cy="96" r="1.6"/><circle cx="60" cy="48" r="1.6"/></g>
-            <ellipse cx="46" cy="52" rx="6" ry="9" transform="rotate(-25 46 52)" fill="#fff" opacity=".35"/>
-            <circle cx="50" cy="72" r="4.5" fill="#2a2a2a"/><circle cx="70" cy="72" r="4.5" fill="#2a2a2a"/>
-            <circle cx="51.5" cy="70.5" r="1.5" fill="#fff"/><circle cx="71.5" cy="70.5" r="1.5" fill="#fff"/>
-            <ellipse cx="40" cy="81" rx="6.5" ry="3.5" fill="#e8705f" opacity=".6"/><ellipse cx="80" cy="81" rx="6.5" ry="3.5" fill="#e8705f" opacity=".6"/>
-            <path d="M54 81 Q60 88 66 81" stroke="#2a2a2a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-          </svg>
+          <img class="fruit-photo" src="photos/fruit-kinkan.jpg" alt="Kumquats" width="360" height="360" loading="lazy">
           <span class="say">Eat me<br>peel and all~</span>
         </div>
         <h3>Big Bro Kinkan</h3>
@@ -1050,17 +1047,7 @@
       <!-- バンシルーちゃん -->
       <article class="herb-card">
         <div class="chara">
-          <svg viewBox="0 0 120 120" role="img" aria-label="Illustration of Banshiru-chan">
-            <path d="M60 40 Q60 30 64 24" stroke="#6b5a3a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-            <path d="M64 26 Q82 8 98 20 Q82 34 64 26 Z" fill="#4f9a6a" stroke="#3f8f5a" stroke-width="2"/>
-            <path d="M66 25 Q80 20 94 20" stroke="#3f8f5a" stroke-width="1.5" fill="none"/>
-            <circle cx="60" cy="74" r="35" fill="#c6dc7c" stroke="#8fae42" stroke-width="2"/>
-            <circle cx="60" cy="74" r="26" fill="#f6c2b8" opacity=".35"/>
-            <circle cx="50" cy="72" r="4.5" fill="#2a2a2a"/><circle cx="70" cy="72" r="4.5" fill="#2a2a2a"/>
-            <circle cx="51.5" cy="70.5" r="1.5" fill="#fff"/><circle cx="71.5" cy="70.5" r="1.5" fill="#fff"/>
-            <ellipse cx="40" cy="81" rx="7" ry="4" fill="#ef7f8c" opacity=".75"/><ellipse cx="80" cy="81" rx="7" ry="4" fill="#ef7f8c" opacity=".75"/>
-            <path d="M55 81 Q60 87 65 81" stroke="#2a2a2a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-          </svg>
+          <img class="fruit-photo" src="photos/fruit-guava.jpg" alt="A guava (banshiru)" width="360" height="360" loading="lazy">
           <span class="say">Not just my fruit —<br>try my leaf tea too~</span>
         </div>
         <h3>Banshiru-chan</h3>
@@ -1316,6 +1303,7 @@
     <p class="disc"><strong>Please note: </strong>The weight log on this site is one person's progress and does not guarantee results. The medical information here is general and is not a substitute for individual diagnosis or treatment. If you try fasting, listen to your body and consult a doctor, pharmacist or registered dietitian as needed.</p>
     <p style="margin-bottom:6px">This site uses Google Analytics to understand how visitors use it.</p>
     <p style="margin-bottom:6px">Flower photos: Guava by Joydeep (<a href="https://commons.wikimedia.org/wiki/File:Psidium_guajava_flower_26032014_01.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 3.0</a>), Kumquat by KENPEI (<a href="https://commons.wikimedia.org/wiki/File:Citrus_japonica4.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 3.0</a>). Photos are cropped into circles.</p>
+    <p id="credits" style="margin-bottom:6px">Photos (Wikimedia Commons; cropped and resized): Guava: Forest and Kim Starr (<a href="https://commons.wikimedia.org/wiki/File:Starr-130201-1656-Psidium_guajava-fruit-Hawea_Pl_Olinda-Maui_(24578485973).jpg" target="_blank" rel="noopener" style="color:inherit">CC BY 3.0 US</a>) / Kumquat: Ivar Leidus (<a href="https://commons.wikimedia.org/wiki/File:Kumquat_from_Spain.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>) / Okinawan set meal: Yuet Man Lee (<a href="https://commons.wikimedia.org/wiki/File:Okinawan_cuisine_set.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>) / Katsuobushi: Sakurai Midori (<a href="https://commons.wikimedia.org/wiki/File:Katsuobushi_02.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 3.0</a>) / Sanshin: Universidad Nacional de La Plata (<a href="https://commons.wikimedia.org/wiki/File:Sanshin.png" target="_blank" rel="noopener" style="color:inherit">CC BY 3.0</a>) / Rice porridge: Daiju Azuma (<a href="https://commons.wikimedia.org/wiki/File:Chinese_rice_congee.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 2.5</a>)</p>
     <p>© 2026 Yuimaru Fasting</p>
   </div>
 </footer>

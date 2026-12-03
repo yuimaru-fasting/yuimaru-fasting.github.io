@@ -622,6 +622,11 @@
   .faq-more{display:grid;gap:12px}
   .faq .more-wrap{margin-top:6px}
   @media(max-width:720px){.profile .more-wrap{text-align:center}}
+  /* 実際の写真 */
+  .goyomi-cards .card{overflow:hidden}
+  .goyomi-photo{display:block;width:calc(100% + 28px);max-width:none;height:auto;aspect-ratio:16/10;object-fit:cover;margin:-16px -14px 12px}
+  .chara .fruit-photo{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 12px rgba(90,60,0,.18)}
+  .herb-card:hover .chara .fruit-photo{animation:boing .7s ease}
 </style>
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 </head>
@@ -800,23 +805,27 @@
     </div>
     <div class="cards goyomi-cards">
       <div class="card">
+        <img class="goyomi-photo" src="photos/goyomi-harahachibu.jpg" alt="沖縄料理の定食" width="640" height="400" loading="lazy">
         <span class="tag">腹八分（はらはちぶ）</span>
         <h3>「もう少し食べたい」で箸をおく</h3>
         <p>長寿の島のお年寄りが大切にしてきた食べ方。断食の前に、まずはいつもの一口を減らすことから。</p>
       </div>
       <div class="card">
+        <img class="goyomi-photo" src="photos/goyomi-kachuyu.jpg" alt="かつお節" width="640" height="400" loading="lazy">
         <span class="tag">かちゅーゆ</span>
         <h3>お腹がすいたら、かつお節のお湯</h3>
         <p>かつお節に熱いお湯を注ぐだけ。だしの香りで気持ちが落ち着きます。血圧が気になる方は、みそやしょうゆを控えめに。</p>
         <a href="https://note.com/ichariba_fasting/n/n6f89f28e904c" target="_blank" rel="noopener">noteで読む →</a>
       </div>
       <div class="card">
+        <img class="goyomi-photo" src="photos/goyomi-sanshin.jpg" alt="三線" width="640" height="400" loading="lazy">
         <span class="tag">没頭する時間</span>
         <h3>三線・畑・散歩で、空腹を忘れる</h3>
         <p>空腹は、手や体を動かしているうちに波のように過ぎていきます。夢中になれることを一つ用意しておくと楽に。</p>
         <a href="https://note.com/ichariba_fasting/n/n3c94ecd7a4ac" target="_blank" rel="noopener">noteで読む →</a>
       </div>
       <div class="card">
+        <img class="goyomi-photo" src="photos/goyomi-okayu.jpg" alt="おかゆ" width="640" height="400" loading="lazy">
         <span class="tag">行事のあと</span>
         <h3>ごちそうの次の日は、胃をやすめる日</h3>
         <p>お正月・シーミー・旧盆など、ごちそうが続いたあとは、おかゆや汁ものの軽い食事に。ゆるやかな「島のリセット」です。</p>
@@ -1020,19 +1029,7 @@
       <!-- キンカンにぃにぃ -->
       <article class="herb-card">
         <div class="chara">
-          <svg viewBox="0 0 120 120" role="img" aria-label="キンカンにぃにぃのイラスト">
-            <path d="M60 34 Q60 26 63 20" stroke="#6b5a3a" stroke-width="3" fill="none" stroke-linecap="round"/>
-            <path d="M62 22 Q78 6 94 16 Q80 30 62 22 Z" fill="#4f9a6a" stroke="#3f8f5a" stroke-width="2"/>
-            <path d="M64 21 Q78 16 90 16" stroke="#3f8f5a" stroke-width="1.5" fill="none"/>
-            <ellipse cx="60" cy="72" rx="31" ry="37" fill="#f6a623" stroke="#d9801a" stroke-width="2"/>
-            <circle cx="60" cy="36" r="3" fill="#8fae42"/>
-            <g fill="#f8c15a"><circle cx="42" cy="56" r="1.6"/><circle cx="78" cy="56" r="1.6"/><circle cx="46" cy="96" r="1.6"/><circle cx="74" cy="96" r="1.6"/><circle cx="60" cy="48" r="1.6"/></g>
-            <ellipse cx="46" cy="52" rx="6" ry="9" transform="rotate(-25 46 52)" fill="#fff" opacity=".35"/>
-            <circle cx="50" cy="72" r="4.5" fill="#2a2a2a"/><circle cx="70" cy="72" r="4.5" fill="#2a2a2a"/>
-            <circle cx="51.5" cy="70.5" r="1.5" fill="#fff"/><circle cx="71.5" cy="70.5" r="1.5" fill="#fff"/>
-            <ellipse cx="40" cy="81" rx="6.5" ry="3.5" fill="#e8705f" opacity=".6"/><ellipse cx="80" cy="81" rx="6.5" ry="3.5" fill="#e8705f" opacity=".6"/>
-            <path d="M54 81 Q60 88 66 81" stroke="#2a2a2a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-          </svg>
+          <img class="fruit-photo" src="photos/fruit-kinkan.jpg" alt="キンカンの実" width="360" height="360" loading="lazy">
           <span class="say">わんは<br>皮ごと食べてね〜</span>
         </div>
         <h3>キンカンにぃにぃ</h3>
@@ -1052,17 +1049,7 @@
       <!-- バンシルーちゃん -->
       <article class="herb-card">
         <div class="chara">
-          <svg viewBox="0 0 120 120" role="img" aria-label="バンシルーちゃんのイラスト">
-            <path d="M60 40 Q60 30 64 24" stroke="#6b5a3a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-            <path d="M64 26 Q82 8 98 20 Q82 34 64 26 Z" fill="#4f9a6a" stroke="#3f8f5a" stroke-width="2"/>
-            <path d="M66 25 Q80 20 94 20" stroke="#3f8f5a" stroke-width="1.5" fill="none"/>
-            <circle cx="60" cy="74" r="35" fill="#c6dc7c" stroke="#8fae42" stroke-width="2"/>
-            <circle cx="60" cy="74" r="26" fill="#f6c2b8" opacity=".35"/>
-            <circle cx="50" cy="72" r="4.5" fill="#2a2a2a"/><circle cx="70" cy="72" r="4.5" fill="#2a2a2a"/>
-            <circle cx="51.5" cy="70.5" r="1.5" fill="#fff"/><circle cx="71.5" cy="70.5" r="1.5" fill="#fff"/>
-            <ellipse cx="40" cy="81" rx="7" ry="4" fill="#ef7f8c" opacity=".75"/><ellipse cx="80" cy="81" rx="7" ry="4" fill="#ef7f8c" opacity=".75"/>
-            <path d="M55 81 Q60 87 65 81" stroke="#2a2a2a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-          </svg>
+          <img class="fruit-photo" src="photos/fruit-guava.jpg" alt="グァバ（バンシルー）の実" width="360" height="360" loading="lazy">
           <span class="say">実だけじゃなく<br>葉っぱのお茶もよろしくね〜</span>
         </div>
         <h3>バンシルーちゃん</h3>
@@ -1318,6 +1305,7 @@
     <p class="disc"><strong>ご注意：</strong>本サイトの体重記録は個人の経過であり、効果を保証するものではありません。掲載している医療情報は一般的な内容で、個別の診断・治療に代わるものではありません。ファスティングを行う際は、ご自身の体調に合わせ、必要に応じて医師・薬剤師・管理栄養士にご相談ください。</p>
     <p style="margin-bottom:6px">当サイトでは、アクセス状況の把握のためGoogleアナリティクスを利用しています。</p>
     <p style="margin-bottom:6px">花の写真：グァバ Joydeep（<a href="https://commons.wikimedia.org/wiki/File:Psidium_guajava_flower_26032014_01.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 3.0</a>）／キンカン KENPEI（<a href="https://commons.wikimedia.org/wiki/File:Citrus_japonica4.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 3.0</a>）。花の写真は丸く切り抜いています。</p>
+    <p id="credits" style="margin-bottom:6px">写真（ウィキメディア・コモンズ。切り抜き・縮小して使用）：グァバ Forest and Kim Starr（<a href="https://commons.wikimedia.org/wiki/File:Starr-130201-1656-Psidium_guajava-fruit-Hawea_Pl_Olinda-Maui_(24578485973).jpg" target="_blank" rel="noopener" style="color:inherit">CC BY 3.0 US</a>）／キンカン Ivar Leidus（<a href="https://commons.wikimedia.org/wiki/File:Kumquat_from_Spain.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>）／沖縄料理の定食 Yuet Man Lee（<a href="https://commons.wikimedia.org/wiki/File:Okinawan_cuisine_set.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>）／かつお節 Sakurai Midori（<a href="https://commons.wikimedia.org/wiki/File:Katsuobushi_02.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 3.0</a>）／三線 Universidad Nacional de La Plata（<a href="https://commons.wikimedia.org/wiki/File:Sanshin.png" target="_blank" rel="noopener" style="color:inherit">CC BY 3.0</a>）／おかゆ Daiju Azuma（<a href="https://commons.wikimedia.org/wiki/File:Chinese_rice_congee.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 2.5</a>）</p>
     <p>© 2026 ゆいまーるファスティング</p>
   </div>
 </footer>
