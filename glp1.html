@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) Google アナリティクス -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NFXXL9ZWC0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NFXXL9ZWC0');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>マンジャロと最新のGLP-1作動薬｜ゆいまーるファスティング</title>
+<meta name="description" content="マンジャロ（チルゼパチド）や最新のGLP-1作動薬は、体の中でどうはたらくの？ 薬剤師が、薬理作用を動画でわかりやすく解説。副作用やリバウンド、ファスティングとの関係も。">
+<meta property="og:title" content="マンジャロと最新のGLP-1作動薬｜ゆいまーるファスティング">
+<meta property="og:description" content="薬剤師が、マンジャロや最新のGLP-1作動薬のはたらきを動画でわかりやすく解説します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yuimaru-fasting.github.io/glp1.html">
+<meta property="og:site_name" content="ゆいまーるファスティング">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="philosophy.css">
+<link rel="stylesheet" href="dx-hospital.css">
+<link rel="icon" href="logo-mark.svg" type="image/svg+xml">
+<style>
+  /* 動画の中の動き（このページだけで使うもの） */
+  .sc.on .a-drop{animation:gDrop .9s cubic-bezier(.3,1.3,.5,1) var(--dl,0s) both}
+  .sc.on .a-rise{animation:gRise 1.4s ease-out var(--dl,0s) both}
+  .sc.on .a-float{animation:gFloat 2.4s ease-in-out var(--dl,0s) infinite}
+  .sc.on .a-trickle{animation:gTrickle 4.5s linear var(--dl,0s) infinite}
+  .sc.on .a-fill{animation:gFill 1.6s ease var(--dl,0s) both;transform-box:fill-box;transform-origin:left center}
+  .sc.on .a-split-l{animation:gSplitL .8s ease var(--dl,0s) both}
+  .sc.on .a-split-r{animation:gSplitR .8s ease var(--dl,0s) both}
+  .sc.on .a-snip{animation:gSnip .35s ease-in-out var(--dl,0s) 4;transform-box:fill-box;transform-origin:center}
+  .sc.on .a-out-up{animation:gOutUp 1.6s ease var(--dl,0s) both}
+  @keyframes gDrop{from{opacity:0;transform:translateY(-150px)}}
+  @keyframes gRise{from{opacity:0;transform:translateY(170px)}}
+  @keyframes gFloat{50%{transform:translateY(-8px)}}
+  @keyframes gTrickle{0%{opacity:0;transform:translateX(0)}15%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translateX(110px)}}
+  @keyframes gFill{from{transform:scaleX(0)}}
+  @keyframes gSplitL{from{opacity:0;transform:translate(0,0)}to{opacity:1;transform:translate(-26px,18px) rotate(-20deg)}}
+  @keyframes gSplitR{from{opacity:0;transform:translate(0,0)}to{opacity:1;transform:translate(26px,18px) rotate(20deg)}}
+  @keyframes gSnip{50%{transform:rotate(-14deg)}}
+  @keyframes gOutUp{0%{opacity:0;transform:translateY(10px)}25%{opacity:1}100%{opacity:1;transform:translateY(-40px)}}
+
+  /* 薬の一覧表 */
+  .drug-table{max-width:900px;margin:0 auto;background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(90,60,0,.12);overflow-x:auto}
+  .drug-table table{width:100%;border-collapse:collapse;min-width:620px;font-size:15px}
+  .drug-table th,.drug-table td{padding:12px 14px;border-bottom:1px dashed var(--line);text-align:left;vertical-align:top}
+  .drug-table thead th{background:var(--midori);color:#fff;font-size:14px;border-bottom:0}
+  .drug-table tbody tr:last-child td{border-bottom:0}
+  .drug-table .rc{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:1px 9px;margin:1px 2px 1px 0;color:#fff;background:#2f9e6e}
+  .drug-table .rc.gip{background:#e07b2e}
+  .drug-table tr.dual td{background:#fff8e6}
+  .table-note{max-width:900px;margin:14px auto 0;font-size:14px;color:var(--cha)}
+  .big-num{font-family:"Zen Maru Gothic",sans-serif;font-size:34px;font-weight:900;color:var(--sango);line-height:1.3}
+  .big-num small{font-size:.5em}
+  .status{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px;margin-bottom:8px;background:#e3f3ea;color:var(--midori-deep)}
+  .status.us{background:#e6effa;color:#24527a}
+  .status.dev{background:#fde9e7;color:#a8352b}
+  .checks{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:960px;margin:0 auto}
+  .checks li{background:#fff;border-radius:14px;padding:18px 20px 18px 58px;position:relative;box-shadow:0 6px 18px rgba(90,60,0,.12)}
+  .checks li::before{content:"!";position:absolute;left:18px;top:18px;width:28px;height:28px;border-radius:50%;background:var(--sango);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+  .checks b{display:block;color:var(--umi-deep);font-size:17px;margin-bottom:2px}
+  .sources{max-width:900px;margin:0 auto;font-size:13.5px;color:var(--cha)}
+  .sources li{margin:4px 0 4px 1.2em}
+  .sources a{color:var(--umi)}
+  @media(max-width:760px){.checks{grid-template-columns:1fr}}
+</style>
+</head>
+<body id="top">
+
+<nav>
+  <div class="wrap">
+    <a href="./" class="logo"><img src="logo-mark.svg" alt="" width="36" height="36"><span class="logo-txt"><b>ゆいふぁす</b><small>ゆいまーるファスティング</small></span></a>
+    <div class="nav-right">
+      <a href="./" class="back">トップへ</a>
+    </div>
+  </div>
+  <div class="toc">
+    <ul>
+      <li><a href="#movie">解説動画</a></li>
+      <li><a href="#what">GLP-1作動薬とは</a></li>
+      <li><a href="#drugs">日本の主な薬</a></li>
+      <li><a href="#mounjaro">マンジャロ</a></li>
+      <li><a href="#new">最新の動き</a></li>
+      <li><a href="#care">注意点</a></li>
+      <li><a href="#fasting">ファスティングとの関係</a></li>
+      <li><a href="#sources">出典</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">薬剤師が、やさしく解説</span>
+    <h1>マンジャロと、<br><span class="aka">最新のGLP-1作動薬</span>。</h1>
+    <p class="lead">「やせる注射」として話題の薬は、体の中で何をしているのでしょう。もともとは、食事のたびに体が出しているホルモンのはたらきを利用した薬です。薬理作用を動画でわかりやすく、そして使う前に知っておきたい注意点を、薬剤師がまとめました。</p>
+  </div>
+</header>
+
+<div class="minsa"></div>
+
+<!-- 解説動画 -->
+<section id="movie">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">MOVIE</span>
+      <h2>動画でわかる、GLP-1作動薬のはたらき</h2>
+      <p>食べてから、薬が効くしくみまで。約1分半のアニメーションです。</p>
+    </div>
+
+    <div class="movie paused" id="movie-box">
+      <div class="screen">
+        <svg viewBox="0 0 800 450" role="img" aria-labelledby="movie-cap" font-family="'Zen Maru Gothic',sans-serif">
+          <defs>
+            <g id="glp"><circle r="11" fill="#2f9e6e" stroke="#0d4a30" stroke-width="2"/><circle cx="-4" cy="-4" r="3" fill="#fff" opacity=".6"/></g>
+            <g id="gip"><circle r="11" fill="#f2994a" stroke="#a35212" stroke-width="2"/><circle cx="-4" cy="-4" r="3" fill="#fff" opacity=".6"/></g>
+            <g id="ins"><polygon points="8,0 4,7 -4,7 -8,0 -4,-7 4,-7" fill="#3a7bd5" stroke="#1f4f96" stroke-width="1.5"/></g>
+            <path id="cup" d="M-16 0 V-18 H-10 V-6 H10 V-18 H16 V0 Z"/>
+            <g id="yaku">
+              <ellipse cx="0" cy="0" rx="34" ry="6" fill="#000" opacity=".1"/>
+              <path d="M-13 -40 V-5 M13 -40 V-5" stroke="#2f4858" stroke-width="9" stroke-linecap="round"/>
+              <path d="M-31 -34 Q-31 -104 0 -108 Q31 -104 31 -34 Z" fill="#fff" stroke="#c9d3d8" stroke-width="2"/>
+              <path d="M-10 -106 L0 -88 L10 -106 Z" fill="#f2b632"/>
+              <rect x="8" y="-90" width="15" height="15" rx="3" fill="#e3f3ea"/>
+              <path d="M15.5 -87v9M11 -82.5h9" stroke="#17744a" stroke-width="2.6"/>
+              <path d="M-27 -96 Q-35 -74 -32 -56" stroke="#c9d3d8" stroke-width="12" stroke-linecap="round" fill="none"/>
+              <path d="M-27 -96 Q-35 -74 -32 -56" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"/>
+              <path d="M27 -96 Q35 -74 32 -56" stroke="#c9d3d8" stroke-width="12" stroke-linecap="round" fill="none"/>
+              <path d="M27 -96 Q35 -74 32 -56" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"/>
+              <circle cx="-32" cy="-52" r="5.5" fill="#f4cfae"/><circle cx="32" cy="-52" r="5.5" fill="#f4cfae"/>
+              <path d="M-26 -112 Q-30 -156 0 -158 Q30 -156 26 -112 Z" fill="#4a2f22"/>
+              <circle cx="0" cy="-130" r="21" fill="#f4cfae"/>
+              <path d="M-21 -134 Q-16 -154 2 -152 Q20 -150 21 -134 Q4 -146 -21 -134Z" fill="#4a2f22"/>
+              <circle cx="-7" cy="-130" r="2" fill="#333"/><circle cx="7" cy="-130" r="2" fill="#333"/>
+              <circle cx="-13" cy="-121" r="3.5" fill="#f19a95" opacity=".5"/><circle cx="13" cy="-121" r="3.5" fill="#f19a95" opacity=".5"/>
+              <path d="M-6 -119 Q0 -113 6 -119" stroke="#8a4a3a" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </g>
+            <g id="scissors">
+              <circle cx="-22" cy="-9" r="8" fill="none" stroke="#5b5f66" stroke-width="4"/>
+              <circle cx="-22" cy="9" r="8" fill="none" stroke="#5b5f66" stroke-width="4"/>
+              <path d="M-15 -5 L18 6 M-15 5 L18 -6" stroke="#90a4ae" stroke-width="5" stroke-linecap="round"/>
+            </g>
+          </defs>
+
+          <!-- 1. 食べると -->
+          <g class="sc on" data-title="① 食べると" data-dur="9" data-cap="食事をすると、小腸から「インクレチン」というホルモンが出ます。小腸の上のほうからGIP、下のほうからGLP-1。">
+            <rect width="800" height="450" fill="#fff3cf"/>
+            <text x="40" y="58" font-size="26" font-weight="900" fill="#062f40">食べると、小腸からホルモンが出る</text>
+            <g class="a-pop" style="--dl:.3s">
+              <ellipse cx="170" cy="300" rx="120" ry="38" fill="#fff" stroke="#c9d3d8" stroke-width="4"/>
+              <ellipse cx="135" cy="290" rx="42" ry="18" fill="#f5f5f5" stroke="#ddd" stroke-width="2"/>
+              <circle cx="200" cy="284" r="20" fill="#d9483b"/><circle cx="226" cy="300" r="14" fill="#7cc47f"/><circle cx="180" cy="306" r="12" fill="#f2b632"/>
+              <path d="M70 250 L150 216 M78 262 L158 228" stroke="#a7744a" stroke-width="5" stroke-linecap="round"/>
+            </g>
+            <g class="a-fade" style="--dl:1s"><path d="M300 262 Q350 170 428 152" stroke="#062f40" stroke-width="5" fill="none" stroke-dasharray="10 9" stroke-linecap="round"/><path d="M420 140 L440 150 L422 164Z" fill="#062f40"/></g>
+            <g class="a-fade" style="--dl:.6s">
+              <path d="M470 150 H720 Q750 150 750 180 Q750 210 720 210 H480 Q450 210 450 240 Q450 270 480 270 H720 Q750 270 750 300 Q750 330 720 330 H470" stroke="#e8968e" stroke-width="34" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M470 150 H720 Q750 150 750 180 Q750 210 720 210 H480 Q450 210 450 240 Q450 270 480 270 H720 Q750 270 750 300 Q750 330 720 330 H470" stroke="#f9cdc8" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="600" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#a35212">小腸の上のほう</text>
+              <text x="600" y="376" text-anchor="middle" font-size="16" font-weight="700" fill="#0d4a30">小腸の下のほう</text>
+            </g>
+            <g class="a-pop" style="--dl:2s"><g class="a-float" style="--dl:2.4s"><use href="#gip" x="530" y="150"/></g></g>
+            <g class="a-pop" style="--dl:2.3s"><g class="a-float" style="--dl:2.7s"><use href="#gip" x="610" y="150"/></g></g>
+            <g class="a-pop" style="--dl:2.6s"><g class="a-float" style="--dl:3s"><use href="#gip" x="690" y="150"/></g></g>
+            <g class="a-pop" style="--dl:3.4s"><g class="a-float" style="--dl:3.8s"><use href="#glp" x="560" y="270"/></g></g>
+            <g class="a-pop" style="--dl:3.7s"><g class="a-float" style="--dl:4.1s"><use href="#glp" x="680" y="270"/></g></g>
+            <g class="a-pop" style="--dl:4s"><g class="a-float" style="--dl:4.4s"><use href="#glp" x="520" y="330"/></g></g>
+            <g class="a-pop" style="--dl:4.3s"><g class="a-float" style="--dl:4.7s"><use href="#glp" x="640" y="330"/></g></g>
+            <g class="a-up" style="--dl:5s">
+              <rect x="40" y="368" width="370" height="62" rx="14" fill="#fff" stroke="#e8cf98" stroke-width="3"/>
+              <use href="#gip" x="68" y="399"/><text x="86" y="405" font-size="17" font-weight="900" fill="#a35212">GIP</text>
+              <use href="#glp" x="150" y="399"/><text x="168" y="405" font-size="17" font-weight="900" fill="#0d4a30">GLP-1</text>
+              <text x="236" y="405" font-size="15" font-weight="700" fill="#062f40">＝インクレチン</text>
+            </g>
+          </g>
+
+          <!-- 2. すい臓 -->
+          <g class="sc" data-title="② すい臓" data-dur="11" data-cap="すい臓では、血糖値が高いときだけインスリンを出させ、血糖値を下げます。血糖値がふつうのときははたらきにくいので、この薬だけでは低血糖を起こしにくいのが特徴です。">
+            <rect width="800" height="450" fill="#f4fbf6"/>
+            <text x="40" y="58" font-size="26" font-weight="900" fill="#062f40">すい臓：血糖値が高いときだけ、インスリンを</text>
+            <ellipse cx="270" cy="270" rx="190" ry="108" fill="#fde9e7" stroke="#d9483b" stroke-width="4"/>
+            <text x="270" y="300" text-anchor="middle" font-size="20" font-weight="900" fill="#a8352b">すい臓のβ細胞</text>
+            <use href="#cup" x="200" y="174" fill="#2f9e6e"/>
+            <use href="#cup" x="330" y="174" fill="#2f9e6e"/>
+            <text x="265" y="150" text-anchor="middle" font-size="14" font-weight="700" fill="#0d4a30">GLP-1の受け口（受容体）</text>
+            <g class="a-drop" style="--dl:.8s"><use href="#glp" x="200" y="164"/></g>
+            <g class="a-drop" style="--dl:1.2s"><use href="#glp" x="330" y="164"/></g>
+            <use href="#ins" x="230" y="240"/><use href="#ins" x="260" y="250"/><use href="#ins" x="300" y="238"/><use href="#ins" x="320" y="262"/>
+            <g class="a-pop" style="--dl:2.4s"><g class="a-float" style="--dl:2.8s"><use href="#ins" x="490" y="230"/></g></g>
+            <g class="a-pop" style="--dl:2.7s"><g class="a-float" style="--dl:3.1s"><use href="#ins" x="520" y="275"/></g></g>
+            <g class="a-pop" style="--dl:3s"><g class="a-float" style="--dl:3.4s"><use href="#ins" x="495" y="320"/></g></g>
+            <g class="a-pop" style="--dl:2.6s"><text x="510" y="200" text-anchor="middle" font-size="16" font-weight="900" fill="#1f4f96">インスリン</text></g>
+            <text x="665" y="100" text-anchor="middle" font-size="18" font-weight="900" fill="#062f40">血糖値</text>
+            <rect x="630" y="112" width="70" height="260" rx="35" fill="#eceff1" stroke="#90a4ae" stroke-width="3"/>
+            <rect class="a-out" style="--dl:3.8s" x="638" y="130" width="54" height="234" rx="27" fill="#d9483b"/>
+            <rect class="a-fade" style="--dl:4s" x="638" y="250" width="54" height="114" rx="27" fill="#2f9e6e"/>
+            <text class="a-out" style="--dl:3.8s" x="610" y="150" text-anchor="end" font-size="16" font-weight="900" fill="#d9483b">高い</text>
+            <g class="a-pop" style="--dl:4.2s"><text x="610" y="262" text-anchor="end" font-size="16" font-weight="900" fill="#17744a">ちょうどよく</text></g>
+            <g class="a-up" style="--dl:5.2s">
+              <rect x="40" y="394" width="720" height="44" rx="22" fill="#fff" stroke="#17744a" stroke-width="2.5"/>
+              <text x="400" y="423" text-anchor="middle" font-size="17" font-weight="900" fill="#062f40">血糖値がふつうのときは、はたらきにくい → 単独では低血糖を起こしにくい</text>
+            </g>
+          </g>
+
+          <!-- 3. 胃 -->
+          <g class="sc" data-title="③ 胃" data-dur="9" data-cap="胃の動きをゆっくりにして、食べ物を少しずつ腸へ送り出します。だから、おなかがもちます。">
+            <rect width="800" height="450" fill="#fff3cf"/>
+            <text x="40" y="58" font-size="26" font-weight="900" fill="#062f40">胃：食べ物を、ゆっくり送り出す</text>
+            <path d="M330 80 L330 150 Q240 170 250 270 Q262 380 400 385 Q530 388 585 305 L650 305 L650 255 L585 255 Q555 280 490 275 Q395 268 380 200 L372 150 L370 80 Z" fill="#f4a6a0" stroke="#c0645a" stroke-width="4" stroke-linejoin="round"/>
+            <rect x="650" y="262" width="130" height="36" fill="#f9cdc8" stroke="#c0645a" stroke-width="3"/>
+            <rect x="644" y="252" width="9" height="22" rx="3" fill="#8a3a32"/><rect x="644" y="288" width="9" height="22" rx="3" fill="#8a3a32"/>
+            <circle cx="300" cy="300" r="13" fill="#f2b632"/><circle cx="340" cy="345" r="11" fill="#7cc47f"/><circle cx="392" cy="352" r="13" fill="#d9483b"/>
+            <circle cx="440" cy="345" r="10" fill="#f2b632"/><circle cx="305" cy="250" r="10" fill="#7cc47f"/><circle cx="480" cy="318" r="9" fill="#d9483b"/><circle cx="350" cy="300" r="10" fill="#fff"/>
+            <g class="a-trickle" style="--dl:1s"><circle cx="662" cy="280" r="6" fill="#f2b632"/></g>
+            <g class="a-trickle" style="--dl:2.8s"><circle cx="662" cy="280" r="6" fill="#7cc47f"/></g>
+            <g class="a-trickle" style="--dl:4.6s"><circle cx="662" cy="280" r="6" fill="#d9483b"/></g>
+            <text x="715" y="240" text-anchor="middle" font-size="16" font-weight="700" fill="#5b5f66">胃の出口</text>
+            <g class="a-pop" style="--dl:1.6s"><text x="715" y="335" text-anchor="middle" font-size="20" font-weight="900" fill="#d9483b">ゆっくり</text></g>
+            <g class="a-pop" style="--dl:.6s"><use href="#glp" x="560" y="190"/><text x="580" y="196" font-size="15" font-weight="900" fill="#0d4a30">GLP-1</text></g>
+            <g transform="translate(700 120)">
+              <g class="a-ring" style="--dl:1.2s">
+                <circle r="34" fill="#fff" stroke="#062f40" stroke-width="4"/>
+                <path d="M0 -20 V0 L14 8" stroke="#062f40" stroke-width="4" fill="none" stroke-linecap="round"/>
+              </g>
+            </g>
+            <g class="a-pop" style="--dl:3.4s">
+              <rect x="40" y="110" width="190" height="62" rx="31" fill="#fff" stroke="#17744a" stroke-width="3"/>
+              <text x="135" y="149" text-anchor="middle" font-size="20" font-weight="900" fill="#17744a">おなかが、もつ</text>
+            </g>
+          </g>
+
+          <!-- 4. 脳 -->
+          <g class="sc" data-title="④ 脳" data-dur="9" data-cap="脳の満腹中枢にはたらいて、食欲をおさえます。少ない量でも「もういいかな」と感じやすくなります。">
+            <rect width="800" height="450" fill="#f4fbf6"/>
+            <text x="40" y="58" font-size="26" font-weight="900" fill="#062f40">脳：満腹のサインを出す</text>
+            <path d="M190 450 Q190 380 260 372 Q330 380 330 450Z" fill="#8e6fb0"/>
+            <rect x="240" y="340" width="40" height="40" fill="#f6d3b3"/>
+            <circle cx="260" cy="230" r="130" fill="#f6d3b3"/>
+            <ellipse cx="260" cy="172" rx="104" ry="62" fill="#f4b6c2" stroke="#d98a9c" stroke-width="3"/>
+            <path d="M190 160 Q210 140 230 160 T270 160 T310 160 M200 190 Q225 172 250 190 T300 190" stroke="#d98a9c" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <circle cx="215" cy="285" r="5" fill="#333"/><circle cx="305" cy="285" r="5" fill="#333"/>
+            <path d="M240 320 Q260 334 280 320" stroke="#8a4a3a" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            <circle class="a-pulse" style="--dl:1.8s" cx="260" cy="228" r="24" fill="#f2b632" opacity=".6"/>
+            <circle cx="260" cy="228" r="10" fill="#f2b632"/>
+            <g class="a-rise" style="--dl:.6s"><use href="#glp" x="260" y="228"/></g>
+            <g class="a-fade" style="--dl:2s">
+              <path d="M284 222 L430 150" stroke="#062f40" stroke-width="2.5"/>
+              <text x="436" y="148" font-size="17" font-weight="900" fill="#062f40">満腹中枢</text>
+              <text x="436" y="170" font-size="14" font-weight="700" fill="#5b5f66">（脳の視床下部など）</text>
+            </g>
+            <text x="470" y="228" font-size="17" font-weight="900" fill="#062f40">満腹感</text>
+            <rect x="470" y="240" width="280" height="30" rx="15" fill="#eceff1"/>
+            <rect class="a-fill" style="--dl:2.4s" x="470" y="240" width="240" height="30" rx="15" fill="#2f9e6e"/>
+            <g class="a-pop" style="--dl:4s">
+              <rect x="430" y="316" width="330" height="60" rx="30" fill="#fff" stroke="#e8cf98" stroke-width="3"/>
+              <path d="M440 346 L404 330 L446 332Z" fill="#fff"/>
+              <text x="595" y="354" text-anchor="middle" font-size="21" font-weight="900" fill="#062f40">もう、おなかいっぱい</text>
+            </g>
+          </g>
+
+          <!-- 5. 長く効く -->
+          <g class="sc" data-title="⑤ 長く効くしくみ" data-dur="12" data-cap="体の中のGLP-1は、酵素（DPP-4）で数分のうちに分解されます。GLP-1作動薬は壊れにくく作られ、血液中のたんぱく質（アルブミン）にくっついて長く効くので、週1回の注射ですみます。">
+            <rect width="800" height="450" fill="#fff3cf"/>
+            <text x="40" y="58" font-size="26" font-weight="900" fill="#062f40">体のGLP-1は数分で分解。薬は、長く効く</text>
+            <rect x="30" y="86" width="360" height="330" rx="18" fill="#fff"/>
+            <rect x="410" y="86" width="360" height="330" rx="18" fill="#fff"/>
+            <text x="210" y="124" text-anchor="middle" font-size="19" font-weight="900" fill="#5b5f66">体の中のGLP-1</text>
+            <text x="590" y="124" text-anchor="middle" font-size="19" font-weight="900" fill="#17744a">GLP-1作動薬（薬）</text>
+            <g class="a-out" style="--dl:2.4s"><use href="#glp" x="230" y="240" transform="translate(230 240) scale(2) translate(-230 -240)"/></g>
+            <g class="a-split-l" style="--dl:2.4s"><path d="M230 218 A22 22 0 0 0 230 262 Z" fill="#2f9e6e" stroke="#0d4a30" stroke-width="3"/></g>
+            <g class="a-split-r" style="--dl:2.4s"><path d="M234 218 A22 22 0 0 1 234 262 Z" fill="#2f9e6e" stroke="#0d4a30" stroke-width="3"/></g>
+            <g class="a-walk" style="--dl:.4s"><g transform="translate(160 240)"><g class="a-snip" style="--dl:2s"><use href="#scissors"/></g></g></g>
+            <text x="150" y="292" text-anchor="middle" font-size="15" font-weight="700" fill="#5b5f66">酵素 DPP-4</text>
+            <g class="a-pop" style="--dl:3s">
+              <text x="210" y="360" text-anchor="middle" font-size="22" font-weight="900" fill="#d9483b">数分で分解</text>
+            </g>
+            <ellipse cx="660" cy="240" rx="62" ry="44" fill="#bfe6f5" stroke="#6aa9c4" stroke-width="3"/>
+            <text x="660" y="246" text-anchor="middle" font-size="14" font-weight="700" fill="#24527a">アルブミン</text>
+            <path d="M574 240 Q584 226 594 240 T614 240" stroke="#f2b632" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <circle class="a-pulse" style="--dl:1s" cx="548" cy="240" r="30" fill="none" stroke="#f2b632" stroke-width="4" stroke-dasharray="6 5"/>
+            <use href="#glp" x="548" y="240" transform="translate(548 240) scale(2) translate(-548 -240)"/>
+            <g transform="translate(470 240)"><g class="a-ring" style="--dl:2s"><use href="#scissors"/></g></g>
+            <text x="470" y="292" text-anchor="middle" font-size="14" font-weight="700" fill="#5b5f66">切れない！</text>
+            <g class="a-pop" style="--dl:3.6s">
+              <rect x="520" y="318" width="140" height="78" rx="10" fill="#fff" stroke="#d9483b" stroke-width="3"/>
+              <rect x="520" y="318" width="140" height="24" rx="10" fill="#d9483b"/><rect x="520" y="330" width="140" height="12" fill="#d9483b"/>
+              <text x="590" y="336" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">注射は</text>
+              <text x="590" y="382" text-anchor="middle" font-size="28" font-weight="900" fill="#d9483b">週1回</text>
+            </g>
+          </g>
+
+          <!-- 6. マンジャロ -->
+          <g class="sc" data-title="⑥ マンジャロ" data-dur="10" data-cap="マンジャロ（チルゼパチド）は、ひとつの薬でGIPとGLP-1の2つの受容体にはたらく、新しいタイプの薬です。">
+            <rect width="800" height="450" fill="#f4fbf6"/>
+            <text x="40" y="58" font-size="26" font-weight="900" fill="#062f40">マンジャロ：ひとつで、2つの受容体に</text>
+            <rect x="60" y="300" width="680" height="44" rx="22" fill="#fde9e7" stroke="#d9483b" stroke-width="3"/>
+            <text x="400" y="400" text-anchor="middle" font-size="15" font-weight="700" fill="#a8352b">細胞</text>
+            <use href="#cup" fill="#e07b2e" transform="translate(300 304) scale(2)"/>
+            <use href="#cup" fill="#2f9e6e" transform="translate(500 304) scale(2)"/>
+            <text x="300" y="372" text-anchor="middle" font-size="16" font-weight="900" fill="#a35212">GIP受容体</text>
+            <text x="500" y="372" text-anchor="middle" font-size="16" font-weight="900" fill="#0d4a30">GLP-1受容体</text>
+            <g class="a-drop" style="--dl:.8s">
+              <path d="M300 280 H500" stroke="#8e6fb0" stroke-width="12" stroke-linecap="round"/>
+              <circle cx="300" cy="280" r="17" fill="#f2994a" stroke="#a35212" stroke-width="3"/>
+              <circle cx="500" cy="280" r="17" fill="#2f9e6e" stroke="#0d4a30" stroke-width="3"/>
+              <rect x="330" y="236" width="140" height="30" rx="15" fill="#8e6fb0"/>
+              <text x="400" y="257" text-anchor="middle" font-size="15" font-weight="900" fill="#fff">チルゼパチド</text>
+            </g>
+            <g class="a-pop" style="--dl:2.4s"><rect x="90" y="110" width="180" height="48" rx="24" fill="#fff" stroke="#3a7bd5" stroke-width="3"/><text x="180" y="141" text-anchor="middle" font-size="18" font-weight="900" fill="#1f4f96">インスリン ↑</text></g>
+            <g class="a-pop" style="--dl:2.9s"><rect x="310" y="110" width="180" height="48" rx="24" fill="#fff" stroke="#d9483b" stroke-width="3"/><text x="400" y="141" text-anchor="middle" font-size="18" font-weight="900" fill="#d9483b">血糖値 ↓</text></g>
+            <g class="a-pop" style="--dl:3.4s"><rect x="530" y="110" width="180" height="48" rx="24" fill="#fff" stroke="#17744a" stroke-width="3"/><text x="620" y="141" text-anchor="middle" font-size="18" font-weight="900" fill="#17744a">食欲 ↓</text></g>
+            <g class="a-up" style="--dl:4.6s">
+              <text x="400" y="432" text-anchor="middle" font-size="15" font-weight="700" fill="#5b5f66">くらべると…セマグルチド（オゼンピック・ウゴービ）は、GLP-1受容体だけ</text>
+            </g>
+          </g>
+
+          <!-- 7. 最新の薬 -->
+          <g class="sc" data-title="⑦ 最新の薬" data-dur="11" data-cap="さらに、食事や水の制限なく飲める飲み薬や、3つの受容体にはたらく薬の研究も進んでいます。">
+            <rect width="800" height="450" fill="#fff3cf"/>
+            <text x="40" y="58" font-size="26" font-weight="900" fill="#062f40">最新のGLP-1の薬（2026年12月時点）</text>
+            <g class="a-up" style="--dl:.4s">
+              <rect x="30" y="90" width="236" height="320" rx="16" fill="#fff" stroke="#17744a" stroke-width="3"/>
+              <g transform="translate(148 150) rotate(-30)"><rect x="-34" y="-14" width="68" height="28" rx="14" fill="#fff" stroke="#17744a" stroke-width="3"/><path d="M0 -14 H20 A14 14 0 0 1 20 14 H0Z" fill="#17744a"/></g>
+              <text x="148" y="215" text-anchor="middle" font-size="19" font-weight="900" fill="#062f40">経口セマグルチド</text>
+              <text x="148" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#5b5f66">（リベルサスなど）</text>
+              <text x="148" y="275" text-anchor="middle" font-size="15" fill="#062f40">飲み薬・1日1回</text>
+              <text x="148" y="298" text-anchor="middle" font-size="15" fill="#062f40">朝の空腹時に、</text>
+              <text x="148" y="320" text-anchor="middle" font-size="15" fill="#062f40">少しの水で</text>
+              <rect x="50" y="352" width="196" height="34" rx="17" fill="#e3f3ea"/>
+              <text x="148" y="375" text-anchor="middle" font-size="14" font-weight="900" fill="#0d4a30">日本で使用中（糖尿病）</text>
+            </g>
+            <g class="a-up" style="--dl:1.4s">
+              <rect x="282" y="90" width="236" height="320" rx="16" fill="#fff" stroke="#3a7bd5" stroke-width="3"/>
+              <circle cx="400" cy="150" r="26" fill="#fff" stroke="#3a7bd5" stroke-width="3"/><path d="M380 150 H420" stroke="#3a7bd5" stroke-width="3"/>
+              <text x="400" y="215" text-anchor="middle" font-size="18" font-weight="900" fill="#062f40">オルフォルグリプロン</text>
+              <text x="400" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#5b5f66">（小さな分子の飲み薬）</text>
+              <text x="400" y="275" text-anchor="middle" font-size="15" fill="#062f40">食事や水の制限なく</text>
+              <text x="400" y="298" text-anchor="middle" font-size="15" fill="#062f40">いつでも飲める</text>
+              <text x="400" y="320" text-anchor="middle" font-size="15" fill="#062f40">1日1回</text>
+              <rect x="302" y="352" width="196" height="34" rx="17" fill="#e6effa"/>
+              <text x="400" y="375" text-anchor="middle" font-size="13" font-weight="900" fill="#24527a">米国で承認・日本は申請中</text>
+            </g>
+            <g class="a-up" style="--dl:2.4s">
+              <rect x="534" y="90" width="236" height="320" rx="16" fill="#fff" stroke="#d9483b" stroke-width="3"/>
+              <use href="#cup" fill="#e07b2e" x="612" y="162"/><use href="#cup" fill="#2f9e6e" x="652" y="162"/><use href="#cup" fill="#8e6fb0" x="692" y="162"/>
+              <text x="652" y="215" text-anchor="middle" font-size="19" font-weight="900" fill="#062f40">レタトルチド</text>
+              <text x="652" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#5b5f66">（週1回の注射）</text>
+              <text x="652" y="275" text-anchor="middle" font-size="15" fill="#062f40">GIP・GLP-1・</text>
+              <text x="652" y="298" text-anchor="middle" font-size="15" fill="#062f40">グルカゴンの</text>
+              <text x="652" y="320" text-anchor="middle" font-size="15" fill="#062f40">3つにはたらく</text>
+              <rect x="554" y="352" width="196" height="34" rx="17" fill="#fde9e7"/>
+              <text x="652" y="375" text-anchor="middle" font-size="14" font-weight="900" fill="#a8352b">臨床試験中（未承認）</text>
+            </g>
+          </g>
+
+          <!-- 8. 注意 -->
+          <g class="sc" data-title="⑧ 薬剤師から" data-dur="13" data-cap="吐き気・便秘などの副作用、筋肉が減ること、やめた後のリバウンドに注意。薬は道具で、土台は食事と運動です。自己判断で使わず、医師・薬剤師・管理栄養士に相談を。">
+            <rect width="800" height="450" fill="#f3c12f"/>
+            <text x="40" y="58" font-size="26" font-weight="900" fill="#062f40">薬は道具。土台は、食事と運動</text>
+            <use href="#yaku" transform="translate(140 410) scale(1.45)"/>
+            <rect x="270" y="84" width="500" height="290" rx="18" fill="#fff"/>
+            <g font-size="19" font-weight="700" fill="#062f40">
+              <g class="a-pop" style="--dl:.6s"><circle cx="304" cy="124" r="14" fill="#17744a"/><path d="M297 124l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+              <text class="a-fade" style="--dl:.6s" x="330" y="131">吐き気・便秘は、少ない量から慣らす</text>
+              <g class="a-pop" style="--dl:1.6s"><circle cx="304" cy="178" r="14" fill="#17744a"/><path d="M297 178l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+              <text class="a-fade" style="--dl:1.6s" x="330" y="185">水分をこまめに（脱水に注意）</text>
+              <g class="a-pop" style="--dl:2.6s"><circle cx="304" cy="232" r="14" fill="#17744a"/><path d="M297 232l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+              <text class="a-fade" style="--dl:2.6s" x="330" y="239">たんぱく質と運動で、筋肉を守る</text>
+              <g class="a-pop" style="--dl:3.6s"><circle cx="304" cy="286" r="14" fill="#17744a"/><path d="M297 286l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+              <text class="a-fade" style="--dl:3.6s" x="330" y="293">やめると、体重が戻りやすい</text>
+              <g class="a-pop" style="--dl:4.6s"><circle cx="304" cy="340" r="14" fill="#d9483b"/><path d="M297 340l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/></g>
+              <text class="a-fade" style="--dl:4.6s" x="330" y="347" fill="#d9483b">自己判断やネット購入はしない</text>
+            </g>
+            <g class="a-up" style="--dl:5.8s">
+              <rect x="270" y="388" width="500" height="46" rx="23" fill="#d9483b"/>
+              <text x="520" y="418" text-anchor="middle" font-size="18" font-weight="900" fill="#fff">医師・薬剤師・管理栄養士に相談を</text>
+            </g>
+          </g>
+        </svg>
+        <span class="chap-label" id="movie-label" aria-hidden="true">① 食べると</span>
+        <button class="start" id="movie-start" type="button">
+          <span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span>
+          動画を再生する
+          <small>約1分半・音声ガイドもあります</small>
+        </button>
+      </div>
+
+      <p class="caption" id="movie-cap" aria-live="polite">食事をすると、小腸から「インクレチン」というホルモンが出ます。小腸の上のほうからGIP、下のほうからGLP-1。</p>
+      <div class="progress" aria-hidden="true"><span id="movie-bar"></span></div>
+      <div class="ctrl">
+        <button type="button" id="movie-prev" aria-label="前の場面へ">◀ 前へ</button>
+        <button type="button" class="main" id="movie-play">▶ 再生</button>
+        <button type="button" id="movie-next" aria-label="次の場面へ">次へ ▶</button>
+        <button type="button" id="movie-voice" aria-pressed="false">音声ガイド：オフ</button>
+      </div>
+      <ul class="chaps" id="movie-chaps"></ul>
+      <p class="movie-note">※音声ガイドは、お使いの端末の読み上げ機能を使います。</p>
+    </div>
+
+    <details class="script">
+      <summary>動画の内容を文章で読む</summary>
+      <ol>
+        <li><b>食べると：</b>食事をすると、小腸から「インクレチン」というホルモンが出ます。小腸の上のほうからGIP、下のほうからGLP-1。</li>
+        <li><b>すい臓：</b>血糖値が高いときだけインスリンを出させ、血糖値を下げます。血糖値がふつうのときははたらきにくいので、この薬だけでは低血糖を起こしにくいのが特徴です。</li>
+        <li><b>胃：</b>胃の動きをゆっくりにして、食べ物を少しずつ腸へ送り出します。だから、おなかがもちます。</li>
+        <li><b>脳：</b>脳の満腹中枢にはたらいて、食欲をおさえます。少ない量でも「もういいかな」と感じやすくなります。</li>
+        <li><b>長く効くしくみ：</b>体の中のGLP-1は、酵素（DPP-4）で数分のうちに分解されます。GLP-1作動薬は壊れにくく作られ、血液中のたんぱく質（アルブミン）にくっついて長く効くので、週1回の注射ですみます。</li>
+        <li><b>マンジャロ：</b>マンジャロ（チルゼパチド）は、ひとつの薬でGIPとGLP-1の2つの受容体にはたらく、新しいタイプの薬です。</li>
+        <li><b>最新の薬：</b>食事や水の制限なく飲める飲み薬や、3つの受容体にはたらく薬の研究も進んでいます。</li>
+        <li><b>薬剤師から：</b>吐き気・便秘などの副作用、筋肉が減ること、やめた後のリバウンドに注意。薬は道具で、土台は食事と運動です。自己判断で使わず、医師・薬剤師・管理栄養士に相談を。</li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<!-- GLP-1作動薬とは -->
+<section id="what">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">WHAT IS GLP-1</span>
+      <h2>GLP-1作動薬とは</h2>
+      <p>体がもともと出しているホルモンの、はたらきをまねた薬</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">もとは体のホルモン</span>
+        <h3>インクレチンの力を借りる</h3>
+        <p>食事をすると、小腸から「インクレチン」というホルモン（GLP-1とGIP）が出て、血糖値を整えたり、満腹を伝えたりします。GLP-1作動薬は、このGLP-1の受け口（受容体）にはたらく薬です。</p>
+      </div>
+      <div class="card">
+        <span class="tag">3つのはたらき</span>
+        <h3>すい臓・胃・脳に</h3>
+        <p><b>すい臓：</b>血糖値が高いときだけインスリンを出させ、血糖値を上げるグルカゴンをおさえます。<br><b>胃：</b>食べ物をゆっくり送り出します。<br><b>脳：</b>満腹中枢にはたらき、食欲をおさえます。</p>
+      </div>
+      <div class="card">
+        <span class="tag">長く効く工夫</span>
+        <h3>週1回の注射も、飲み薬も</h3>
+        <p>体のGLP-1は数分で分解されますが、薬は壊れにくく作られています。週1回の注射が中心で、1日1回の飲み薬もあります。もともとは2型糖尿病の薬で、今は肥満症の薬としても使われています。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 日本の主な薬 -->
+<section id="drugs">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">IN JAPAN</span>
+      <h2>日本で使われている、主な薬</h2>
+      <p>同じ成分でも、病気によって商品名が分かれています</p>
+    </div>
+    <div class="drug-table">
+      <table>
+        <thead>
+          <tr><th>成分名（一般名）</th><th>主な商品名</th><th>はたらく受容体</th><th>使い方</th><th>日本での主な対象</th></tr>
+        </thead>
+        <tbody>
+          <tr class="dual"><td><b>チルゼパチド</b></td><td><b>マンジャロ</b></td><td><span class="rc gip">GIP</span><span class="rc">GLP-1</span></td><td>週1回の注射</td><td>2型糖尿病</td></tr>
+          <tr class="dual"><td><b>チルゼパチド</b></td><td><b>ゼップバウンド</b></td><td><span class="rc gip">GIP</span><span class="rc">GLP-1</span></td><td>週1回の注射</td><td>肥満症（条件あり）</td></tr>
+          <tr><td>セマグルチド</td><td>オゼンピック</td><td><span class="rc">GLP-1</span></td><td>週1回の注射</td><td>2型糖尿病</td></tr>
+          <tr><td>セマグルチド</td><td>ウゴービ</td><td><span class="rc">GLP-1</span></td><td>週1回の注射</td><td>肥満症（条件あり）</td></tr>
+          <tr><td>セマグルチド</td><td>リベルサス</td><td><span class="rc">GLP-1</span></td><td>1日1回の飲み薬</td><td>2型糖尿病</td></tr>
+          <tr><td>デュラグルチド</td><td>トルリシティ</td><td><span class="rc">GLP-1</span></td><td>週1回の注射</td><td>2型糖尿病</td></tr>
+          <tr><td>リラグルチド</td><td>ビクトーザ</td><td><span class="rc">GLP-1</span></td><td>1日1回の注射</td><td>2型糖尿病</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">※肥満症の薬（ゼップバウンド・ウゴービ）は、高血圧・脂質異常症・2型糖尿病などがあり、食事療法・運動療法を続けても十分な効果がない人のうち、BMIや肥満に関連する健康障害の数などの条件を満たす場合に、決められた医療機関で使われます。見た目のための「やせ薬」ではありません。</p>
+  </div>
+</section>
+
+<!-- マンジャロ -->
+<section id="mounjaro">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">MOUNJARO</span>
+      <h2>マンジャロ（チルゼパチド）とは</h2>
+      <p>GIPとGLP-1、2つの受容体にはたらく薬</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">しくみ</span>
+        <h3>ひとつの薬で、2つに</h3>
+        <p>チルゼパチドは、GIP受容体とGLP-1受容体の両方にはたらくように作られた薬です。インスリンの分泌をうながして血糖値を下げ、食欲をおさえます。2型糖尿病の薬が「マンジャロ」、肥満症の薬が「ゼップバウンド」で、成分は同じです。</p>
+      </div>
+      <div class="card">
+        <span class="tag">研究の結果</span>
+        <h3>72週で、体重が平均約21%減</h3>
+        <div class="big-num">約21<small>%</small></div>
+        <p>糖尿病のない肥満の人を対象にした研究（SURMOUNT-1）では、いちばん多い量（15mg）を72週使った人の体重が平均で約21%減りました（偽薬では約3%）。ただし、食事と運動の指導を一緒に受けたうえでの結果です。</p>
+      </div>
+      <div class="card">
+        <span class="tag">使い方</span>
+        <h3>少ない量から、少しずつ</h3>
+        <p>週1回、おなかや太ももなどに自分で注射します。吐き気などを起こしにくくするため、少ない量（2.5mg）から始めて、4週間ごとに様子を見ながら増やします。量は医師が決めます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 最新の動き -->
+<section id="new">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">WHAT'S NEW</span>
+      <h2>最新の動き（2026年12月時点）</h2>
+      <p>飲み薬と、さらに多くの受容体にはたらく薬へ</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="status us">米国で承認／日本は申請中</span>
+        <h3>オルフォルグリプロン（飲み薬）</h3>
+        <p>ペプチド（たんぱく質のなかま）ではない、小さな分子のGLP-1作動薬です。食事や水の制限なく、1日1回いつでも飲めるのが特徴です。米国では2026年4月に肥満症の薬（Foundayo）として承認され、日本でも承認申請が行われています。</p>
+      </div>
+      <div class="card">
+        <span class="status us">飲み薬の広がり</span>
+        <h3>経口セマグルチド</h3>
+        <p>日本では、2型糖尿病の飲み薬「リベルサス」として使われています。朝の空腹時に、コップ半分ほどの水で飲み、30分は飲食をひかえる必要があります。米国では2025年12月に、肥満症向けの飲み薬（Wegovyの錠剤）も承認されました。</p>
+      </div>
+      <div class="card">
+        <span class="status dev">臨床試験中（未承認）</span>
+        <h3>レタトルチドなど、次の世代</h3>
+        <p>GIP・GLP-1に加えて、エネルギーの消費に関わるグルカゴンの受容体にもはたらく「3つの受容体の薬」レタトルチドが、臨床試験中です。セマグルチドと、満腹に関わる別のホルモン（アミリン）の薬を組み合わせた「カグリセマ」の開発も進んでいます。</p>
+      </div>
+    </div>
+    <p class="table-note">※承認の状況は国や時期によって変わります。最新の情報は、医療機関や添付文書でご確認ください。</p>
+  </div>
+</section>
+
+<!-- 注意点 -->
+<section id="care">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">FROM A PHARMACIST</span>
+      <h2>薬剤師から：知っておきたい注意点</h2>
+      <p>よく効く薬だからこそ、正しく、安全に</p>
+    </div>
+    <ul class="checks">
+      <li><b>吐き気・便秘・下痢などの胃腸の症状</b>使い始めや、量を増やしたときに出やすい副作用です。少ない量から慣らし、食事は少なめ・ゆっくりに。つらいときは自己判断で続けず相談を。</li>
+      <li><b>脱水に注意</b>吐き気や下痢、食事量の減少で水分が足りなくなると、腎臓に負担がかかることがあります。水分はこまめにとりましょう。</li>
+      <li><b>すぐ受診が必要な症状</b>背中まで響くような強い腹痛（急性膵炎のおそれ）、右上腹部の痛みや発熱（胆のうの病気のおそれ）、ひどい便秘とおなかの張り（腸閉塞のおそれ）があれば、すぐに医療機関へ。</li>
+      <li><b>低血糖</b>この薬だけでは低血糖は起こりにくいですが、インスリンや一部の飲み薬（SU薬など）と一緒に使うと起こりやすくなります。</li>
+      <li><b>筋肉も減りやすい</b>減った体重の一部は、筋肉などの除脂肪量です。たんぱく質をしっかりとり、運動を続けて、筋肉を守りましょう。高齢の方は特に注意が必要です。</li>
+      <li><b>やめると体重が戻りやすい</b>研究では、薬をやめた1年後に、減った体重の多くが戻ったと報告されています。食事と運動の習慣づくりが、何よりの土台です。</li>
+      <li><b>手術・胃カメラ・妊娠のとき</b>胃に食べ物が残りやすいため、手術や内視鏡の前には使っていることを必ず伝えて。妊娠中は使いません。妊娠を考えている方は、早めに医師に相談を。</li>
+      <li><b>自己判断・ネット購入はしない</b>美容・やせる目的での適応外の使用は、関係する学会も注意を呼びかけています。個人輸入やネットで買った薬には、偽物がまぎれていることも。必ず医療機関で。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ファスティングとの関係 -->
+<section id="fasting">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">WITH FASTING</span>
+      <h2>ファスティングとの関係</h2>
+      <p>薬を使っている間の断食は、自己判断でしない</p>
+    </div>
+    <div class="sengen">
+      <h3>GLP-1作動薬を使っている方は、<span class="aka">断食の前に必ず相談</span>を。</h3>
+      <p>GLP-1作動薬を使うと、食欲が落ち、食べる量が自然と少なくなります。そこにさらに断食を重ねると、脱水や栄養不足、筋肉の減少が進みやすくなります。糖尿病の薬と一緒に使っている方は、低血糖のおそれもあります。</p>
+      <p>薬も、ファスティングも、目的は同じ「健康な体と、続けられる食習慣」です。どちらか一方に頼るのではなく、主治医・薬剤師・管理栄養士と相談しながら、あなたに合った方法を選びましょう。</p>
+      <p>ゆいまーるファスティングでは、お薬を使っている方には、始める前に主治医への相談をおすすめしています。</p>
+    </div>
+    <div class="join">
+      <p class="btns">
+        <a href="./#howto" class="btn">ファスティングのやり方・注意点</a>
+        <a href="./" class="btn btn-sub">トップページへ</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 出典 -->
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">SOURCES</span>
+      <h2>出典</h2>
+    </div>
+    <ul class="sources">
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/35658024/" target="_blank" rel="noopener">Jastreboff AM, et al. Tirzepatide Once Weekly for the Treatment of Obesity (SURMOUNT-1). N Engl J Med 2022</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/33567185/" target="_blank" rel="noopener">Wilding JPH, et al. Once-Weekly Semaglutide in Adults with Overweight or Obesity (STEP 1). N Engl J Med 2021</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/35441470/" target="_blank" rel="noopener">Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide (STEP 1 extension). Diabetes Obes Metab 2022</a></li>
+      <li><a href="https://pubmed.ncbi.nlm.nih.gov/38078870/" target="_blank" rel="noopener">Aronne LJ, et al. Continued Treatment With Tirzepatide for Maintenance of Weight Reduction (SURMOUNT-4). JAMA 2024</a></li>
+      <li><a href="https://www.carenet.com/news/general/carenet/60364" target="_blank" rel="noopener">ケアネット「チルゼパチドが『肥満症』を効能または効果として4月11日に発売」（2025年）</a></li>
+      <li><a href="https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayotm-orforglipron-only-glp-1-pill" target="_blank" rel="noopener">Eli Lilly: FDA approves Lilly's Foundayo (orforglipron)（2026年4月）</a></li>
+      <li><a href="https://pj.jiho.jp/article/254706" target="_blank" rel="noopener">じほう「リリー、オルフォルグリプロンの国内申請を公表」</a></li>
+      <li><a href="https://www.pmda.go.jp/PmdaSearch/iyakuDetail/GeneralList/2499422G1024" target="_blank" rel="noopener">PMDA 医療用医薬品 情報検索（チルゼパチド）</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="disc"><strong>ご注意：</strong>このページは薬のしくみを知っていただくための一般的な情報で、特定の製品をすすめるものではありません。個別の診断・治療に代わるものではありません。薬の使用や中止は、必ず医師・薬剤師にご相談ください。動画はイメージです。</p>
+    <p style="margin-bottom:6px">当サイトでは、アクセス状況の把握のためGoogleアナリティクスを利用しています。</p>
+    <p>© 2026 ゆいまーるファスティング</p>
+  </div>
+</footer>
+
+<script src="philosophy.js"></script>
+<script src="dx-hospital.js"></script>
+</body>
+</html>
