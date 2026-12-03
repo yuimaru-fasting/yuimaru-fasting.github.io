@@ -584,6 +584,12 @@
   .ichibun .more{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 14px}
   .ichibun .more a{font-weight:700;font-size:14px;color:var(--aka);text-decoration:none;border-bottom:2px solid var(--kiiro)}
   .ichibun .cards{margin-top:10px}
+
+  /* もっと見る（長いところをたたむ） */
+  .js-more .more-box:not(.is-open){display:none}
+  .more-wrap{margin-top:22px}
+  .profile .more-wrap{text-align:left;margin-top:12px}
+  @media(max-width:720px){.profile .more-wrap{text-align:center}}
 </style>
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 </head>
@@ -665,6 +671,7 @@
       <div class="cost-stat"><div class="num">3<small>%</small></div><div class="label">Weight loss at which test results<br>start to improve</div></div>
     </div>
 
+    <div class="more-box">
     <div class="cards">
       <div class="card">
         <span class="tag">Working-age adults today</span>
@@ -694,6 +701,8 @@
       <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">See the pharmacist-guided prevention program</a></p>
     </div>
     <p class="cost-src">Sources: <a href="https://ryukyushimpo.jp/national/entry-5035817.html" target="_blank" rel="noopener">Okinawa Prefectural Health and Nutrition Survey FY2024 (Ryukyu Shimpo)</a> / <a href="https://www.mhlw.go.jp/stf/newpage_45540.html" target="_blank" rel="noopener">Ministry of Health, Labour and Welfare: National Health and Nutrition Survey 2023</a> / <a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-iryohi/23/" target="_blank" rel="noopener">Ministry of Health, Labour and Welfare: Overview of National Medical Care Expenditure FY2023</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/12119572/" target="_blank" rel="noopener">Int J Obes 2002 (Ohsaki Study)</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/25263836/" target="_blank" rel="noopener">Obes Res Clin Pract 2014</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/21593294/" target="_blank" rel="noopener">Diabetes Care 2011</a></p>
+    </div>
+    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="See the details and our approach" data-close="Close"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">See the details and our approach</span></button></p>
   </div>
 </section>
 
@@ -751,6 +760,7 @@
       <p class="ippo-note">If you have a chronic condition, take medication, or are pregnant or breastfeeding, please read the <a href="#howto">checklist</a> and consult a doctor, pharmacist or registered dietitian before starting.</p>
     </div>
 
+    <div class="more-box">
     <div class="sub-head">
       <span class="en">ISLAND WISDOM</span>
       <h3>The Island's Fasting Almanac</h3>
@@ -780,6 +790,8 @@
         <p>After a run of feasts — New Year, Shimi, Obon — switch to light meals like rice porridge and soups. A gentle "island reset."</p>
       </div>
     </div>
+    </div>
+    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="See the island fasting calendar" data-close="Close"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">See the island fasting calendar</span></button></p>
   </div>
 </section>
 
@@ -1028,6 +1040,7 @@
     </div>
 
     <!-- Benefits of nuchigusui fruits during fasting -->
+    <div class="more-box">
     <div class="herb-effect" id="herb-effect">
       <h3>How <i>nuchigusui</i> fruits can help while you fast</h3>
       <p class="lead">Fruits are not magic that multiplies the effects of fasting. But they can make fasting <b>safer and easier to stick with</b>. Here is what you can reasonably expect at each stage of the schedule, explained by a pharmacist.</p>
@@ -1070,6 +1083,8 @@
       </ul>
       <p class="src">References: National Institute of Health and Nutrition (Japan), "Safety and Efficacy of Health Foods" database (HFNet); Consumer Affairs Agency information on Foods for Specified Health Uses (FOSHU)</p>
     </details>
+    </div>
+    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="See how fruits help while you fast" data-close="Close"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">See how fruits help while you fast</span></button></p>
   </div>
 </section>
 
@@ -1100,6 +1115,7 @@
     </div>
     <p class="note" style="text-align:center;margin-top:14px">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/15986358/" target="_blank" rel="noopener">Arthritis Rheum 2005</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/24065013/" target="_blank" rel="noopener">JAMA 2013 (IDEA trial)</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/20007994/" target="_blank" rel="noopener">Am J Epidemiol 2010</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/38037331/" target="_blank" rel="noopener">JOSPT 2023</a></p>
 
+    <div class="more-box">
     <div class="story" style="margin-top:34px">
       <h3 class="mincho" style="color:var(--umi-deep);font-size:21px;margin-bottom:12px">My story | Plantar fasciitis (personal experience)</h3>
       <p>My heel pain wouldn't go away, and I was diagnosed with plantar fasciitis. Even shockwave therapy didn't relieve it. The turning point was losing weight and doing rehab. Little by little the pain eased, and I felt firsthand what the research says.</p>
@@ -1112,6 +1128,8 @@
         </ul>
       </div>
     </div>
+    </div>
+    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="Read my own story" data-close="Close"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">Read my own story</span></button></p>
   </div>
 </section>
 
@@ -1184,6 +1202,7 @@
         <h3 class="nickname">(Nickname)</h3>
         <p class="role">Pharmacist / Based in Okinawa / Postpartum mom</p>
         <p>I have worked as a pharmacist at a prefectural hospital, conducted clinical research at a university hospital, and served as a managing pharmacist at a community pharmacy. My motto: "correctly, safely, steadily."</p>
+        <div class="more-box">
         <p><b>The day I made up my mind.</b> I tripped over my own feet on a flat road and fell, and it was a real shock to realize "I can't lift my feet properly anymore." Now, after my second baby, I'm aiming to lose 10 kg in 3 months, using the same method that helped me lose 10 kg after my first.</p>
         <p>I want to fit into the clothes I love. I want to heal my body's aches. I want better test results. Everyone's reason is different. Losing weight doesn't just change your body; it builds confidence and helps you feel more positive. Starting from your own turning point, seeing it through together with friends, and blooming in your own way, each person can learn to create their own joy. That's the kind of platform I want this to be.</p>
         <p>Going forward, I will help move healthcare in Okinawa forward through research centered on data analysis.</p>
@@ -1193,6 +1212,8 @@
           <li>Training &amp; certifications in nutrition, emergency care, and clinical research</li>
           <li>Born and raised in Okinawa</li>
         </ul>
+        </div>
+        <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="Read more" data-close="Close"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">Read more</span></button></p>
         <p style="margin-top:8px"><a href="#kiroku" style="font-weight:700">See my log ↓</a></p>
       </div>
     </div>
@@ -1414,6 +1435,42 @@ setTimeout(() => document.getElementById("pFill").style.width = rate + "%", 200)
   }
 })();
 
+/* もっと見る：長いところをたたんでおき、ボタンやリンクで開く */
+(function(){
+  document.documentElement.classList.add("js-more");
+  const btnOf = box => box.nextElementSibling.querySelector(".more-btn");
+  function set(box, open){
+    const b = btnOf(box);
+    box.classList.toggle("is-open", open);
+    b.setAttribute("aria-expanded", open);
+    b.querySelector(".label").textContent = open ? b.dataset.close : b.dataset.open;
+    if (open) dispatchEvent(new Event("scroll"));
+  }
+  document.querySelectorAll(".more-box").forEach(box => {
+    const b = btnOf(box);
+    b.addEventListener("click", () => {
+      const open = !box.classList.contains("is-open");
+      set(box, open);
+      if (!open) b.scrollIntoView({block: "center"});
+    });
+  });
+  // リンク先がたたまれた中にあるときは、開いてから移動
+  function reveal(id, smooth){
+    const t = id && document.getElementById(id);
+    const box = t && t.closest(".more-box");
+    if (!box || box.classList.contains("is-open")) return false;
+    set(box, true);
+    requestAnimationFrame(() => t.scrollIntoView({behavior: smooth ? "smooth" : "auto"}));
+    return true;
+  }
+  document.addEventListener("click", e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a && reveal(a.getAttribute("href").slice(1), true)) { e.preventDefault(); history.replaceState(null, "", a.getAttribute("href")); }
+  });
+  if (location.hash) reveal(decodeURIComponent(location.hash.slice(1)), false);
+  addEventListener("hashchange", () => reveal(decodeURIComponent(location.hash.slice(1)), true));
+})();
+
 /* 動き：スクロールでふわっと表示・数字のカウントアップ */
 (function(){
   if (!window.matchMedia || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -1436,6 +1493,7 @@ setTimeout(() => document.getElementById("pFill").style.width = rate + "%", 200)
     const h = window.innerHeight;
     const atBottom = h + window.scrollY >= document.documentElement.scrollHeight - 4;
     pending = pending.filter(el => {
+      if (!el.getClientRects().length) return true;
       if (atBottom || el.getBoundingClientRect().top < h * 0.92) { show(el); return false; }
       return true;
     });

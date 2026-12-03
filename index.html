@@ -584,6 +584,12 @@
   .ichibun .more{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 14px}
   .ichibun .more a{font-weight:700;font-size:14px;color:var(--aka);text-decoration:none;border-bottom:2px solid var(--kiiro)}
   .ichibun .cards{margin-top:10px}
+
+  /* もっと見る（長いところをたたむ） */
+  .js-more .more-box:not(.is-open){display:none}
+  .more-wrap{margin-top:22px}
+  .profile .more-wrap{text-align:left;margin-top:12px}
+  @media(max-width:720px){.profile .more-wrap{text-align:center}}
 </style>
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 </head>
@@ -666,6 +672,7 @@
       <div class="cost-stat"><div class="num">3<small>%</small></div><div class="label">検査値の改善が見えはじめる<br>減量の目安</div></div>
     </div>
 
+    <div class="more-box">
     <div class="cards">
       <div class="card">
         <span class="tag">現役世代の今</span>
@@ -695,6 +702,8 @@
       <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">薬剤師が伴走する予防プログラムを見る</a></p>
     </div>
     <p class="cost-src">出典：<a href="https://ryukyushimpo.jp/national/entry-5035817.html" target="_blank" rel="noopener">沖縄県 県民健康・栄養調査 2024年度（琉球新報）</a>／<a href="https://www.mhlw.go.jp/stf/newpage_45540.html" target="_blank" rel="noopener">厚生労働省「令和5年 国民健康・栄養調査」</a>／<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-iryohi/23/" target="_blank" rel="noopener">厚生労働省「令和5年度 国民医療費の概況」</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/12119572/" target="_blank" rel="noopener">Int J Obes 2002（大崎研究）</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/25263836/" target="_blank" rel="noopener">Obes Res Clin Pract 2014</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/21593294/" target="_blank" rel="noopener">Diabetes Care 2011</a></p>
+    </div>
+    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="くわしい数字と、予防の考え方を見る" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">くわしい数字と、予防の考え方を見る</span></button></p>
   </div>
 </section>
 
@@ -752,6 +761,7 @@
       <p class="ippo-note">持病がある・お薬を飲んでいる・妊娠中や授乳中の方は、始める前に<a href="#howto">確認事項</a>を見て、医師・薬剤師・管理栄養士にご相談ください。</p>
     </div>
 
+    <div class="more-box">
     <div class="sub-head">
       <span class="en">ISLAND WISDOM</span>
       <h3>島の断食ごよみ</h3>
@@ -781,6 +791,8 @@
         <p>お正月・シーミー・旧盆など、ごちそうが続いたあとは、おかゆや汁ものの軽い食事に。ゆるやかな「島のリセット」です。</p>
       </div>
     </div>
+    </div>
+    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="島の断食ごよみを見る" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">島の断食ごよみを見る</span></button></p>
   </div>
 </section>
 
@@ -1029,6 +1041,7 @@
 
     </div>
 
+    <div class="more-box">
     <!-- 断食中にぬちぐすいを取り入れる効果 -->
     <div class="herb-effect" id="herb-effect">
       <h3>断食中に「ぬちぐすい」を取り入れる効果</h3>
@@ -1072,6 +1085,8 @@
       </ul>
       <p class="src">参考：国立健康・栄養研究所「健康食品」の安全性・有効性情報（HFNet）、消費者庁 特定保健用食品の情報</p>
     </details>
+    </div>
+    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="断食中に果実を取り入れる効果を見る" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">断食中に果実を取り入れる効果を見る</span></button></p>
   </div>
 </section>
 
@@ -1102,6 +1117,7 @@
     </div>
     <p class="note" style="text-align:center;margin-top:14px">出典：<a href="https://pubmed.ncbi.nlm.nih.gov/15986358/" target="_blank" rel="noopener">Arthritis Rheum 2005</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/24065013/" target="_blank" rel="noopener">JAMA 2013（IDEA試験）</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/20007994/" target="_blank" rel="noopener">Am J Epidemiol 2010</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/38037331/" target="_blank" rel="noopener">JOSPT 2023</a></p>
 
+    <div class="more-box">
     <div class="story" style="margin-top:34px">
       <h3 class="mincho" style="color:var(--umi-deep);font-size:21px;margin-bottom:12px">わたしの場合｜足底腱膜炎（個人の体験です）</h3>
       <p>かかとの痛みが続き「足底腱膜炎」と診断。体外衝撃波治療でも痛みは引きませんでした。転機は、体重を落とすこととリハビリ。少しずつ痛みがやわらぎ、研究で言われていることを自分の体で実感しました。</p>
@@ -1114,6 +1130,8 @@
         </ul>
       </div>
     </div>
+    </div>
+    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="わたしの場合（足底腱膜炎）を読む" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">わたしの場合（足底腱膜炎）を読む</span></button></p>
   </div>
 </section>
 
@@ -1186,6 +1204,7 @@
         <h3 class="nickname">（ニックネーム）</h3>
         <p class="role">薬剤師／沖縄在住／産後ママ</p>
         <p>県立病院で薬剤師として勤務し、大学病院で臨床研究に携わり、調剤薬局では管理薬剤師を務めてきました。モットーは「正しく、安全に、着実に」。</p>
+        <div class="more-box">
         <p><b>覚悟を決めた日。</b>平らな道で足をひっかけて転び、「足が上がらなくなっている」ことに大きなショックを受けました。1人目の産後に−10kgを達成した方法で、2人目の産後の今、3か月で−10kgをめざしています。</p>
         <p>着たい洋服を着たい。体の痛みを治したい。検査値をよくしたい。きっかけは人それぞれです。体重が減ると、体が変わるだけでなく、自信がついて気持ちも前向きになります。それぞれの転機から仲間とともにやりぬき、自分らしい花を咲かせながら、一人ひとりが自分で喜びを創っていける。ここを、そんなプラットフォームにしたいと思っています。</p>
         <p>そしてこれからは、データの分析を中心とした研究を通して、沖縄のヘルスケアを前へ進めていきます。</p>
@@ -1195,6 +1214,8 @@
           <li>栄養・救急・臨床研究の研修・資格</li>
           <li>沖縄生まれ・沖縄育ち</li>
         </ul>
+        </div>
+        <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="続きを読む" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">続きを読む</span></button></p>
         <p style="margin-top:8px"><a href="#kiroku" style="font-weight:700">記録を見る ↓</a></p>
       </div>
     </div>
@@ -1416,6 +1437,42 @@ setTimeout(() => document.getElementById("pFill").style.width = rate + "%", 200)
   }
 })();
 
+/* もっと見る：長いところをたたんでおき、ボタンやリンクで開く */
+(function(){
+  document.documentElement.classList.add("js-more");
+  const btnOf = box => box.nextElementSibling.querySelector(".more-btn");
+  function set(box, open){
+    const b = btnOf(box);
+    box.classList.toggle("is-open", open);
+    b.setAttribute("aria-expanded", open);
+    b.querySelector(".label").textContent = open ? b.dataset.close : b.dataset.open;
+    if (open) dispatchEvent(new Event("scroll"));
+  }
+  document.querySelectorAll(".more-box").forEach(box => {
+    const b = btnOf(box);
+    b.addEventListener("click", () => {
+      const open = !box.classList.contains("is-open");
+      set(box, open);
+      if (!open) b.scrollIntoView({block: "center"});
+    });
+  });
+  // リンク先がたたまれた中にあるときは、開いてから移動
+  function reveal(id, smooth){
+    const t = id && document.getElementById(id);
+    const box = t && t.closest(".more-box");
+    if (!box || box.classList.contains("is-open")) return false;
+    set(box, true);
+    requestAnimationFrame(() => t.scrollIntoView({behavior: smooth ? "smooth" : "auto"}));
+    return true;
+  }
+  document.addEventListener("click", e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a && reveal(a.getAttribute("href").slice(1), true)) { e.preventDefault(); history.replaceState(null, "", a.getAttribute("href")); }
+  });
+  if (location.hash) reveal(decodeURIComponent(location.hash.slice(1)), false);
+  addEventListener("hashchange", () => reveal(decodeURIComponent(location.hash.slice(1)), true));
+})();
+
 /* 動き：スクロールでふわっと表示・数字のカウントアップ */
 (function(){
   if (!window.matchMedia || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -1438,6 +1495,7 @@ setTimeout(() => document.getElementById("pFill").style.width = rate + "%", 200)
     const h = window.innerHeight;
     const atBottom = h + window.scrollY >= document.documentElement.scrollHeight - 4;
     pending = pending.filter(el => {
+      if (!el.getClientRects().length) return true;
       if (atBottom || el.getBoundingClientRect().top < h * 0.92) { show(el); return false; }
       return true;
     });
