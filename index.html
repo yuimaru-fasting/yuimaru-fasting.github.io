@@ -627,6 +627,10 @@
   .goyomi-photo{display:block;width:calc(100% + 28px);max-width:none;height:auto;aspect-ratio:16/10;object-fit:cover;margin:-16px -14px 12px}
   .chara .fruit-photo{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 12px rgba(90,60,0,.18)}
   .herb-card:hover .chara .fruit-photo{animation:boing .7s ease}
+  /* ロゴ：長い名前がスマホで収まるように */
+  @media(max-width:520px){nav .logo-txt b{font-size:15px;letter-spacing:.02em}}
+  @media(max-width:420px){nav .logo-txt b{font-size:14px}}
+  @media(max-width:380px){nav .logo-txt b{font-size:12.5px;letter-spacing:0}nav .logo-txt small{font-size:9px;letter-spacing:0}}
 </style>
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 </head>
@@ -634,7 +638,7 @@
 
 <nav>
   <div class="wrap nav-top">
-    <a href="#top" class="logo"><img src="logo-mark.svg" alt="" width="36" height="36"><span class="logo-txt"><b>ぬちぐすい</b><small>Nuchigusui Data Lab</small></span></a>
+    <a href="#top" class="logo"><img src="logo-mark.svg" alt="" width="36" height="36"><span class="logo-txt"><b>ぬちぐすいデータラボ</b><small>Nuchigusui Data Lab</small></span></a>
     <div class="nav-right">
       <div class="lang-toggle" role="group" aria-label="言語 / Language">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>

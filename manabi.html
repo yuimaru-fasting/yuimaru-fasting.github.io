@@ -160,6 +160,10 @@
   footer{background:var(--ki);border-top:1px solid rgba(0,0,0,.1);color:var(--cha);font-size:13px;padding:34px 0;text-align:center}
   footer .disc{max-width:720px;margin:0 auto 14px;text-align:left;line-height:1.8}
   footer strong{color:var(--sumi)}
+  /* ロゴ：長い名前がスマホで収まるように */
+  @media(max-width:520px){nav .logo-txt b{font-size:15px;letter-spacing:.02em}}
+  @media(max-width:420px){nav .logo-txt b{font-size:14px}}
+  @media(max-width:380px){nav .logo-txt b{font-size:12.5px;letter-spacing:0}nav .logo-txt small{font-size:9px;letter-spacing:0}}
 </style>
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 </head>
@@ -167,7 +171,7 @@
 
 <nav>
   <div class="wrap">
-    <a href="./" class="logo"><img src="logo-mark.svg" alt="" width="36" height="36"><span class="logo-txt"><b>ぬちぐすい</b><small>Nuchigusui Data Lab</small></span></a>
+    <a href="./" class="logo"><img src="logo-mark.svg" alt="" width="36" height="36"><span class="logo-txt"><b>ぬちぐすいデータラボ</b><small>Nuchigusui Data Lab</small></span></a>
     <a href="./" class="back">トップページへ</a>
   </div>
   <div class="toc">

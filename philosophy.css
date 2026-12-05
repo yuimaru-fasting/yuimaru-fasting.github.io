@@ -148,3 +148,8 @@ footer strong{color:var(--sumi)}
 }
 @keyframes minsa{from{background-position:0 0}to{background-position:292px 0}}
 @keyframes leaf{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+
+/* ロゴ：長い名前がスマホで収まるように（日本語ページ） */
+@media(max-width:520px){html[lang="ja"] nav .logo-txt b{font-size:15px;letter-spacing:.02em}}
+@media(max-width:420px){html[lang="ja"] nav .logo-txt b{font-size:14px}}
+@media(max-width:380px){html[lang="ja"] nav .logo-txt b{font-size:12.5px;letter-spacing:0}html[lang="ja"] nav .logo-txt small{font-size:9px;letter-spacing:0}}
