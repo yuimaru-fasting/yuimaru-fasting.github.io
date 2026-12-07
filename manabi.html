@@ -164,6 +164,12 @@
   @media(max-width:520px){nav .logo-txt b{font-size:15px;letter-spacing:.02em}}
   @media(max-width:420px){nav .logo-txt b{font-size:14px}}
   @media(max-width:380px){nav .logo-txt b{font-size:12.5px;letter-spacing:0}nav .logo-txt small{font-size:9px;letter-spacing:0}}
+  /* ===== コンパクト化：たたむ ===== */
+  details.more-fold{margin-top:18px}
+  details.more-fold>summary{list-style:none;cursor:pointer;display:block;width:max-content;max-width:100%;margin:0 auto 18px;background:#fff;border:2px solid var(--umi-deep,#062f40);color:var(--umi-deep,#062f40);font-weight:700;border-radius:999px;padding:10px 22px}
+  details.more-fold>summary::-webkit-details-marker{display:none}
+  details.more-fold>summary::before{content:"＋ "}
+  details.more-fold[open]>summary::before{content:"－ "}
 </style>
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 </head>
@@ -193,7 +199,7 @@
   <div class="wrap">
     <span class="eyebrow">中高生のための特設ページ</span>
     <h1>授業で習うことは、<br><span class="aka">薬学</span>につながっている</h1>
-    <p class="lead">薬学は、薬を通して「体のしくみ」と「化学」をつなぐ学問です。このページでは、細胞が古い部品をリサイクルする「<b>オートファジー</b>」、細胞の「若返り」、そして断食をテーマに、理科・化学・保健・英語・数学などの授業が薬学とどうつながっているのかを、薬剤師がやさしく紹介します。</p>
+    <p class="lead">オートファジーや断食をテーマに、<br>理科・化学・保健・英語・数学が、薬学とどうつながるかを紹介します。</p>
     <p class="who">文：沖縄の薬剤師（ぬちぐすいデータラボ）</p>
   </div>
 </header>
@@ -226,9 +232,7 @@
     </div>
 
     <div class="panel">
-      <p>わたしたちの体は、およそ数十兆個の<b>細胞</b>でできています。細胞の中では、タンパク質などの部品が毎日つくられ、使われ、古くなっていきます。</p>
-      <p>そこで細胞は、古くなった部品や、こわれた部品をまとめて分解し、<b>材料（アミノ酸など）にもどして、また新しい部品づくりに使います</b>。これがオートファジーです。ごみを燃やすのではなく、<b class="mk">分別してリサイクルする</b>イメージです。</p>
-      <p>このしくみは、<b>栄養が足りないとき（おなかがすいたとき）に、より活発になる</b>ことが、動物や細胞の実験でわかっています。外から材料が入ってこないぶん、自分の中にあるもので何とかしようとするのです。</p>
+      <p>細胞は、古くなった部品を分解して、<b>材料にもどして再利用</b>します。ごみを燃やすのではなく、<b class="mk">分別してリサイクルする</b>イメージ。おなかがすいたとき、より活発になることが、動物や細胞の実験でわかっています。</p>
     </div>
 
     <ol class="steps" aria-label="オートファジーの流れ">
@@ -298,6 +302,9 @@
         <p class="unit"><b>習うところ：</b>中学理科「酸・アルカリとイオン」／高校「化学」の高分子化合物、酵素、金属イオン</p>
       </article>
 
+      </div>
+    <details class="more-fold"><summary>ほかの教科も見る（あと6つ）</summary>
+    <div class="subjects">
       <article class="subj s-bio2">
         <span class="tag">生物基礎</span>
         <h3>空腹のときの「血糖」とエネルギー</h3>
@@ -368,6 +375,8 @@
         <p class="unit"><b>習うところ：</b>中学「比例・データの活用」／高校「数学Ⅰ」データの分析、「数学Ⅱ」指数関数</p>
       </article>
     </div>
+    </details>
+
   </div>
 </section>
 
@@ -453,9 +462,8 @@
       <p>化学と生物をつなぎ、人の健康を守る</p>
     </div>
     <div class="panel">
-      <p>薬学は、<b>薬がどうやって体にはたらくのか</b>、<b>どうすれば安全に使えるのか</b>、<b>新しい薬をどうつくるのか</b>を学ぶ学問です。化学・生物・物理・数学・英語、そして人とのコミュニケーションまで、学校で学ぶことのほとんどが役に立ちます。</p>
-      <p>薬剤師になるには、大学の薬学部（<b>6年制</b>）で学び、国家試験に合格する必要があります。薬局や病院だけでなく、新しい薬の研究・開発、食品や化粧品の安全を守る仕事、学校の環境衛生を守る<b>学校薬剤師</b>など、活躍の場は広がっています。</p>
-      <p>オートファジーのように、細胞の中のしくみが明らかになると、それを手がかりに新しい薬や治療が生まれるかもしれません。<b class="mk">いま授業で習っていることが、未来の薬につながっています。</b></p>
+      <p>薬学は、<b>薬がどう体にはたらくか</b>、<b>どう安全に使うか</b>、<b>新しい薬をどうつくるか</b>を学ぶ学問。薬剤師になるには、薬学部（<b>6年制</b>）で学び、国家試験に合格します。</p>
+      <p><b class="mk">いま授業で習っていることが、未来の薬につながっています。</b></p>
     </div>
   </div>
 </section>
@@ -500,11 +508,15 @@
       <li>大隅良典さんは、なぜ「酵母」を使って研究したのだろう？<small>ヒント：酵母は細胞1つの生き物。人の細胞と共通するしくみも多い。</small></li>
       <li>リソソームの中は、なぜ酸性になっているのだろう？<small>ヒント：酵素の最適pH、もし外にもれ出したら…？</small></li>
       <li>家にある薬の説明書を見て、「食前・食後・食間」のどれになっているか調べてみよう。<small>ヒント：なぜそのタイミングなのか、薬局で薬剤師に質問してみるのもおすすめ。</small></li>
+      </ol>
+    <details class="more-fold"><summary>ほかのヒントも見る</summary>
+    <ol class="q-list" start="4">
       <li>植物や微生物から生まれた薬を調べてみよう。<small>例：アスピリン、ペニシリン、ラパマイシン</small></li>
       <li>「breakfast」のように、食べ物や体に関する英単語の語源を調べてみよう。<small>例：lunch、dinner、vitamin、protein</small></li>
       <li>世界の断食文化では、だれが断食をしなくてよいとされているだろう？<small>ヒント：子ども・妊婦・病気の人への配慮から見える考え方。</small></li>
       <li>家族の1週間の「夕ごはんの時間」と「朝ごはんの時間」を記録して、あいだの時間をグラフにしてみよう。<small>※自分の食事を減らす実験はしないこと。</small></li>
     </ol>
+    </details>
   </div>
 </section>
 
@@ -515,6 +527,7 @@
       <span class="en">GLOSSARY</span>
       <h2>用語ミニ辞典</h2>
     </div>
+    <details class="more-fold"><summary>用語ミニ辞典をひらく</summary>
     <dl class="words">
       <div><dt>オートファジー（自食作用）</dt><dd>細胞が自分の古い部品を膜で包み、分解して再利用するしくみ。</dd></div>
       <div><dt>リソソーム</dt><dd>分解酵素が入った細胞小器官。中は酸性。植物や酵母では液胞が同じような役目をもつ。</dd></div>
@@ -529,6 +542,7 @@
       <div><dt>代謝（薬の）</dt><dd>体の中で、主に肝臓の酵素によって薬が別の物質に変えられること。</dd></div>
       <div><dt>半減期</dt><dd>体の中の薬の量（濃さ）が半分になるまでの時間。</dd></div>
     </dl>
+    </details>
 
     <p class="src">参考：<a href="https://www.nobelprize.org/prizes/medicine/2016/press-release/" target="_blank" rel="noopener">ノーベル財団 2016年生理学・医学賞 発表資料</a>／研究の最新情報はトップページの「<a href="./#research">研究のいま</a>」もごらんください。</p>
 

@@ -153,3 +153,9 @@ footer strong{color:var(--sumi)}
 @media(max-width:520px){html[lang="ja"] nav .logo-txt b{font-size:15px;letter-spacing:.02em}}
 @media(max-width:420px){html[lang="ja"] nav .logo-txt b{font-size:14px}}
 @media(max-width:380px){html[lang="ja"] nav .logo-txt b{font-size:12.5px;letter-spacing:0}html[lang="ja"] nav .logo-txt small{font-size:9px;letter-spacing:0}}
+
+/* ===== コンパクト化：カードのアイコン ===== */
+.card .pic{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--sora,#e6f5ef);color:var(--umi-deep);margin-bottom:10px}
+.card .pic svg{width:30px;height:30px}
+.cards .card:nth-child(2) .pic{background:#fde8e4;color:var(--sango)}
+.cards .card:nth-child(3) .pic{background:#fff4d6;color:#8a5a00}
