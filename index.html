@@ -11,8 +11,8 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ぬちぐすいデータラボ｜島の恵みと世界の断食文化を、データで創薬へ</title>
-<meta property="og:title" content="ぬちぐすいデータラボ｜島の恵みと世界の断食文化を、データで創薬へ">
+<title>ぬちぐすいデータラボ｜島の恵みと世界の断食文化を、データでぬちぐすいへ</title>
+<meta property="og:title" content="ぬちぐすいデータラボ｜島の恵みと世界の断食文化を、データでぬちぐすいへ">
 <meta property="og:description" content="沖縄の薬草・食材（ぬちぐすい）と、世界で受け継がれてきた断食の知恵を、医療データで読み解く。地域・医療・研究がゆいまーる（助け合い）でつながり、創薬と島の経済へ。個人向けには、薬剤師が伴走するファスティング「ゆいまーるファスティング」をおこなっています。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yuimaru-fasting.github.io/">
@@ -160,7 +160,8 @@
 
   /* カード */
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .cards.two{grid-template-columns:repeat(2,1fr);max-width:820px;margin:0 auto}
+  @media(max-width:820px){.cards,.cards.two{grid-template-columns:1fr}}
   .card{background:#fff;border-radius:14px;padding:26px 22px;border-top:4px solid var(--umi)}
   .card h3{font-size:20px;color:var(--umi-deep);margin-bottom:8px}
   .card .tag{display:inline-block;font-size:12px;background:var(--suna);border:1px solid var(--line);border-radius:999px;padding:0 10px;margin-bottom:10px;color:var(--hai)}
@@ -662,9 +663,8 @@
       <li><a href="#history">断食の歴史</a></li>
       <li><a href="#faq">よくある質問</a></li>
       <li><a href="#research">研究のいま</a></li>
-      <li><a href="manabi.html">中高生向け：教科と薬学</a></li>
+      <li><a href="#yakugaku">薬学の学び</a></li>
       <li><a href="dx-hospital.html">理想のDX病院</a></li>
-      <li><a href="glp1.html">マンジャロ・アライのしくみ</a></li>
       <li><a href="#herb">果実図鑑</a></li>
       <li><a href="#herb-effect">断食と果実</a></li>
       <li><a href="#story">痛みと体重</a></li>
@@ -680,7 +680,7 @@
   <div class="wrap">
    <div class="hero-text">
     <span class="eyebrow">ぬちぐすいデータラボ</span>
-    <h1><span>島の恵みと、</span><span>世界の断食文化。</span><br><span>データと<span class="aka">ゆいまーる</span>でつなぎ、</span><span>創薬へ。</span></h1>
+    <h1><span>島の恵みと、</span><span>世界の断食文化。</span><br><span>データと<span class="aka">ゆいまーる</span>でつなぎ、</span><span>ぬちぐすいへ。</span></h1>
     <p class="lead">沖縄の薬草・食材（ぬちぐすい）と、<br>世界で受け継がれてきた断食の知恵を、医療データで読み解く。<br>地域・医療・研究がゆいまーる（助け合い）でつながり、<br>創薬と島の経済へ。</p>
     <div class="hero-actions">
       <a href="#programs" class="btn btn-main">取り組みを見る</a>
@@ -1173,12 +1173,31 @@
         <p class="src">出典：<a href="https://doaj.org/article/07535cae9755447cbf16d32138fdada8" target="_blank" rel="noopener">Nature Communications 2024</a>／<a href="https://www.researchgate.net/publication/391597820_Intermittent_time-restricted_eating_may_increase_autophagic_flux_in_humans_an_exploratory_analysis" target="_blank" rel="noopener">J Physiol 2025</a></p>
       </div>
     </div>
-    <a class="dx-link" href="glp1.html">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
-      <span class="tx"><em>薬剤師の解説動画</em><b>マンジャロ・GLP-1作動薬とアライのしくみ</b><small>しくみと注意点を動画で</small></span>
-      <span class="go" aria-hidden="true">→</span>
-    </a>
-    <p style="text-align:center;margin-top:28px"><a href="manabi.html" class="btn">中高生向け特設ページ「教科とつながる薬学」<br><small style="font-weight:500">オートファジー・細胞の若返り・断食を、授業とつなげてやさしく解説</small></a></p>
+  </div>
+</section>
+
+<!-- 薬学の学び（中高生向け・マンジャロとアライ） -->
+<section id="yakugaku" class="bg-ki">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">LEARN PHARMACY</span>
+      <h2>薬学の学び</h2>
+      <p>体と薬のしくみを、薬剤師がやさしく解説</p>
+    </div>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">中高生向け</span>
+        <h3>教科とつながる薬学</h3>
+        <p>授業で習うことは、薬学にどうつながる？ オートファジー・細胞の若返り・断食を、授業とつなげてやさしく解説します。</p>
+        <a class="card-link" href="manabi.html">学びのページへ →</a>
+      </div>
+      <div class="card">
+        <span class="tag">薬剤師の解説動画</span>
+        <h3>マンジャロ・GLP-1作動薬とアライのしくみ</h3>
+        <p>「やせる注射」や薬局で買えるやせ薬は、体の中で何をしているの？ しくみと注意点を動画で解説します。</p>
+        <a class="card-link" href="glp1.html">解説ページへ →</a>
+      </div>
+    </div>
   </div>
 </section>
 

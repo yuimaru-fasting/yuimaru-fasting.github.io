@@ -11,8 +11,8 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nuchigusui Data Lab | Island gifts and the world's fasting traditions, through data toward new medicines</title>
-<meta property="og:title" content="Nuchigusui Data Lab | Island gifts and the world's fasting traditions, through data toward new medicines">
+<title>Nuchigusui Data Lab | Island gifts and the world's fasting traditions, through data toward nuchigusui</title>
+<meta property="og:title" content="Nuchigusui Data Lab | Island gifts and the world's fasting traditions, through data toward nuchigusui">
 <meta property="og:description" content="We read Okinawa's medicinal herbs and foods (nuchigusui) and the fasting wisdom passed down around the world through medical data. With community, healthcare and research connected by yuimaru (mutual help), we work toward drug discovery and the island's economy. For individuals, we run Yuimaru Fasting, a pharmacist-guided fasting program.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yuimaru-fasting.github.io/en.html">
@@ -160,7 +160,8 @@
 
   /* カード */
   .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  @media(max-width:820px){.cards{grid-template-columns:1fr}}
+  .cards.two{grid-template-columns:repeat(2,1fr);max-width:820px;margin:0 auto}
+  @media(max-width:820px){.cards,.cards.two{grid-template-columns:1fr}}
   .card{background:#fff;border-radius:14px;padding:26px 22px;border-top:4px solid var(--umi)}
   .card h3{font-size:20px;color:var(--umi-deep);margin-bottom:8px}
   .card .tag{display:inline-block;font-size:12px;background:var(--suna);border:1px solid var(--line);border-radius:999px;padding:0 10px;margin-bottom:10px;color:var(--hai)}
@@ -651,7 +652,6 @@
       <li><a href="#economy">Obesity &amp; the Economy</a></li>
       <li><a href="#course">Prevention Program</a></li>
       <li><a href="dx-hospital-en.html">The Ideal DX Hospital</a></li>
-      <li><a href="glp1-en.html">How Mounjaro &amp; Alli Work</a></li>
       <li><a href="#fasting">Yuimaru Fasting</a></li>
       <li><a href="#ichibun">In 1 Minute</a></li>
       <li><a href="#ippo">Start Tonight</a></li>
@@ -660,6 +660,7 @@
       <li><a href="#history">History of Fasting</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="#research">Research Today</a></li>
+      <li><a href="#yakugaku">Learning Pharmacy</a></li>
       <li><a href="#herb">Fruit Guide</a></li>
       <li><a href="#herb-effect">Fruits &amp; Fasting</a></li>
       <li><a href="#story">Pain &amp; Weight</a></li>
@@ -675,7 +676,7 @@
   <div class="wrap">
    <div class="hero-text">
     <span class="eyebrow">Nuchigusui Data Lab</span>
-    <h1><span>The island's gifts&nbsp;</span><span>and the world's fasting traditions.</span><br><span>Linked by data and <span class="aka">yuimaru</span>,&nbsp;</span><span>toward new medicines.</span></h1>
+    <h1><span>The island's gifts&nbsp;</span><span>and the world's fasting traditions.</span><br><span>Linked by data and <span class="aka">yuimaru</span>,&nbsp;</span><span>toward <i>nuchigusui</i>.</span></h1>
     <p class="lead">We read Okinawa's medicinal herbs and foods (<i>nuchigusui</i>, "medicine for life") and the fasting wisdom passed down around the world through medical data.<br>With community, healthcare and research connected by <i>yuimaru</i> (mutual help),<br>we work toward drug discovery and the island's economy.</p>
     <div class="hero-actions">
       <a href="#programs" class="btn btn-main">See our programs</a>
@@ -1168,11 +1169,31 @@
         <p class="src">Sources: <a href="https://doaj.org/article/07535cae9755447cbf16d32138fdada8" target="_blank" rel="noopener">Nature Communications 2024</a> / <a href="https://www.researchgate.net/publication/391597820_Intermittent_time-restricted_eating_may_increase_autophagic_flux_in_humans_an_exploratory_analysis" target="_blank" rel="noopener">J Physiol 2025</a></p>
       </div>
     </div>
-    <a class="dx-link" href="glp1-en.html">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
-      <span class="tx"><em>A pharmacist's explainer movie</em><b>How Mounjaro, GLP-1 Medicines and Alli Work</b><small>How they work and what to watch out for, in movies</small></span>
-      <span class="go" aria-hidden="true">→</span>
-    </a>
+  </div>
+</section>
+
+<!-- 薬学の学び（中高生向け・マンジャロとアライ） -->
+<section id="yakugaku" class="bg-ki">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">LEARN PHARMACY</span>
+      <h2>Learning Pharmacy</h2>
+      <p>How the body and medicines work, explained simply by a pharmacist</p>
+    </div>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">For students</span>
+        <h3>Pharmacy and School Subjects</h3>
+        <p>How do school lessons connect to pharmacy? An easy guide to autophagy, cell renewal and fasting, linked to what you learn in class (Japanese).</p>
+        <a class="card-link" href="manabi.html">Go to the page →</a>
+      </div>
+      <div class="card">
+        <span class="tag">A pharmacist's explainer movie</span>
+        <h3>How Mounjaro, GLP-1 Medicines and Alli Work</h3>
+        <p>What do "weight-loss injections" and a weight-loss pill sold at pharmacies actually do in the body? How they work and what to watch out for, in movies.</p>
+        <a class="card-link" href="glp1-en.html">See the explainer →</a>
+      </div>
+    </div>
   </div>
 </section>
 
