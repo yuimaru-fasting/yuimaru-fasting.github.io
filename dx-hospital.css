@@ -152,3 +152,16 @@ details.script li{margin:6px 0}
 .cat{display:inline-block;align-self:flex-start;font-size:13px;font-weight:700;letter-spacing:.06em;color:#fff;border-radius:999px;padding:3px 14px;margin-bottom:10px;background:var(--sango)}
 .cat.yobo{background:var(--midori)}
 .sec-head .cat{margin:8px auto 4px}
+
+/* ===== この1台の指針 ===== */
+.shishin{max-width:900px;margin:0 auto 24px;background:#fff;border-radius:18px;padding:22px 24px;box-shadow:0 6px 18px rgba(90,60,0,.12);border-top:6px solid var(--sango)}
+.shishin h3{text-align:center;color:var(--umi-deep);font-size:clamp(19px,2.6vw,24px);margin-bottom:14px}
+.shishin ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.shishin li{text-align:center;line-height:1.6}
+.shishin li b{display:block;color:var(--umi-deep);font-size:16px;margin-bottom:4px}
+.shishin li span:not(.pic){font-size:14px;color:var(--sumi)}
+.shishin .pic{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#e6f5ef;color:var(--umi-deep);margin:0 auto 8px}
+.shishin li:nth-child(2) .pic{background:#fde8e4;color:var(--sango)}
+.shishin li:nth-child(3) .pic{background:#fff4d6;color:#8a5a00}
+.shishin .pic svg{width:28px;height:28px}
+@media(max-width:700px){.shishin ul{grid-template-columns:1fr}.shishin li{display:grid;grid-template-columns:56px 1fr;gap:12px;text-align:left;align-items:center}.shishin .pic{margin:0;grid-row:span 2}}
