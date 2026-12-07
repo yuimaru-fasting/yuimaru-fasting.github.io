@@ -11,13 +11,13 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ぬちぐすいデータラボ｜島の恵みと世界の断食文化を、データでぬちぐすいへ</title>
-<meta property="og:title" content="ぬちぐすいデータラボ｜島の恵みと世界の断食文化を、データでぬちぐすいへ">
-<meta property="og:description" content="沖縄の薬草・食材（ぬちぐすい）と、世界で受け継がれてきた断食の知恵を、医療データで読み解く。地域・医療・研究がゆいまーる（助け合い）でつながり、創薬と島の経済へ。個人向けには、薬剤師が伴走するファスティング「ゆいまーるファスティング」をおこなっています。">
+<title>ぬちぐすいデータラボ｜島の恵みと世界の断食文化を、データで届ける医療へ</title>
+<meta property="og:title" content="ぬちぐすいデータラボ｜島の恵みと世界の断食文化を、データで届ける医療へ">
+<meta property="og:description" content="沖縄の薬草・食材（ぬちぐすい）と、世界で受け継がれてきた断食の知恵を、医療データで読み解く。地域・医療・研究がゆいまーる（助け合い）でつながり、創薬と島の経済へ。個人向けには、国家資格をもつ医療者が伴走するファスティング「ゆいまーるファスティング」をおこなっています。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yuimaru-fasting.github.io/">
 <meta property="og:site_name" content="ぬちぐすいデータラボ">
-<meta name="description" content="沖縄の薬草・食材（ぬちぐすい）と、世界で受け継がれてきた断食の知恵を、医療データで読み解く。地域・医療・研究がゆいまーる（助け合い）でつながり、創薬と島の経済へ。個人向けには、薬剤師が伴走するファスティング「ゆいまーるファスティング」をおこなっています。">
+<meta name="description" content="沖縄の薬草・食材（ぬちぐすい）と、世界で受け継がれてきた断食の知恵を、医療データで読み解く。地域・医療・研究がゆいまーる（助け合い）でつながり、創薬と島の経済へ。個人向けには、国家資格をもつ医療者が伴走するファスティング「ゆいまーるファスティング」をおこなっています。">
 <link rel="alternate" hreflang="en" href="https://yuimaru-fasting.github.io/en.html">
 <link rel="alternate" hreflang="ja" href="https://yuimaru-fasting.github.io/">
 <link rel="alternate" hreflang="x-default" href="https://yuimaru-fasting.github.io/">
@@ -632,6 +632,34 @@
   @media(max-width:520px){nav .logo-txt b{font-size:15px;letter-spacing:.02em}}
   @media(max-width:420px){nav .logo-txt b{font-size:14px}}
   @media(max-width:380px){nav .logo-txt b{font-size:12.5px;letter-spacing:0}nav .logo-txt small{font-size:9px;letter-spacing:0}}
+  /* ===== コンパクト化：カードのアイコン・図 ===== */
+  .card .pic{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--sora);color:var(--umi-deep);margin-bottom:10px}
+  .card .pic svg{width:30px;height:30px}
+  .cards .card:nth-child(2) .pic{background:#fde8e4;color:var(--sango)}
+  .cards .card:nth-child(3) .pic{background:#fff4d6;color:#8a5a00}
+  .icon-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:820px;margin:0 auto}
+  .icon-row li{list-style:none;background:#fff;border-radius:14px;padding:20px 14px;text-align:center;font-weight:700;color:var(--umi-deep);line-height:1.6;box-shadow:0 6px 18px rgba(90,60,0,.12)}
+  .icon-row li .pic{margin:0 auto 8px;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--sora)}
+  .icon-row li .pic svg{width:30px;height:30px}
+  .icon-row li small{display:block;font-weight:500;font-size:13px;color:var(--hai)}
+  @media(max-width:620px){.icon-row{grid-template-columns:1fr}.icon-row li{display:flex;align-items:center;gap:12px;text-align:left}.icon-row li .pic{margin:0;flex-shrink:0}}
+  .flow3{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:10px;max-width:860px;margin:0 auto 22px}
+  .flow3 .f{background:#fff;border-radius:14px;padding:16px 12px;text-align:center;box-shadow:0 6px 18px rgba(90,60,0,.12);border-top:4px solid var(--umi)}
+  .flow3 .f:nth-of-type(2){border-top-color:var(--sango)}
+  .flow3 .f:nth-of-type(3){border-top-color:var(--kusa)}
+  .flow3 .f b{display:block;font-size:13px;color:var(--hai);letter-spacing:.04em}
+  .flow3 .f strong{display:block;font-size:19px;color:var(--umi-deep);line-height:1.5}
+  .flow3 .f span{display:block;font-size:13.5px;color:var(--sumi);line-height:1.6}
+  .flow3 .ar{font-size:24px;font-weight:900;color:var(--sango)}
+  .flow-note{text-align:center;font-size:15px;margin:-8px auto 22px}
+  .flow-note b{color:var(--sango)}
+  @media(max-width:720px){.flow3{grid-template-columns:1fr}.flow3 .ar{transform:rotate(90deg);text-align:center}}
+  .kcal{margin-top:10px}
+  .kcal .row{display:grid;grid-template-columns:6.6em 1fr;white-space:nowrap;align-items:center;gap:8px;font-size:12.5px;color:var(--hai);line-height:1.4}
+  .kcal .row+.row{margin-top:6px}
+  .kcal .bar{height:16px;border-radius:999px;background:var(--umi);position:relative}
+  .kcal .bar.up{background:var(--sango)}
+  .kcal .bar em{position:absolute;left:calc(100% + 6px);top:-1px;font-style:normal;font-weight:700;font-size:12px;color:var(--umi-deep);white-space:nowrap}
 </style>
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 </head>
@@ -652,26 +680,15 @@
   <div class="nav-menu">
     <ul>
       <li><a href="#programs">取り組み</a></li>
-      <li><a href="#cost">沖縄の肥満と医療費</a></li>
-      <li><a href="#economy">沖縄の肥満と経済力</a></li>
-      <li><a href="#course">予防プログラム</a></li>
-      <li><a href="#fasting">ゆいまーるファスティング</a></li>
-      <li><a href="#ichibun">1分でわかる</a></li>
+      <li><a href="#cost">沖縄の肥満</a></li>
       <li><a href="#ippo">まずは今夜から</a></li>
-      <li><a href="#about">ファスティングとは・やり方</a></li>
+      <li><a href="#about">ファスティングとは</a></li>
       <li><a href="#appetite">断食と食欲</a></li>
-      <li><a href="#history">断食の歴史</a></li>
       <li><a href="#faq">よくある質問</a></li>
-      <li><a href="#research">研究のいま</a></li>
-      <li><a href="#yakugaku">薬学の学び</a></li>
-      <li><a href="dx-hospital.html">理想のDX病院</a></li>
       <li><a href="#herb">果実図鑑</a></li>
-      <li><a href="#herb-effect">断食と果実</a></li>
-      <li><a href="#story">痛みと体重</a></li>
-      <li><a href="#note">note記事</a></li>
+      <li><a href="dx-hospital.html">理想のDX病院</a></li>
+      <li><a href="#course">予防プログラム</a></li>
       <li><a href="#profile">プロフィール</a></li>
-      <li><a href="philosophy.html">私の想い</a></li>
-      <li><a href="#kiroku">体重の記録</a></li>
     </ul>
   </div>
 </nav>
@@ -680,14 +697,12 @@
   <div class="wrap">
    <div class="hero-text">
     <span class="eyebrow">ぬちぐすいデータラボ</span>
-    <h1><span>島の恵みと、</span><span>世界の断食文化。</span><br><span>データと<span class="aka">ゆいまーる</span>でつなぎ、</span><span>ぬちぐすいへ。</span></h1>
-    <p class="lead">沖縄の薬草・食材（ぬちぐすい）と、<br>世界で受け継がれてきた断食の知恵を、医療データで読み解く。<br>地域・医療・研究がゆいまーる（助け合い）でつながり、<br>創薬と島の経済へ。</p>
+    <h1><span>島の恵みと、</span><span>世界の断食文化。</span><br><span>データと<span class="aka">ゆいまーる</span>でつなぎ、</span><span>届ける医療へ。</span></h1>
+    <p class="lead">沖縄の薬草・食材（ぬちぐすい）と、<br>世界の断食の知恵を、医療データで読み解く。<br>救急車とモバイルファーマシーで、医療を届ける。</p>
     <div class="hero-actions">
       <a href="#programs" class="btn btn-main">取り組みを見る</a>
       <a href="#fasting" class="btn btn-sub">個人向け：ゆいまーるファスティング</a>
       <a href="#ippo" class="hero-link">まずは今夜から、12時間 →</a>
-      <a href="#ichibun" class="hero-link">1分でわかるファスティング →</a>
-      <a href="#herb-effect" class="hero-link">断食中に果実を取り入れる効果 →</a>
     </div>
    </div>
     <img class="hero-photo" src="profile.jpg" alt="薬剤師 SHOKO の写真">
@@ -710,21 +725,24 @@
     </div>
     <div class="cards">
       <div class="card">
-        <span class="tag">個人向け</span>
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.3-9.3-8.8A5.2 5.2 0 0 1 12 6a5.2 5.2 0 0 1 9.3 5.2C19 15.7 12 20 12 20z"/></svg></span>
+        <span class="tag">予防</span>
         <h3>ゆいまーるファスティング</h3>
-        <p>薬剤師が伴走する、沖縄の生活習慣病予防。特別な商品は使わず、ふだんの飲食物で、仲間と一緒に。</p>
+        <p>医療者が伴走する、ふだんの飲食物での生活習慣病予防。</p>
         <a class="card-link" href="#fasting">プログラムを見る →</a>
       </div>
       <div class="card">
-        <span class="tag">医療・地域</span>
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17V7h11v10M13 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/><path d="M7.5 9v4M5.5 11h4"/></svg></span>
+        <span class="tag">救急・災害</span>
         <h3>理想のDX病院：救急車と薬局を1台に</h3>
-        <p>時間も、いのち。救急車とモバイルファーマシーを1台にし、病院とデータでつなぐ構想です。救急のとき、ふだん、災害のときを、病院と一緒に支えます。</p>
+        <p>救急車とモバイルファーマシーを1台に。複数の病院とデータでつなぐ構想です。</p>
         <a class="card-link" href="dx-hospital.html">DX病院のページへ →</a>
       </div>
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
         <span class="tag">情報発信</span>
         <h3>AIとデータで、確かな情報を</h3>
-        <p>AIを活用して、論文や公的な統計、同意をいただいたデータを整理・分析。医療者が中身を確かめ、出典を示して、大げさにせず、わかりやすくお届けします。</p>
+        <p>論文や統計をAIで整理し、医療者が確かめて、出典つきでお届けします。</p>
         <a class="card-link" href="#research">研究のいまを見る →</a>
       </div>
     </div>
@@ -773,9 +791,9 @@
         <li><b>目標は見た目ではなく、健診の数値。</b>まずは体重の3%（60kgの人で約1.8kg）から、血圧・血糖・脂質の改善を目指します</li>
         <li><b>予防は、本人だけのものではありません。</b>生活習慣病を防ぐことは、将来の通院やお薬を減らし、家族や地域の負担を軽くする可能性があります</li>
         <li><b>一人ひとりの減量の積み重ねが、沖縄の医療費を支えうる。</b>ただし、効果の大きさは研究でもまだ議論が続いています</li>
-        <li><b>薬剤師が、安全を確かめながら伴走します。</b>お薬を飲んでいる方は、減量で量の見直しが必要になることも。必要なときは主治医への相談をすすめます</li>
+        <li><b>国家資格をもつ医療者が、食事と安全を確かめながら伴走します。</b>お薬を飲んでいる方は、減量で量の見直しが必要になることも。必要なときは主治医への相談をすすめます</li>
       </ul>
-      <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">薬剤師が伴走する予防プログラムを見る</a></p>
+      <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">国家資格をもつ医療者が伴走する予防プログラムを見る</a></p>
     </div>
     <p class="cost-src">出典：<a href="https://ryukyushimpo.jp/national/entry-5035817.html" target="_blank" rel="noopener">沖縄県 県民健康・栄養調査 2024年度（琉球新報）</a>／<a href="https://www.mhlw.go.jp/stf/newpage_45540.html" target="_blank" rel="noopener">厚生労働省「令和5年 国民健康・栄養調査」</a>／<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-iryohi/23/" target="_blank" rel="noopener">厚生労働省「令和5年度 国民医療費の概況」</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/12119572/" target="_blank" rel="noopener">Int J Obes 2002（大崎研究）</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/25263836/" target="_blank" rel="noopener">Obes Res Clin Pract 2014</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/21593294/" target="_blank" rel="noopener">Diabetes Care 2011</a></p>
     </div>
@@ -823,7 +841,7 @@
         <li><b>健康とお金は影響しあいます。</b>どちらが原因かは一つに決められません。数字は全国の調査で、沖縄だけの損失額はまだ示されていません</li>
         <li><b>まずは健診で数値を知ることから。</b>特別な商品は使わず、ふだんの飲食物で予防します</li>
       </ul>
-      <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">薬剤師が伴走する予防プログラムを見る</a></p>
+      <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">国家資格をもつ医療者が伴走する予防プログラムを見る</a></p>
     </div>
     <p class="cost-src">出典：<a href="https://www.esri.cao.go.jp/jp/sna/data/data_list/kenmin/files/contents/main_2022.html" target="_blank" rel="noopener">内閣府「県民経済計算（令和4年度）」</a>／<a href="https://www.mhlw.go.jp/content/10900000/H26-gaiyou.pdf" target="_blank" rel="noopener">厚生労働省「平成26年 国民健康・栄養調査」</a>／<a href="https://jsite.mhlw.go.jp/okinawa-roudoukyoku/hourei_seido_tetsuzuki/anzen_eisei/suisinirai.html" target="_blank" rel="noopener">沖縄労働局（定期健康診断の有所見率）</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/31970914/" target="_blank" rel="noopener">Obesity 2020</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/29394196/" target="_blank" rel="noopener">J Occup Environ Med 2018</a></p>
     </div>
@@ -839,9 +857,13 @@
       <h2>ゆいまーるファスティング</h2>
       <p>ぬちぐすいデータラボの、個人向けプログラムです</p>
     </div>
-    <div class="cost-msg" style="margin-top:0">
-      <p>薬剤師が安全を確かめながら、仲間と記録を見せ合って進める、沖縄の生活習慣病予防です。特別な商品は使わず、ふだんの飲食物でおこないます。</p>
-      <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">参加のしかたを見る</a></p>
+    <div style="margin-top:0">
+      <ul class="icon-row">
+        <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.3-9.3-8.8A5.2 5.2 0 0 1 12 6a5.2 5.2 0 0 1 9.3 5.2C19 15.7 12 20 12 20z"/></svg></span>国家資格をもつ医療者が伴走<small>食事・お薬・体の安全を確認</small></li>
+        <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4"/></svg></span>ふだんの飲食物で<small>特別な商品は使いません</small></li>
+        <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M13.5 20a4 4 0 0 1 8 0"/></svg></span>仲間と記録を見せ合う<small>ゆいまーるで続ける</small></li>
+      </ul>
+      <p style="margin-top:18px;text-align:center"><a href="#course" class="btn" style="margin-top:0">参加のしかたを見る</a></p>
     </div>
   </div>
 </section>
@@ -944,7 +966,14 @@
       <h2>ファスティング（断食）とは・やり方</h2>
       <p>「食べない」ではなく「整える」時間</p>
     </div>
-    <p class="about-lead">決めた期間、固形の食事を控えて、食習慣を見直すきっかけにする方法です。大切なのは<b>「最初の3日間」と「回復期」</b>。効果をあおらず、注意点もお伝えします。体調が最優先です。<br>高い酵素ドリンクやプロテインは使わず、<b>ふだんの飲み物・食べ物でおこなう</b>のが私のモットーです。</p>
+    <div class="flow3" aria-label="ファスティングの流れ">
+      <div class="f"><b>1日目</b><strong>準備期</strong><span>夕食だけ抜く</span></div>
+      <div class="ar" aria-hidden="true">→</div>
+      <div class="f"><b>2〜3日目</b><strong>ファスティング期</strong><span>野菜ジュース・豆乳などの液体で</span></div>
+      <div class="ar" aria-hidden="true">→</div>
+      <div class="f"><b>4日目から</b><strong>回復期</strong><span>おかゆから、ゆっくり戻す</span></div>
+    </div>
+    <p class="flow-note"><b>1か月を1クール</b>に、<b>3か月</b>。高い酵素ドリンクやプロテインは使わず、<b>ふだんの飲食物で</b>。</p>
     <div class="med med-list med-check" id="medical">
       <h3>始める前に｜薬剤師からの確認事項</h3>
       <ul>
@@ -1007,19 +1036,25 @@
 
     <div class="cards">
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
         <span class="tag">空腹のリズム</span>
         <h3>空腹は「いつもの食事の時間」にやってくる</h3>
-        <p>食欲を高めるホルモン（グレリン）は、24時間何も食べなくても、ふだんの食事の時間に上がり、しばらくすると自然に下がりました。全体としては少しずつ下がっていきました（6人の小さな研究）。</p>
+        <p>食欲ホルモンは、ふだんの食事の時間に上がり、しばらくすると自然に下がります。</p>
       </div>
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10c2.5-3 5-3 7.5 0s5 3 7.5 0 3.5-2.5 5-1.5"/><path d="M2 16c2.5-2 5-2 7.5 0s5 2 7.5 0 3.5-1.5 5-1"/></svg></span>
         <span class="tag">慣れ</span>
         <h3>空腹は、慣れるとやわらぐことも</h3>
-        <p>断食日に約500kcalだけ食べる「1日おき断食」では、肥満の人の断食日の空腹感が2週目までに減りました。一方、まったく食べない1日おき断食では空腹感が減らなかった研究もあり、人によって違います。</p>
+        <p>続けるうちに、空腹がやわらぐ人もいます。感じ方には個人差があります。</p>
       </div>
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4"/></svg></span>
         <span class="tag">断食のあと</span>
         <h3>断食のあとも、食べる量は少し増えるだけ。合わせると、とる量は減る</h3>
-        <p>36時間の断食のあと、翌日に食べた量は約480kcal増えただけで、断食で減った約2,900kcalのごく一部でした。ただし朝ごはんでは、脂っこいものを選びがちでした。</p>
+        <div class="kcal" role="img" aria-label="36時間の断食で減った量は約2,900kcal、翌日に増えた量は約480kcal">
+          <div class="row"><span>断食で減った</span><div class="bar" style="width:62%"><em>約2,900kcal</em></div></div>
+          <div class="row"><span>翌日に増えた</span><div class="bar up" style="width:10%"><em>約480kcal</em></div></div>
+        </div>
       </div>
     </div>
 
@@ -1066,25 +1101,28 @@
     </div>
     <div class="cards">
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>
         <span class="tag">古代〜</span>
         <h3>祈りと修行の断食</h3>
-        <p>イスラム教のラマダンやキリスト教の四旬節など、多くの宗教で続く習慣。日本でも仏教や修験道の修行として行われてきました。</p>
+        <p>ラマダンや四旬節、仏教の修行など、世界の宗教で続く習慣。</p>
       </div>
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a4 4 0 0 0 8 0v-2"/><circle cx="18" cy="12" r="2"/></svg></span>
         <span class="tag">20世紀</span>
         <h3>医療と暮らしの中へ</h3>
-        <p>ドイツでは1920年代から医師の管理のもとで広まり、日本でも昭和に各地で「断食道場」ができました。</p>
+        <p>ドイツで医師の管理のもと広まり、日本にも「断食道場」が。</p>
       </div>
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/></svg></span>
         <span class="tag">現代</span>
         <h3>研究と新しいスタイル</h3>
-        <p>2016年、大隅良典さんがオートファジーの研究でノーベル賞を受賞。「16時間断食」など続けやすい方法が広まっています。</p>
+        <p>2016年、オートファジーの研究がノーベル賞に。続けやすい方法が広まっています。</p>
       </div>
       <div class="card" style="grid-column:1/-1;border-top-color:var(--sango)">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20c0-9 6-15 15-15 0 9-6 15-15 15z"/><path d="M5 20l8-8"/></svg></span>
         <span class="tag">沖縄</span>
         <h3>長寿の島と「腹八分目」</h3>
-        <p>1970年代に始まった「沖縄百寿者研究」によると、昔のお年寄りは野菜・いも・豆腐を中心に「腹八分目」で食べ、目安より10〜15%ほど少ないカロリーで暮らしていたと推定されています。</p>
-        <p style="margin-top:10px">食生活の変化とともに順位は下がり、2000年に男性26位（26ショック）、2015年には男性36位・女性7位に。昔の食べ方に、見直すヒントがありそうです。</p>
+        <p>昔のお年寄りは、野菜・いも・豆腐中心の「腹八分目」。食の変化とともに、長寿の順位は下がりました（2000年 男性26位）。昔の食べ方に、見直すヒントがあります。</p>
         <p style="margin-top:10px;font-size:13px;color:var(--hai)">出典：<a href="https://www.okinawaprogram.com/study.html" target="_blank" rel="noopener" style="color:var(--umi)">沖縄百寿者研究</a>／<a href="https://sp.m.jiji.com/english/show/19768" target="_blank" rel="noopener" style="color:var(--umi)">時事通信「長寿県沖縄」今は昔</a></p>
       </div>
     </div>
@@ -1153,10 +1191,9 @@
         <span class="no">REPORT 01</span>
         <h3>最新の研究報告</h3>
         <ul>
-          <li>断続的ファスティングと、ふつうのカロリー制限で、体重の減り方に大きな差はない（99件の研究のまとめ・2025年）</li>
-          <li>食べる時間を決めるだけでは、体重の差は1〜2kgほど（2025年）</li>
-          <li>大切なのは「1日にとる量」。続けやすい方法を選ぶのがよい</li>
-          <li>授乳中の安全性はまだ不明。医師・助産師に相談を</li>
+          <li>断食と、ふつうのカロリー制限で、体重の減り方に大きな差はない（2025年）</li>
+          <li>大切なのは「1日にとる量」。続けやすい方法を</li>
+          <li>授乳中の安全性はまだ不明</li>
         </ul>
         <p class="src">出典：<a href="https://bmjgroup.com/intermittent-fasting-comparable-to-traditional-diets-for-weight-loss/" target="_blank" rel="noopener">BMJ 2025;389:e082007</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/41036194/" target="_blank" rel="noopener">Front Nutr 2025</a>／<a href="https://onlinelibrary.wiley.com/doi/full/10.1002/oby.24252" target="_blank" rel="noopener">Obesity 2025</a></p>
       </div>
@@ -1164,11 +1201,9 @@
         <span class="no">REPORT 02</span>
         <h3>細胞の「お掃除」オートファジー</h3>
         <ul>
-          <li>細胞の古い部品を分解して再利用するしくみ（2016年ノーベル賞）</li>
+          <li>細胞の古い部品を分解・再利用するしくみ（2016年ノーベル賞）</li>
           <li>空腹で活発になることは、主に動物や細胞の実験で確認</li>
-          <li>人でも、食事の時間を制限した人で指標が高かったという報告あり（2025年・探索的）</li>
-          <li>「断食をまねた食事」で生物学的年齢が約2.5歳低かった報告も（2024年・推定値、研究者が関わる会社の食品を使用）</li>
-          <li>「若返る」「老化が止まる」とまでは確かめられていない</li>
+          <li>「若返る」とまでは確かめられていない</li>
         </ul>
         <p class="src">出典：<a href="https://doaj.org/article/07535cae9755447cbf16d32138fdada8" target="_blank" rel="noopener">Nature Communications 2024</a>／<a href="https://www.researchgate.net/publication/391597820_Intermittent_time-restricted_eating_may_increase_autophagic_flux_in_humans_an_exploratory_analysis" target="_blank" rel="noopener">J Physiol 2025</a></p>
       </div>
@@ -1186,15 +1221,17 @@
     </div>
     <div class="cards two">
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h13"/></svg></span>
         <span class="tag">中高生向け</span>
         <h3>教科とつながる薬学</h3>
-        <p>授業で習うことは、薬学にどうつながる？ オートファジー・細胞の若返り・断食を、授業とつなげてやさしく解説します。</p>
+        <p>オートファジーや断食を、授業とつなげてやさしく。</p>
         <a class="card-link" href="manabi.html">学びのページへ →</a>
       </div>
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></span>
         <span class="tag">薬剤師の解説動画</span>
         <h3>マンジャロ・GLP-1作動薬とアライのしくみ</h3>
-        <p>「やせる注射」や薬局で買えるやせ薬は、体の中で何をしているの？ しくみと注意点を動画で解説します。</p>
+        <p>「やせる注射」や薬局のやせ薬のしくみを動画で。</p>
         <a class="card-link" href="glp1.html">解説ページへ →</a>
       </div>
     </div>
@@ -1313,19 +1350,22 @@
     </div>
     <div class="cards">
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M11 21l2-6-3-3 1-5 4 3 3 1M9.5 12 7 16"/></svg></span>
         <span class="tag">ひざ</span>
         <h3>1kg減ると、ひざの負担は約4kg分軽く</h3>
-        <p>ひざの痛みがある人で、1kg減るごとに歩くときの負担が約4kg分減少。体重を約1割減らすと、痛みも軽くなりました。</p>
+        <p>体重を約1割減らすと、ひざの痛みも軽くなりました。</p>
       </div>
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M9 5h6M8.5 9h7M8.5 13h7M9 17h6"/></svg></span>
         <span class="tag">腰</span>
         <h3>体重が多いほど、腰痛が多い傾向</h3>
-        <p>肥満の人は腰痛の割合が高い傾向。ただし、減量で腰痛がよくなるかは研究がまだ少ないです。</p>
+        <p>減量で腰痛がよくなるかは、研究がまだ少なめです。</p>
       </div>
       <div class="card">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 13.5c-1 3.2 0 7.5 3 7.5s3.2-3.2 2-6.3-4-4.2-5-1.2z"/><circle cx="9.5" cy="6.5" r="1.6"/><circle cx="13.5" cy="5" r="1.4"/><circle cx="16.5" cy="7" r="1.2"/><circle cx="18" cy="10.3" r="1"/></svg></span>
         <span class="tag">足</span>
         <h3>体重は、かかとの痛みの要因のひとつ</h3>
-        <p>体重は「足底腱膜炎」の要因のひとつ。ストレッチやインソールとの組み合わせが勧められています。</p>
+        <p>ストレッチやインソールとの組み合わせが勧められています。</p>
       </div>
     </div>
     <p class="note" style="text-align:center;margin-top:14px">出典：<a href="https://pubmed.ncbi.nlm.nih.gov/15986358/" target="_blank" rel="noopener">Arthritis Rheum 2005</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/24065013/" target="_blank" rel="noopener">JAMA 2013（IDEA試験）</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/20007994/" target="_blank" rel="noopener">Am J Epidemiol 2010</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/38037331/" target="_blank" rel="noopener">JOSPT 2023</a></p>
@@ -1368,28 +1408,28 @@
   <div class="wrap">
     <div class="sec-head">
       <span class="en">PREVENTION PROGRAM</span>
-      <h2>薬剤師が伴走する、生活習慣病予防プログラム</h2>
+      <h2>国家資格をもつ医療者が伴走する予防プログラム</h2>
       <p>ゆいまーる（助け合い）で、沖縄の健康を一歩ずつ</p>
     </div>
     <div class="course">
       <div class="card">
         <h3>学ぶ｜はじめてのファスティング講座</h3>
-        <p>肥満と生活習慣病の関係、安全な断食の進め方、食事、お薬との付き合い方を薬剤師が解説します。</p>
+        <p>安全な断食の進め方、食事、お薬との付き合い方を、国家資格をもつ医療者が解説。</p>
         <p class="for">こんな方に：健診で体重・血圧・血糖を指摘された方、何から始めればいいかわからない方</p>
       </div>
       <div class="card">
         <h3>続ける｜みんなで伴走サポート</h3>
-        <p>仲間と体重の記録を見せ合い、決めた期間をやりぬくサポート。ひとりでは続かないことも、ゆいまーるなら続けられます。</p>
+        <p>仲間と体重の記録を見せ合い、決めた期間をやりぬきます。</p>
         <p class="for">こんな方に：これまで減量が続かなかった方、仲間と一緒に取り組みたい方</p>
       </div>
     </div>
     <div class="course-safe">
-      <h3>安全に伴走するための、薬剤師の約束</h3>
+      <h3>安全に伴走するための、医療者の約束</h3>
       <ol>
-        <li><b>始める前に確認</b>　持病・飲んでいるお薬・妊娠や授乳などを確かめ、必要なら医師への相談をすすめます</li>
-        <li><b>無理な減量はしない</b>　食事だけで<b>月2〜3kg</b>が目安。急いで落とすより、続けて戻さないことを大切にします</li>
-        <li><b>体のサインを見逃さない</b>　めまい・動悸などがあれば中止。お薬の量の見直しが必要なときは主治医へつなぎます</li>
-        <li><b>商品は売りません</b>　酵素ドリンク・プロテイン・サプリなどの販売や勧誘はおこなっていません。ふだんの食材で取り組める方法をお伝えします</li>
+        <li><b>始める前に確認</b>　持病・お薬・妊娠や授乳を確かめます</li>
+        <li><b>無理な減量はしない</b>　<b>月2〜3kg</b>が目安です</li>
+        <li><b>体のサインを見逃さない</b>　めまい・動悸があれば中止します</li>
+        <li><b>商品は売りません</b>　酵素ドリンクやサプリの販売・勧誘はしません</li>
       </ol>
     </div>
     <p class="course-lead">講座のご依頼、ホームページのご感想・ご質問、最新情報の受け取りはこちらから ↓</p>
@@ -1415,8 +1455,8 @@
         <h3 class="nickname">（ニックネーム）</h3>
         <p class="role">薬剤師／沖縄在住／産後ママ</p>
         <p>県立病院で薬剤師として離島医療を学び、大学病院で臨床研究に携わり、調剤薬局では管理薬剤師を務めてきました。モットーは「正しく、安全に、着実に」。</p>
-        <p><b>覚悟を決めた日。</b>平らな道で足をひっかけて転び、「足が上がらなくなっている」ことに大きなショックを受けました。1人目の産後に−10kgを達成した方法で、2人目の産後の今、3か月で−10kgをめざしています。</p>
-        <p>着たい洋服を着たい。体の痛みを治したい。検査値をよくしたい。きっかけは人それぞれです。体重が減ると、体が変わるだけでなく、自信がついて気持ちも前向きになります。それぞれの転機から仲間とともにやりぬき、自分らしい花を咲かせながら、一人ひとりが自分で喜びを創っていける。ここを、そんなプラットフォームにしたいと思っています。</p>
+        <p><b>覚悟を決めた日。</b>平らな道で転び、足が上がらなくなっていると気づきました。2人目の産後の今、3か月で−10kgをめざしています。</p>
+        <p>体重が減ると、気持ちも前向きに。仲間とやりぬく場所をつくっています。</p>
         <ul class="prof-tags">
           <li>京都の大学で薬学を学ぶ</li>
           <li>衛生管理者の資格</li>

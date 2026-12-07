@@ -135,9 +135,20 @@ details.script li{margin:6px 0}
 .cards.two{grid-template-columns:repeat(2,1fr)}
 .cards.two + .cards.two{margin-top:18px}
 .sengen.face{margin-top:22px;border-left-color:var(--midori)}
+
+/* ===== DXは、会うための時間をつくる道具（強調） ===== */
+.sengen.big{max-width:900px;margin:0 auto;text-align:center;border-left:0;border-top:8px solid var(--sango);border-radius:18px;padding:48px 40px}
+.sengen.big h3{font-size:clamp(28px,5.2vw,46px);line-height:1.4;margin-bottom:18px}
+.sengen.big p{font-size:clamp(16px,2vw,18px);max-width:720px;margin:0 auto}
+@media(max-width:600px){.sengen.big{padding:32px 22px}}
 @media(max-width:760px){.cards.two{grid-template-columns:1fr}}
 
 /* ロゴ：長い名前がスマホで収まるように（日本語ページ） */
 @media(max-width:520px){html[lang="ja"] nav .logo-txt b{font-size:15px;letter-spacing:.02em}}
 @media(max-width:420px){html[lang="ja"] nav .logo-txt b{font-size:14px}}
 @media(max-width:380px){html[lang="ja"] nav .logo-txt b{font-size:12.5px;letter-spacing:0}html[lang="ja"] nav .logo-txt small{font-size:9px;letter-spacing:0}}
+
+/* ===== 予防と救急のカテゴリー表示 ===== */
+.cat{display:inline-block;align-self:flex-start;font-size:13px;font-weight:700;letter-spacing:.06em;color:#fff;border-radius:999px;padding:3px 14px;margin-bottom:10px;background:var(--sango)}
+.cat.yobo{background:var(--midori)}
+.sec-head .cat{margin:8px auto 4px}
