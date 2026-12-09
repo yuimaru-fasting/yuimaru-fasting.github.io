@@ -159,3 +159,12 @@ footer strong{color:var(--sumi)}
 .card .pic svg{width:30px;height:30px}
 .cards .card:nth-child(2) .pic{background:#fde8e4;color:var(--sango)}
 .cards .card:nth-child(3) .pic{background:#fff4d6;color:#8a5a00}
+
+/* ロゴにこめた想い */
+.logo-story{display:grid;grid-template-columns:180px 1fr;gap:32px;align-items:start}
+.logo-story>img{width:180px;height:180px}
+.logo-list{list-style:none;margin-top:14px}
+.logo-list li{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed #e3d9c4}
+.logo-list li:last-child{border-bottom:0}
+.logo-list b{flex-shrink:0;display:grid;place-items:center;min-width:64px;height:34px;padding:0 10px;border-radius:999px;color:#fff;font-size:15px}
+@media(max-width:680px){.logo-story{grid-template-columns:1fr;gap:12px}.logo-story>img{width:130px;height:130px;margin:0 auto}}
