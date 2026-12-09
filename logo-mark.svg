@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ぬちぐすいデータラボ">
-  <!-- 結月（ゆづき）：黄色い満月と松風の結びのひも ／ ぬちぐすい：まんなかのグァバ -->
+  <!-- 結月（ゆづき）：黄色い満月と松風の結びのひも ／ ぬちぐすい：まんなかのグァバの葉（ふちだけ） -->
   <g transform="translate(32 32) scale(.95) translate(-32 -32.5)">
   <!-- 月：後ろの黄色い丸を、満月に見立てる -->
   <circle cx="32" cy="30" r="25" fill="#f3c12f"/>
@@ -8,12 +8,10 @@
   <path d="M32 2 A28 28 0 0 0 20.17 55.38 C25 59.5 30 58 39 64.5" fill="none" stroke="#d9483b" stroke-width="3.6" stroke-linecap="round"/>
   <!-- 松風のごま -->
   <g fill="#fbe9c6"><ellipse cx="35.6" cy="60.4" rx=".9" ry=".55" transform="rotate(35 35.6 60.4)"/><ellipse cx="22.4" cy="57.6" rx=".9" ry=".55" transform="rotate(40 22.4 57.6)"/><ellipse cx="38" cy="62.6" rx=".8" ry=".5" transform="rotate(35 38 62.6)"/></g>
-  <!-- ぬちぐすい：まんなかのグァバ（バンシルー） -->
-  <path d="M32 15.5 L32.6 19.5" stroke="#5a3d1e" stroke-width="1.6" stroke-linecap="round"/>
-  <path d="M32.4 16.5 C35.5 11 40 9 44.5 10 C42.5 15 37.5 17.5 32.4 16.5 Z" fill="#17744a"/>
-  <path d="M33.5 15.8 C36.5 13.5 39.5 12 42.5 11" fill="none" stroke="#f3c12f" stroke-width="1.1" stroke-linecap="round"/>
-  <path d="M32 19.5 C38.5 19.5 44 24.5 44 32.5 C44 40 38.5 45 32 45 C25.5 45 20 40 20 32.5 C20 24.5 25.5 19.5 32 19.5 Z" fill="#3f8f5a"/>
-  <path d="M26 28 C24 31 23.5 35 25 38" fill="none" stroke="#9fd18a" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M32 45.5 l-1.6 -2.4 M32 45.5 l1.6 -2.4 M32 45.5 l0 -2.8" stroke="#2c5e3b" stroke-width="1.3" stroke-linecap="round"/>
+  <!-- ぬちぐすい：まんなかのグァバ（バンシルー）の葉。くりぬいて、ふちだけ -->
+  <g transform="rotate(28 32 32)" fill="none" stroke="#17744a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 15.5 C34 18.5 40.5 23 40.4 31.5 C40.3 38.5 36.8 42.6 32 43.6 C27.2 42.6 23.7 38.5 23.6 31.5 C23.5 23 30 18.5 32 15.5 Z" stroke-width="2.3"/>
+    <path d="M32 43.6 L32 48" stroke-width="2.4"/>
+  </g>
   </g>
 </svg>
