@@ -13,1777 +13,256 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ぬちぐすいデータラボ｜島の恵みと世界の断食文化を、データで届ける医療へ</title>
 <meta property="og:title" content="ぬちぐすいデータラボ｜島の恵みと世界の断食文化を、データで届ける医療へ">
-<meta property="og:description" content="沖縄の薬草・食材（ぬちぐすい）と、世界で受け継がれてきた断食の知恵を、医療データで読み解く。地域・医療・研究がゆいまーる（助け合い）でつながり、創薬と島の経済へ。個人向けには、国家資格をもつ医療者が伴走するファスティング「ゆいまーるファスティング」をおこなっています。">
+<meta property="og:description" content="沖縄の薬草・食材（ぬちぐすい）と、世界の断食の知恵を、医療データで読み解き、予防につなげ、DXで医療を届ける。個人向けプログラム「ゆいまーるファスティング」、DX病院構想、教科とつながる薬学。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yuimaru-fasting.github.io/">
 <meta property="og:site_name" content="ぬちぐすいデータラボ">
-<meta name="description" content="沖縄の薬草・食材（ぬちぐすい）と、世界で受け継がれてきた断食の知恵を、医療データで読み解く。地域・医療・研究がゆいまーる（助け合い）でつながり、創薬と島の経済へ。個人向けには、国家資格をもつ医療者が伴走するファスティング「ゆいまーるファスティング」をおこなっています。">
+<meta name="description" content="沖縄の薬草・食材（ぬちぐすい）と、世界の断食の知恵を、医療データで読み解き、予防につなげ、DXで医療を届ける。個人向けプログラム「ゆいまーるファスティング」、DX病院構想、教科とつながる薬学。">
 <link rel="alternate" hreflang="en" href="https://yuimaru-fasting.github.io/en.html">
 <link rel="alternate" hreflang="ja" href="https://yuimaru-fasting.github.io/">
 <link rel="alternate" hreflang="x-default" href="https://yuimaru-fasting.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --umi:#0b4f6c;      /* 深い海 */
-    --umi-deep:#062f40;
-    --sango:#d9483b;    /* 紅型の朱・覚悟の色 */
-    --kiiro:#f2b632;    /* 紅型の黄 */
-    --suna:#f5faf4;     /* 白砂（若葉色がかった） */
-    --sora:#e6f5ef;     /* やわらかい空 */
-    --sumi:#2a2a2a;
-    --hai:#6b7280;
-    --line:#e7dfd0;
-    --kusa:#3f8f5a;     /* 薬草の緑 */
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;scroll-padding-top:100px}
-  body{font-family:"Zen Maru Gothic",sans-serif;color:var(--sumi);background:var(--ki);line-height:1.9;font-size:16px}
-  h1,h2,h3,.mincho{font-family:"Zen Maru Gothic",sans-serif}
-  a{color:var(--umi)}
-  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
-
-  /* ミンサー柄の帯（五つと四つの絣＝いつ（五）の世（四）までも） */
-  .minsa{height:14px;background:
-    repeating-linear-gradient(90deg,
-      var(--umi) 0 40px,
-      var(--suna) 40px 44px,
-      var(--kiiro) 44px 48px, var(--suna) 48px 50px,
-      var(--kiiro) 50px 54px, var(--suna) 54px 56px,
-      var(--kiiro) 56px 60px, var(--suna) 60px 62px,
-      var(--kiiro) 62px 66px, var(--suna) 66px 68px,
-      var(--kiiro) 68px 72px, var(--suna) 72px 76px,
-      var(--umi) 76px 116px,
-      var(--suna) 116px 120px,
-      var(--sango) 120px 124px, var(--suna) 124px 126px,
-      var(--sango) 126px 130px, var(--suna) 130px 132px,
-      var(--sango) 132px 136px, var(--suna) 136px 138px,
-      var(--sango) 138px 142px, var(--suna) 142px 146px)}
-
-  /* ナビ */
-  nav{position:sticky;top:0;z-index:10;background:rgba(251,253,250,.95);backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(11,79,108,.08);border-bottom:1px solid #dcebe2}
-  nav .nav-top{display:flex;align-items:center;justify-content:space-between;gap:12px;height:52px}
-  nav .logo{color:var(--umi-deep);font-family:"Zen Maru Gothic",sans-serif;font-weight:800;text-decoration:none;letter-spacing:.05em;white-space:nowrap}
-  nav .logo{display:flex;align-items:center;gap:8px;line-height:1}nav .logo img{width:36px;height:36px;flex-shrink:0}nav .logo-txt{display:flex;flex-direction:column;gap:3px}nav .logo-txt b{font-size:19px;font-weight:900;letter-spacing:.08em;color:var(--umi-deep)}nav .logo-txt small{font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--kusa)}@media(max-width:380px){nav .logo{gap:6px}nav .logo img{width:30px;height:30px}nav .logo-txt b{font-size:16px}nav .logo-txt small{font-size:9px;letter-spacing:.02em}}
-  nav .nav-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
-  nav .lang-toggle{display:flex;align-items:center;flex-shrink:0;gap:2px;padding:3px 3px 3px 9px;border:2px solid var(--umi-deep);border-radius:999px;background:#fff;white-space:nowrap}
-  nav .lang-toggle svg{width:19px;height:19px;color:var(--umi-deep);margin-right:4px;flex-shrink:0}
-  nav .lang-toggle a,nav .lang-toggle span{font-weight:700;font-size:14px;line-height:1;padding:8px 13px;border-radius:999px;text-decoration:none}
-  nav .lang-toggle span{background:var(--umi-deep);color:#fff}
-  nav .lang-toggle a{color:var(--umi-deep)}
-  nav .lang-toggle a:hover{background:#e3f3ea}
-  @media(max-width:520px){nav .nav-top{gap:8px}nav .nav-right{gap:6px}nav .lang-toggle{padding:2px 2px 2px 7px}nav .lang-toggle span{display:none}nav .lang-toggle svg{margin-right:0}nav .lang-toggle a{font-size:13px;padding:8px 9px 8px 5px}}
-  @media(max-width:420px){nav .nav-top{padding:0 12px}nav .logo{font-size:14px!important;letter-spacing:.02em}nav .lang-toggle svg{width:17px;height:17px}}
-  @media(max-width:380px){nav .nav-top{padding:0 10px;gap:6px}nav .nav-right{gap:5px}nav .logo{font-size:13px!important;letter-spacing:0}nav .lang-toggle{padding:2px 1px 2px 6px}nav .lang-toggle a{font-size:12px;padding:7px 7px 7px 4px}nav .nav-cta{font-size:11px!important;padding:7px 9px!important;letter-spacing:0}}
-  @media(max-width:340px){nav .lang-toggle{border-width:1.5px;padding:2px 1px 2px 5px}nav .lang-toggle svg{width:15px;height:15px}nav .lang-toggle a{font-size:11px;padding:6px 6px 6px 4px}}
-  nav .nav-cta{flex-shrink:0;background:var(--sango);color:#fff;font-weight:700;font-size:13px;line-height:1;padding:9px 16px;border-radius:999px;text-decoration:none;white-space:nowrap}
-  nav .nav-cta:hover{background:#c23d31}
-  .nav-menu{position:relative;border-top:1px solid #e3efe7}
-  .nav-menu::after{content:"";position:absolute;top:0;right:0;bottom:0;width:32px;background:linear-gradient(90deg,rgba(251,253,250,0),rgba(251,253,250,.98));pointer-events:none}
-  @media(min-width:900px){.nav-menu::after{display:none}}
-  .nav-menu ul{display:flex;gap:4px;list-style:none;max-width:1200px;margin:0 auto;padding:7px 14px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  @media(min-width:900px){.nav-menu ul{flex-wrap:wrap;justify-content:center;overflow:visible}.nav-menu li:first-child,.nav-menu li:last-child{margin:0}}
-  .nav-menu ul::-webkit-scrollbar{display:none}
-  .nav-menu li{flex-shrink:0}
-  .nav-menu li:first-child{margin-left:auto}
-  .nav-menu li:last-child{margin-right:auto}
-  .nav-menu a{display:block;color:#2d4a52;text-decoration:none;font-size:13.5px;line-height:1;padding:8px 12px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}
-  .nav-menu a:hover{background:#e3f3ea;color:var(--umi-deep)}
-  .nav-menu a.active{background:var(--kusa);color:#fff;font-weight:700}
-  @media(max-width:420px){nav .logo{font-size:15px}nav .nav-cta{padding:8px 12px;font-size:12px}}
-
-  /* ヒーロー */
-  /* 果実（グァバ・キンカン） */
-  .hero{background:var(--ki);color:var(--sumi);position:relative;overflow:hidden}
-  .hero .wrap{z-index:2}
-  /* サイトに載せている果実の花（丸い写真） */
-  .hero-flowers{display:grid;grid-template-columns:repeat(2,120px);column-gap:18px;row-gap:6px;margin:0;padding:0;list-style:none}
-  .hero-flowers li{text-align:center;font-size:13px;font-weight:700;line-height:1.4;color:var(--sumi)}
-  .hero-flowers li:nth-child(even){transform:translateY(64px)}
-  .hero-flowers img{display:block;width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 0 0 1px #e6e6e6,0 4px 12px rgba(0,0,0,.08);margin:0 auto 4px}
-  @media(min-width:1200px){.hero-flowers{position:absolute;right:calc((100vw - 100%) / -2 + 28px);top:50%;transform:translateY(-58%)}}
-  @media(max-width:720px){.hero-flowers{max-width:240px !important}}
-  @media(max-width:1199px){.hero-flowers{order:5;grid-template-columns:repeat(2,1fr);column-gap:14px;row-gap:12px;width:100%;max-width:280px}.hero-flowers li:nth-child(even){transform:none}.hero-flowers img{width:100%;height:auto;aspect-ratio:1;border-width:3px}.hero-flowers li{font-size:11.5px}}
-  /* キャッチコピーと説明文（白い背景） */
-  .hero h1{color:var(--umi-deep)}
-  .hero h1 rt{color:#4a3d0c}
-  .hero p.lead{color:var(--sumi)}
-  .hero h1 span{display:inline-block}
-  .hero h1 rt{font-size:.32em;letter-spacing:.08em;font-weight:700}
-  .hero p.lead{word-break:auto-phrase}
-  .hero .wrap{padding:50px 20px 70px;position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
-  .hero-text{min-width:0;max-width:100%}
-  .hero-photo{order:-1;display:block;width:140px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 0 0 4px #fff}
-  @media(max-width:720px){.hero .wrap{padding-top:40px}.hero-photo{width:120px}}
-  .hero .eyebrow{display:inline-block;background:#fff;color:#0d3b4f;font-weight:800;border-radius:999px;padding:5px 18px;font-size:clamp(14px,1.8vw,16px);letter-spacing:.08em;margin-bottom:22px}
-  .hero h1{font-size:clamp(34px,6vw,58px);line-height:1.3;letter-spacing:.04em;margin-bottom:18px}
-  .hero h1 .aka{color:var(--sango)}
-  .hero p.lead{font-size:clamp(15px,2.2vw,18px);max-width:640px}
-  .hero .kanji{position:absolute;right:-10px;bottom:-60px;font-family:"Zen Maru Gothic",sans-serif;font-weight:800;font-size:clamp(160px,28vw,300px);color:rgba(255,255,255,.07);line-height:1;writing-mode:vertical-rl;pointer-events:none}
-  .btn{display:inline-block;margin-top:30px;background:var(--sango);color:#fff;text-decoration:none;padding:12px 28px;border-radius:999px;font-weight:700;letter-spacing:.05em;transition:transform .2s}
-  .btn:hover{transform:translateY(-2px)}
-
-  section{padding:80px 0}
-  .sec-head{text-align:center;margin-bottom:44px}
-  .sec-head .en{display:block;color:var(--kusa);font-size:13px;letter-spacing:.25em;font-weight:700}
-  .sec-head .en::before{content:"";display:block;width:40px;height:24px;margin:0 auto 4px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 24'%3E%3Cpath d='M20 22 C8 20 4 10 10 3 C16 6 19 13 20 22Z' fill='%2372c470' stroke='%230b2a22' stroke-width='1.5'/%3E%3Cpath d='M20 22 C32 20 36 10 30 3 C24 6 21 13 20 22Z' fill='%233f8f5a' stroke='%230b2a22' stroke-width='1.5'/%3E%3C/svg%3E") center/contain no-repeat}
-  .sec-head h2{font-size:clamp(26px,4vw,34px);color:var(--umi-deep);margin-top:4px}
-  .sec-head p{color:var(--hai);margin-top:8px;font-size:15px}
-
-  /* 宣言 */
-  .sengen{background:#fff;border-left:6px solid var(--sango);padding:36px 32px;border-radius:4px;box-shadow:0 8px 30px rgba(11,79,108,.08)}
-  .sengen h3{font-size:clamp(22px,3.4vw,30px);color:var(--umi-deep);margin-bottom:12px}
-  .sengen .kikkake{background:var(--suna);border-radius:10px;padding:16px 20px;margin-bottom:18px}
-  .sengen .kikkake b{color:var(--sango)}
-  .sub-head{text-align:center;margin:48px 0 24px}
-  .sub-head .en{display:block;color:var(--aka,#d9483b);font-size:13px;letter-spacing:.25em;font-weight:700}
-  .sub-head h3{font-size:clamp(22px,3.4vw,28px);color:#0d4a30;margin-top:2px}
-  .sub-head p{color:#4a3d0c;margin-top:6px;font-size:15px}
-  .sengen .sign{text-align:right;margin-top:14px;font-family:"Zen Maru Gothic",sans-serif;color:var(--hai)}
-
-  /* 記録 */
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:26px}
-  @media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
-  .stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center}
-  .stat .label{font-size:13px;color:var(--hai)}
-  .stat .num{font-family:"Zen Maru Gothic",sans-serif;font-size:28px;font-weight:800;color:var(--umi-deep)}
-  .stat .num small{font-size:14px;margin-left:2px}
-  .stat.hl .num{color:var(--sango)}
-  .progress{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:26px}
-  .progress .bar{height:14px;background:#eee6d6;border-radius:999px;overflow:hidden;margin-top:8px}
-  .progress .fill{height:100%;width:0;background:linear-gradient(90deg,var(--umi),var(--sango));border-radius:999px;transition:width 1.2s ease}
-  .progress .meta{display:flex;justify-content:space-between;font-size:14px}
-  .chart-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
-  .chart-box svg{width:100%;height:auto;display:block}
-  .note{font-size:13px;color:var(--hai);margin-top:10px}
-
-  /* カード */
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .cards.two{grid-template-columns:repeat(2,1fr);max-width:820px;margin:0 auto}
-  @media(max-width:820px){.cards,.cards.two{grid-template-columns:1fr}}
-  .card{background:#fff;border-radius:14px;padding:26px 22px;border-top:4px solid var(--umi)}
-  .card h3{font-size:20px;color:var(--umi-deep);margin-bottom:8px}
-  .card .tag{display:inline-block;font-size:12px;background:var(--suna);border:1px solid var(--line);border-radius:999px;padding:0 10px;margin-bottom:10px;color:var(--hai)}
-  .card:nth-child(2){border-top-color:var(--sango)}
-  .card:nth-child(3){border-top-color:var(--kiiro)}
-
-  /* ステップ */
-  .steps{counter-reset:s;display:grid;gap:16px}
-  .step{display:grid;grid-template-columns:70px 1fr;gap:18px;background:#fff;border-radius:14px;padding:22px}
-  .step::before{counter-increment:s;content:counter(s);font-family:"Zen Maru Gothic",sans-serif;font-weight:800;font-size:30px;width:60px;height:60px;border-radius:50%;background:var(--umi);color:#fff;display:flex;align-items:center;justify-content:center}
-  .step h3{font-size:19px;color:var(--umi-deep)}
-  .step ul{padding-left:1.2em;margin-top:6px}
-  .course-cycle{margin-top:16px;background:#fff;color:var(--umi-deep);border:3px solid var(--ki);border-radius:14px;padding:14px 18px;text-align:center;font-size:17px}
-  .course-cycle b{color:var(--sango)}
-  /* ファスティングとは・やり方（まとめ） */
-  .about-lead{max-width:780px;margin:-26px auto 22px;text-align:center;font-size:16px}
-  .about-lead b{color:var(--sango)}
-  #about .med-check{padding:18px 22px;margin-bottom:18px}
-  #about .med-check ul{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
-  #about .med-check li{margin-bottom:6px;font-size:14.5px}
-  .steps-row{grid-template-columns:repeat(3,1fr);align-items:stretch;gap:14px}
-  .steps-row .step{grid-template-columns:40px 1fr;gap:12px;padding:18px 16px}
-  .steps-row .step::before{width:38px;height:38px;font-size:19px}
-  .steps-row .step h3{font-size:16.5px;line-height:1.5}
-  .steps-row .step p,.steps-row .step li{font-size:14.5px}
-  @media(max-width:820px){.steps-row,#about .med-check ul{grid-template-columns:1fr}.about-lead{text-align:left}}
-
-  /* 医療情報 */
-  .med-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  @media(max-width:820px){.med-grid{grid-template-columns:1fr}}
-  .med{background:#fff;border:1px solid #cfe6dc;border-radius:14px;padding:24px;box-shadow:0 6px 20px rgba(11,79,108,.06)}
-  .med h3{color:var(--sango);font-size:19px;margin-bottom:8px}
-  .med ul{padding-left:1.2em}
-  .med-list{max-width:760px;margin:0 auto}
-  .med-check{max-width:none;margin-bottom:22px;background:var(--sora);border-left:6px solid var(--sango);box-shadow:none}
-  .med-list li{margin-bottom:10px}
-  .med-list b{color:var(--sango)}
-
-  /* 研究コーナー（方眼ノート風カード） */
-  .lab-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-  @media(max-width:820px){.lab-grid{grid-template-columns:1fr}}
-  .lab{background-color:#fbfdfe;background-image:linear-gradient(rgba(11,79,108,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(11,79,108,.07) 1px,transparent 1px);background-size:18px 18px;border:1px solid #cfe0e7;border-radius:6px;padding:28px 24px 22px;box-shadow:0 6px 20px rgba(11,79,108,.06)}
-  .lab .no{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;letter-spacing:.15em;color:var(--umi);background:#fff;border:1px solid var(--umi);border-radius:3px;padding:0 8px;margin-bottom:10px}
-  .lab h3{color:var(--umi-deep);font-size:20px;margin-bottom:10px}
-  .lab ul{padding-left:1.2em}
-  .lab li{margin-bottom:6px}
-  .lab .src{margin-top:12px;padding-top:10px;border-top:1px dashed #b9cdd6;font-size:12.5px;color:var(--hai)}
-  .lab .src a{color:var(--umi)}
-  /* わたしの体験 */
-  .story{max-width:820px;margin:0 auto;background:#fff;border-left:6px solid var(--sango);border-radius:4px;padding:34px 30px;box-shadow:0 8px 30px rgba(11,79,108,.08)}
-  .story p{margin-bottom:14px}
-  .story .note{margin-top:24px;padding:20px 22px;background:var(--suna);border-radius:10px}
-  .story .note h3{color:var(--umi-deep);font-size:18px;margin-bottom:8px}
-  .story .note ul{padding-left:1.2em}
-  .story .note li{margin-bottom:6px}
-  .story .src{margin-top:10px;font-size:12.5px;color:var(--hai)}
-  .story .src a{color:var(--umi)}
-  .alert{margin-top:22px;background:var(--sango);color:#fff;border-radius:12px;padding:18px 22px;font-weight:500}
-
-  /* noteの記事 */
-  .note-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  @media(max-width:820px){.note-grid{grid-template-columns:1fr 1fr}}
-  @media(max-width:520px){.note-grid{grid-template-columns:1fr}}
-  .note-card{display:block;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:var(--sumi);border-bottom:4px solid var(--kiiro);box-shadow:0 6px 20px rgba(11,79,108,.06);transition:transform .2s}
-  .note-card:hover{transform:translateY(-3px)}
-  .note-card img{width:100%;aspect-ratio:1.91/1;object-fit:cover;display:block;background:var(--line)}
-  .note-card .body{padding:14px 16px 16px}
-  .note-card .date{font-size:12.5px;color:var(--hai)}
-  .note-card h3{font-size:16px;line-height:1.6;color:var(--umi-deep);margin-top:2px}
-  .note-empty{text-align:center;background:#fff;border-radius:14px;padding:30px 20px;color:var(--hai)}
-  .note-card.is-hidden{display:none}
-  .note-more{text-align:center;margin-top:24px}
-  .note-more-btn{display:inline-flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--umi);color:var(--umi);border-radius:999px;padding:8px 24px 8px 10px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(90,60,0,.12);transition:transform .2s}
-  .note-more-btn:hover{transform:translateY(-2px)}
-  .note-more-btn .ic{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--umi);color:#fff}
-  .note-more-btn svg{width:18px;height:18px;transition:transform .25s}
-  .note-more-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
-  /* 私の想い（理念ページへの入口） */
-  .omoi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  @media(max-width:820px){.omoi-grid{grid-template-columns:1fr 1fr}}
-  .omoi-item{display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff;border-radius:14px;padding:24px 12px 20px;text-decoration:none;color:var(--umi-deep);text-align:center;border-bottom:4px solid var(--kiiro);box-shadow:0 6px 18px rgba(90,60,0,.12);transition:transform .2s}
-  .omoi-item:hover{transform:translateY(-3px)}
-  .omoi-item .ic{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--sora);color:var(--kusa);margin-bottom:6px}
-  .omoi-item svg{width:32px;height:32px}
-  .omoi-item b{font-size:16.5px;line-height:1.5}
-  .omoi-item small{font-size:12.5px;line-height:1.6;color:var(--hai)}
-  .omoi-link{text-align:center;margin-top:24px}
-  .omoi-link a{font-weight:700}
-  .dx-link{display:flex;align-items:center;gap:18px;max-width:640px;margin:28px auto 0;background:#fff;border-radius:16px;padding:18px 22px;text-decoration:none;color:var(--umi-deep);border-left:6px solid var(--sango);box-shadow:0 6px 18px rgba(90,60,0,.12);transition:transform .2s}
-  .dx-link:hover{transform:translateY(-3px)}
-  .dx-link .ic{position:relative;flex-shrink:0;display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--sora);color:var(--kusa)}
-  .dx-link .ic svg{width:38px;height:38px}
-  .dx-link .ic .play{position:absolute;right:-4px;bottom:-4px;width:28px;height:28px;border-radius:50%;background:var(--sango);display:grid;place-items:center;box-shadow:0 0 0 3px #fff}
-  .dx-link .ic .play svg{width:12px;height:12px;margin-left:2px}
-  .dx-link .tx{flex:1;display:flex;flex-direction:column;gap:2px;line-height:1.6}
-  .dx-link .tx em{font-style:normal;font-size:12px;font-weight:700;color:var(--sango);letter-spacing:.06em}
-  .dx-link .tx b{font-size:19px}
-  .dx-link .tx small{font-size:13px;color:var(--hai)}
-  .dx-link .go{flex-shrink:0;font-size:22px;font-weight:900;color:var(--sango)}
-  @media(max-width:520px){.dx-link{gap:14px;padding:16px}.dx-link .ic{width:60px;height:60px}.dx-link .ic svg{width:32px;height:32px}.dx-link .tx b{font-size:17px}.dx-link .go{display:none}}
-
-
-  /* プラン比較 */
-  .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px;text-align:left}
-  @media(max-width:720px){.plans{grid-template-columns:1fr}}
-  .plan{position:relative;background:#fff;border:2px solid #cfe6dc;border-radius:16px;padding:22px 20px 20px;display:flex;flex-direction:column}
-  .plan-kakugo{border:3px solid var(--sango);box-shadow:0 8px 24px rgba(217,72,59,.18)}
-  .plan-badge{position:absolute;top:-13px;right:16px;background:var(--sango);color:#fff;font-weight:700;font-size:12px;padding:2px 12px;border-radius:999px}
-  .plan-for{font-size:13px;color:var(--hai);margin:0 !important}
-  .plan h4{font-family:"Zen Maru Gothic",sans-serif;font-size:22px;color:var(--umi-deep);margin-top:2px}
-  .plan-kakugo h4{color:var(--sango)}
-  .plan .price{font-size:14px;color:var(--sumi);margin:2px 0 8px !important}
-  .plan .price b{font-family:"Zen Maru Gothic",sans-serif;font-size:30px;margin:0 2px}
-  .plan ul{padding-left:1.2em;margin-bottom:6px}
-  .plan li{margin-bottom:4px;font-size:15px}
-  .plan-li-note{display:block;font-size:12.5px;color:var(--hai);margin-top:2px}
-  .plans .plan .plan-btn{margin-top:auto;align-self:center;font-size:15px}
-  .plan:not(.plan-kakugo) .plan-btn{background:var(--midori,#17744a)}
-  .plan-note{margin-top:18px !important;font-size:14px}
-  /* ゆいまーるプラン */
-  .yuimaaru{margin-top:28px;background:url(hero-herbs.svg?v=3) right bottom/auto 100% no-repeat,linear-gradient(160deg,#dff2ea 0%,#f3faea 100%);border:2px solid #bfe0cc;color:var(--umi-deep);border-radius:18px;padding:34px 28px;text-align:center;position:relative;overflow:hidden}
-  .yuimaaru .tag{display:inline-block;background:var(--kiiro);color:var(--umi-deep);font-weight:700;font-size:12px;letter-spacing:.1em;padding:1px 12px;border-radius:999px}
-  .yuimaaru h3{font-size:clamp(22px,3.4vw,28px);margin:10px 0 8px;color:var(--umi-deep)}
-  .yuimaaru p{color:#24414a;max-width:620px;margin:0 auto;position:relative}
-  .yuimaaru::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(243,250,240,.94) 0%,rgba(243,250,240,.92) 65%,rgba(243,250,240,.4) 100%);pointer-events:none}
-  .yuimaaru > *{position:relative}
-  .yuimaaru .btn{margin-top:20px;background:var(--sango);color:#fff}
-  .yuimaaru .small{font-size:12.5px;color:var(--hai);margin-top:12px}
-
-  /* 講座 */
-  .course{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  @media(max-width:820px){.course{grid-template-columns:1fr}}
-  .course .card{border-top-color:var(--sango);display:flex;flex-direction:column}
-  .card-link{margin-top:auto;padding-top:14px;align-self:flex-start;color:var(--sango);font-weight:700;text-decoration:none;border-bottom:2px solid var(--kiiro)}
-  .card-link:hover{color:var(--umi)}
-  .course-lead{margin-top:22px;text-align:center;font-weight:700;color:#fff}
-  /* 予防プログラム：安全に伴走するための約束 */
-  .course-safe{margin-top:18px;background:#fff;border-radius:14px;border-left:6px solid var(--kusa);padding:22px 24px;box-shadow:0 6px 18px rgba(90,60,0,.12)}
-  .course-safe h3{color:var(--umi-deep);font-size:19px;margin-bottom:10px}
-  .course-safe ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-  @media(max-width:820px){.course-safe ol{grid-template-columns:1fr}}
-  .course-safe li{counter-increment:safe;background:var(--suna);border-radius:10px;padding:12px 14px;font-size:14.5px;line-height:1.8}
-  .course-safe ol{counter-reset:safe}
-  .course-safe li::before{content:counter(safe);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--kusa);color:#fff;font-size:13px;font-weight:700;margin-right:8px}
-  .course-safe li b{color:var(--umi-deep)}
-  .course .card .for{margin-top:auto;padding-top:10px;font-size:13px;color:var(--hai)}
-  .soon{display:inline-block;background:var(--kiiro);color:var(--umi-deep);font-weight:700;font-size:12px;padding:0 10px;border-radius:999px;margin-left:6px;vertical-align:middle}
-
-  /* プロフィール */
-  .profile{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:center;background:#fff;border-radius:18px;padding:34px}
-  @media(max-width:720px){.profile{grid-template-columns:1fr;text-align:center}}
-  .avatar{width:180px;height:180px;border-radius:50%;margin:0 auto;background:radial-gradient(circle at 30% 30%,#1f7a8c,var(--umi-deep));display:flex;align-items:center;justify-content:center;color:#fff;font-family:"Zen Maru Gothic",sans-serif;font-size:60px;font-weight:800;border:6px solid var(--suna);box-shadow:0 0 0 3px var(--kiiro)}
-  .avatar{overflow:hidden}
-  .avatar img{width:100%;height:100%;object-fit:cover;display:block}
-  .profile h3{font-size:26px;color:var(--umi-deep)}
-  .profile .role{color:var(--sango);font-weight:700;margin-bottom:8px}
-  .profile ul{list-style:none;margin-top:10px}
-  .profile li::before{content:"◆ ";color:var(--kiiro)}
-
-  /* ぬちぐすい果実（キャラクター図鑑） */
-  .herb-intro{max-width:760px;margin:0 auto 34px;text-align:center}
-  .herb-intro b{color:var(--kusa)}
-  .herb-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  @media(max-width:900px){.herb-grid{grid-template-columns:1fr 1fr}}
-  @media(max-width:560px){.herb-grid{grid-template-columns:1fr}}
-  .herb-card{background:#fff;border-radius:18px;padding:20px 20px 22px;border-bottom:4px solid var(--kusa);box-shadow:0 6px 20px rgba(11,79,108,.06);display:flex;flex-direction:column}
-  .chara{background:var(--suna);border-radius:14px;padding:12px 10px 12px;display:flex;flex-direction:column;align-items:center;margin-bottom:14px}
-  .chara svg{width:120px;height:120px;display:block}
-  .herb-card:hover .chara svg{animation:boing .7s ease}
-  @keyframes boing{0%,100%{transform:translateY(0) rotate(0)}30%{transform:translateY(-10px) rotate(-4deg)}60%{transform:translateY(0) rotate(3deg)}}
-  @media(prefers-reduced-motion:reduce){.herb-card:hover .chara svg{animation:none}}
-  .say{position:relative;background:#fff;border:2px solid var(--line);border-radius:12px;padding:4px 12px;font-size:13.5px;line-height:1.6;text-align:center;margin-top:8px}
-  .say::before{content:"";position:absolute;top:-9px;left:50%;margin-left:-8px;border:8px solid transparent;border-top:0;border-bottom-color:var(--line)}
-  .herb-card h3{font-size:21px;color:var(--umi-deep);line-height:1.4}
-  .herb-name{font-size:13px;color:var(--hai)}
-  .herb-card dl{flex:1}
-  .herb-card dt{margin-top:10px;font-size:13.5px;font-weight:700;color:var(--kusa)}
-  .herb-card dd{font-size:14.5px;line-height:1.8}
-  .memo{margin-top:14px;background:#fdf1ef;border-left:4px solid var(--sango);border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.75}
-  .memo b{display:block;color:var(--sango);font-size:13px}
-  /* 断食中にぬちぐすいを取り入れる効果 */
-  .herb-effect{margin-top:32px;background:#fff;border-radius:14px;padding:28px 24px;box-shadow:0 6px 18px rgba(90,60,0,.12)}
-  .herb-effect>h3{font-size:clamp(19px,3vw,22px);color:var(--umi-deep);text-align:center;line-height:1.6}
-  .herb-effect>.lead{max-width:660px;margin:10px auto 20px;font-size:15px;text-align:center}
-  .he-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  @media(max-width:640px){.he-grid{grid-template-columns:1fr}.herb-effect>.lead{text-align:left}}
-  .he-item{background:var(--suna);border-radius:12px;padding:16px 18px;border-left:4px solid var(--kusa)}
-  .he-item .when{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--umi);border-radius:999px;padding:0 10px;line-height:1.9}
-  .he-item h4{font-size:17px;color:var(--umi-deep);margin:8px 0 4px;line-height:1.6}
-  .he-item p{font-size:14.5px;line-height:1.85}
-  .he-item .ev{margin-top:8px;font-size:12.5px;color:var(--hai);line-height:1.7}
-  .he-item .ev b{color:var(--kusa)}
-  .he-myth{margin-top:16px;background:#fdf1ef;border-left:4px solid var(--sango);border-radius:6px;padding:12px 16px;font-size:14.5px;line-height:1.85}
-  .he-myth b{color:var(--sango)}
-  .herb-tips{margin-top:28px;background:#fff;border:2px dashed var(--kusa);border-radius:14px;padding:24px 26px}
-  .herb-tips h3{color:var(--umi-deep);font-size:19px;margin-bottom:8px}
-  .herb-tips ul{padding-left:1.2em}
-  .herb-tips li{margin-bottom:6px}
-  .herb-tips .src{margin-top:10px;font-size:12.5px;color:var(--hai)}
-
-
-  /* 肥満改善と医療費削減 */
-  .cost-stats{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-bottom:22px}
-  .cost-stats .cost-stat{grid-column:span 2}
-  .cost-stats .cost-stat.ob{grid-column:span 3}
-  @media(max-width:820px){.cost-stats{grid-template-columns:1fr 1fr}.cost-stats .cost-stat,.cost-stats .cost-stat.ob{grid-column:auto}.cost-stats .cost-stat:last-child{grid-column:span 2}}
-  .cost-stat{background:#fff;border-radius:14px;padding:18px 12px;text-align:center;border-bottom:4px solid var(--ki)}
-  .cost-stat .num{font-family:"Zen Maru Gothic",sans-serif;font-weight:800;font-size:clamp(30px,4.6vw,42px);line-height:1.2;color:var(--aka)}
-  .cost-stat .num small{font-size:.45em;margin-left:2px}
-  .cost-stat .label{font-size:13px;color:#3d4a4f;line-height:1.6;margin-top:4px}
-  .cost-msg{margin-top:22px;background:#fff;border-radius:14px;border-left:6px solid var(--ki);padding:24px 26px}
-  .cost-msg h3{color:var(--midori-deep);font-size:19px;margin-bottom:8px}
-  .cost-msg ul{padding-left:1.2em}
-  .cost-msg li{margin-bottom:6px}
-  .cost-src{margin-top:14px;font-size:12.5px;color:rgba(255,255,255,.85);text-align:center}
-  .cost-src a{color:#fff}
-
-  /* 薬草図鑑をコンパクトに */
-  .herb-grid{grid-template-columns:repeat(2,1fr);gap:14px;max-width:620px;margin:0 auto}
-  @media(max-width:640px){.herb-grid{grid-template-columns:1fr 1fr;gap:10px}}
-  .herb-card{padding:12px 12px 10px;border-radius:14px}
-  .chara{padding:8px 6px;margin-bottom:8px}
-  .chara svg{width:78px;height:78px}
-  .say{font-size:11.5px;padding:3px 8px;margin-top:6px}
-  .herb-card h3{font-size:17px;text-align:center}
-  .herb-name{font-size:11.5px;text-align:center}
-  .herb-more{margin-top:6px}
-  .herb-more summary,.herb-tips summary{cursor:pointer;list-style:none;font-weight:700;color:var(--kusa)}
-  .herb-more summary::-webkit-details-marker,.herb-tips summary::-webkit-details-marker{display:none}
-  .herb-more summary{font-size:13px;text-align:center;border-top:1px dashed var(--line);padding-top:6px}
-  .herb-more summary::after,.herb-tips summary::after{content:" ＋"}
-  .herb-more[open] summary::after,.herb-tips[open] summary::after{content:" −"}
-  .herb-more dd{font-size:13.5px;line-height:1.75}
-  .herb-more .memo{font-size:13px;margin-top:10px}
-  .m-tag{display:inline-block;font-size:11px;font-weight:700;color:#fff;border-radius:4px;padding:0 6px;margin:4px 6px 0 0;line-height:1.7}
-  .m-eff{background:var(--kusa)}
-  .m-care{background:var(--sango)}
-  .herb-tips{margin-top:20px;padding:16px 22px}
-  .herb-tips summary h3{display:inline;font-size:17px}
-  .herb-tips[open] summary{margin-bottom:8px}
-  .herb-intro{margin-bottom:22px}
-
-  footer{background:var(--ki);border-top:1px solid rgba(0,0,0,.1);color:#4a3d0c;font-size:13px;padding:34px 0;text-align:center}
-  footer .disc{max-width:720px;margin:0 auto 14px;text-align:left;line-height:1.8}
-  footer strong{color:var(--sumi)}
-  /* ===== 背景は濃い黄色で統一 ===== */
-  :root{--ki:#f3c12f;--midori:#17744a;--midori-deep:#0d4a30;--aka:#d9483b}
-  .bg-ki,.bg-midori,.bg-aka,.bg-shiro{background:var(--ki)}
-  section{border-top:1px solid rgba(0,0,0,.1)}
-  .research{position:relative;overflow:hidden}
-  .research > .wrap{position:relative;z-index:1}
-  .sec-head .en{color:var(--aka)}
-  .sec-head h2{color:var(--midori-deep)}
-  .sec-head p,.sub-head p,.course-lead{color:#4a3d0c;font-weight:500}
-  .course-lead{color:var(--sumi)}
-  /* 黄色の上で白いカードが浮いて見えるように */
-  .card,.step,.profile,.cost-stat,.cost-msg,.note-empty{box-shadow:0 6px 18px rgba(90,60,0,.12)}
-  .cost-src{color:#4a3d0c}
-  .cost-src a{color:#4a3d0c}
-  section > .wrap > .note,section > .wrap > .note a{color:#4a3d0c}
-
-  /* プロフィールをコンパクトに */
-  .profile{grid-template-columns:150px 1fr;gap:24px;padding:24px 26px}
-  .profile .avatar{width:140px;height:140px}
-  .profile h3{font-size:23px}
-  .profile .role{margin-bottom:4px}
-  .profile ul.prof-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-  .profile ul.prof-tags li{background:#fdf3d6;border:1px solid #f0d78a;border-radius:999px;padding:1px 12px;font-size:13px}
-  .profile ul.prof-tags li::before{content:none}
-  .sengen{padding:26px 26px}
-  .sengen h3{font-size:clamp(20px,3vw,24px)}
-  .sengen p{margin-top:8px}
-  @media(max-width:720px){.profile{grid-template-columns:1fr}.profile ul.prof-tags{justify-content:center}}
-
-  /* 記録の見える化をコンパクトに */
-  .sub-head{margin:28px 0 10px}
-  .stats{gap:8px;margin-bottom:10px}
-  .stat{padding:8px 6px;border-radius:10px}
-  .stat .label{font-size:12px;line-height:1.5}
-  .stat .num{font-size:24px;line-height:1.3}
-  .progress{padding:8px 14px;margin-bottom:8px}
-  .progress .bar{height:10px;margin-top:4px}
-  .chart-box{padding:10px}
-  .chart-box svg{max-height:200px}
-  .chart-box .note{margin-top:4px}
-  @media(max-width:720px){.stats{grid-template-columns:repeat(4,1fr);gap:6px}.stat .num{font-size:17px}.stat .label{font-size:11px}}
-
-  /* まずは今夜から＋島の断食ごよみ */
-  .ippo{background:#fff;border-radius:16px;padding:28px 26px;box-shadow:0 6px 18px rgba(90,60,0,.12);border-top:6px solid var(--aka)}
-  .ippo h3{font-size:clamp(20px,3vw,24px);color:var(--midori-deep);text-align:center}
-  .ippo-time{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px 0 14px}
-  .ippo-time .t{text-align:center;background:var(--suna);border-radius:12px;padding:10px 16px;min-width:120px}
-  .ippo-time .t b{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:26px;color:var(--umi-deep)}
-  .ippo-time .t span{font-size:13px;color:#4a4a4a}
-  .ippo-time .mid{font-family:"Zen Maru Gothic",sans-serif;font-weight:800;color:var(--aka);font-size:18px;text-align:center;line-height:1.3}
-  .ippo-time .mid small{display:block;font-size:12px;color:#4a4a4a;font-weight:500}
-  @media(max-width:520px){.ippo{padding:24px 16px}.ippo-time{gap:6px;flex-wrap:nowrap}.ippo-time .t{min-width:0;padding:8px 10px}.ippo-time .t b{font-size:22px}.ippo-time .mid{font-size:15px}}
-  .ippo-tips{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8px;list-style:none;padding:0}
-  @media(max-width:820px){.ippo-tips{grid-template-columns:1fr}}
-  .ippo-tips li{background:var(--suna);border-radius:10px;padding:12px 14px;font-size:15px}
-  .ippo-tips li b{display:block;color:var(--midori-deep)}
-  .ippo-note{font-size:13px;color:#4a4a4a;margin-top:14px;text-align:center}
-  .goyomi .sub-head{margin:44px 0 20px}
-  .goyomi-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-  @media(max-width:720px){.goyomi-cards{grid-template-columns:1fr}}
-  .goyomi-cards .card{border-top-color:var(--midori)}
-  .goyomi-cards .card:nth-child(2){border-top-color:var(--aka)}
-  .goyomi-cards .card:nth-child(3){border-top-color:var(--umi)}
-  .goyomi-cards .card:nth-child(4){border-top-color:var(--kiiro)}
-  .goyomi-cards .card h3{font-size:19px}
-  .goyomi-cards .card a{font-weight:700;font-size:14px}
-  /* よくある質問 */
-  .faq{display:grid;gap:12px;max-width:820px;margin:0 auto}
-  .faq details{background:#fff;border-radius:14px;padding:16px 20px;box-shadow:0 6px 18px rgba(90,60,0,.12)}
-  .faq summary{cursor:pointer;list-style:none;font-weight:700;color:var(--midori-deep);font-size:17px;display:flex;gap:10px;align-items:flex-start}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary::before{content:"Q";flex:none;width:28px;height:28px;border-radius:50%;background:var(--midori);color:#fff;font-family:"Zen Maru Gothic",sans-serif;display:flex;align-items:center;justify-content:center;font-size:15px}
-  .faq summary::after{content:"＋";margin-left:auto;color:var(--aka);flex:none}
-  .faq details[open] summary::after{content:"−"}
-  .faq .a{display:flex;gap:10px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
-  .faq .a::before{content:"A";flex:none;width:28px;height:28px;border-radius:50%;background:var(--aka);color:#fff;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
-  .faq .a p{margin:0}
-  .faq .a p + p{margin-top:6px}
-  /* ===== 動き ===== */
-  @media(prefers-reduced-motion:no-preference){
-    /* トップ：見出しが一つずつ浮かび上がる */
-    .hero h1 > span,.hero .eyebrow,.hero .lead,.hero-actions{opacity:0;animation:fadeUp .8s ease forwards}
-    .hero .eyebrow{animation-delay:.1s}
-    .hero h1 > span:nth-of-type(1){animation-delay:.3s}
-    .hero h1 > span:nth-of-type(2){animation-delay:.55s}
-    .hero h1 > span:nth-of-type(3){animation-delay:.9s}
-    .hero h1 > span:nth-of-type(4){animation-delay:1.15s}
-    .hero .lead{animation-delay:1.4s}
-    .hero-actions{animation-delay:1.6s}
-    .hero-photo{animation:popIn .7s cubic-bezier(.34,1.56,.64,1) both}
-    /* 薬草の花：ぽんっと出て、ふわふわ揺れる */
-    .hero-flowers img{animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both,float 4s ease-in-out 1.5s infinite}
-    .hero-flowers li:nth-child(2) img{animation-delay:.15s,1.8s}
-    .hero-flowers li:nth-child(3) img{animation-delay:.3s,2.1s}
-    .hero-flowers li:nth-child(4) img{animation-delay:.45s,2.4s}
-    .hero-flowers li:nth-child(5) img{animation-delay:.6s,2.7s}
-    .hero-flowers li:nth-child(6) img{animation-delay:.75s,3s}
-    .hero-flowers li:nth-child(7) img{animation-delay:.9s,3.3s}
-    .hero-flowers img{transition:transform .3s}
-    .hero-flowers li:hover img{animation-play-state:paused;transform:scale(1.08) rotate(-4deg)}
-    /* ミンサー柄の帯がゆっくり流れる */
-    .minsa{animation:minsa 12s linear infinite}
-    /* ボタンがときどき「こっちだよ」と弾む */
-    .hero .btn-main{animation:nudge 3.5s ease-in-out 3s infinite}
-    /* 12時間の矢印が流れる */
-    .ippo-time .mid{animation:sway 2.4s ease-in-out infinite}
-    /* スクロールで、ふわっと表示 */
-    .js-anim .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
-    .js-anim .reveal.is-in{opacity:1;transform:none}
-    /* カードにふれると少し浮く */
-    .card,.step,.faq details,.cost-stat,.ippo-tips li{transition:transform .25s ease,box-shadow .25s ease,opacity .7s ease}
-    .card:hover,.cost-stat:hover,.ippo-tips li:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(90,60,0,.18)}
-    .js-anim .card.reveal.is-in:hover,.js-anim .cost-stat.reveal.is-in:hover{transform:translateY(-4px)}
-    .faq details:hover{box-shadow:0 10px 22px rgba(90,60,0,.16)}
-    .faq details[open] .a{animation:fadeUp .4s ease}
-    /* 見出しの葉っぱがそよぐ */
-    .sec-head .en::before{animation:leaf 3s ease-in-out infinite;transform-origin:50% 100%}
-  }
-  @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-  @keyframes popIn{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
-  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-  @keyframes minsa{from{background-position:0 0}to{background-position:292px 0}}
-  @keyframes nudge{0%,88%,100%{transform:translateY(0)}92%{transform:translateY(-6px)}96%{transform:translateY(0)}}
-  @keyframes sway{0%,100%{transform:translateX(-3px)}50%{transform:translateX(3px)}}
-  @keyframes leaf{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
-  /* ===== 薬草図鑑の動き ===== */
-  @media(prefers-reduced-motion:no-preference){
-    /* キャラクターがゆらゆら・ぴょこぴょこ（一人ずつリズムを変える） */
-    .chara svg{transform-origin:50% 90%;animation:bob 3.2s ease-in-out infinite}
-    .herb-card:nth-child(2n) .chara svg{animation-name:swing;animation-duration:3.8s}
-    .herb-card:nth-child(3n) .chara svg{animation-duration:2.8s}
-    .herb-card:nth-child(1) .chara svg{animation-delay:-.4s}
-    .herb-card:nth-child(2) .chara svg{animation-delay:-1.1s}
-    .herb-card:nth-child(3) .chara svg{animation-delay:-1.9s}
-    .herb-card:nth-child(4) .chara svg{animation-delay:-.7s}
-    .herb-card:nth-child(5) .chara svg{animation-delay:-2.3s}
-    .herb-card:nth-child(6) .chara svg{animation-delay:-1.5s}
-    .herb-card:nth-child(7) .chara svg{animation-delay:-.2s}
-    /* まばたき */
-    .chara svg circle[r="4.5"][fill="#2a2a2a"],.chara svg circle[r="1.5"][fill="#fff"]{transform-box:fill-box;transform-origin:center;animation:blink 4.6s infinite}
-    .herb-card:nth-child(2n) .chara svg circle{animation-delay:1.7s}
-    .herb-card:nth-child(3n) .chara svg circle{animation-delay:3.1s}
-    /* ふれる・タップすると、ぴょーんと跳ねて、ふきだしがはずむ */
-    .herb-card:hover .chara svg,.herb-card.poke .chara svg{animation:boing .7s ease}
-    .herb-card:hover .say,.herb-card.poke .say{animation:sayBounce .6s ease}
-    .chara{cursor:pointer;-webkit-tap-highlight-color:transparent}
-    .herb-card{transition:transform .25s ease,box-shadow .25s ease,opacity .7s ease}
-    .herb-card:hover,.js-anim .herb-card.reveal.is-in:hover{transform:translateY(-5px) rotate(-.6deg);box-shadow:0 14px 28px rgba(90,60,0,.2)}
-    .herb-card:nth-child(even):hover,.js-anim .herb-card.reveal.is-in:nth-child(even):hover{transform:translateY(-5px) rotate(.6deg)}
-    /* カードが出てきたら、少し遅れてふきだしがぽんっ */
-    .js-anim .herb-card.reveal .say{opacity:0}
-    .js-anim .herb-card.reveal.is-in .say{animation:sayPop .5s cubic-bezier(.34,1.56,.64,1) calc(var(--d,0s) + .45s) both}
-    .js-anim .herb-card.reveal.is-in:hover .say,.js-anim .herb-card.reveal.is-in.poke .say{opacity:1;animation:sayBounce .6s ease}
-    /* 「くわしく見る」を開いたら、ふわっと */
-    .herb-more[open] > :not(summary){animation:fadeUp .4s ease}
-  }
-  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-  @keyframes swing{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
-  @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
-  @keyframes sayPop{from{opacity:0;transform:scale(.5) translateY(-6px)}to{opacity:1;transform:none}}
-  @keyframes sayBounce{0%,100%{transform:scale(1)}40%{transform:scale(1.08) rotate(-2deg)}70%{transform:scale(.97) rotate(1deg)}}
-  /* トップのボタン */
-  .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:30px}
-  .hero-actions .btn{margin-top:0}
-  .hero-actions .btn-sub{background:#fff;color:var(--aka);box-shadow:inset 0 0 0 2px var(--aka)}
-  .hero-link{font-weight:700;color:var(--umi-deep)}
-  .hero-flowers a{display:block;color:inherit;text-decoration:none}
-  .herb-link{font-weight:700;color:var(--kusa);white-space:nowrap}
-  @media(max-width:520px){.hero-actions .btn{flex:1 1 100%;text-align:center}}
-  /* 1分でわかるファスティング */
-  .ichibun .card{position:relative;display:flex;flex-direction:column;padding-top:30px}
-  .ichibun .num{position:absolute;top:-16px;left:20px;width:36px;height:36px;border-radius:50%;background:var(--midori);color:#fff;font-family:"Zen Maru Gothic",sans-serif;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px var(--ki)}
-  .ichibun .card:nth-child(2) .num{background:var(--aka)}
-  .ichibun .card:nth-child(3) .num{background:var(--umi)}
-  .ichibun .card p{flex:1}
-  .ichibun .more{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px 14px}
-  .ichibun .more a{font-weight:700;font-size:14px;color:var(--aka);text-decoration:none;border-bottom:2px solid var(--kiiro)}
-  .ichibun .cards{margin-top:10px}
-
-  /* 島の断食ごよみ・研究のいま：たたまず小さめに */
-  .goyomi .sub-head{margin:34px 0 14px}
-  .goyomi-cards{grid-template-columns:repeat(4,1fr);gap:12px}
-  .goyomi-cards .card{padding:16px 14px}
-  .goyomi-cards .card .tag{font-size:11px;margin-bottom:6px}
-  .goyomi-cards .card h3{font-size:15.5px;line-height:1.5;margin-bottom:6px}
-  .goyomi-cards .card p{font-size:13.5px;line-height:1.75}
-  .goyomi-cards .card a{font-size:13px}
-  @media(max-width:820px){.goyomi-cards{grid-template-columns:repeat(2,1fr);gap:10px}}
-  .research .lab{padding:18px 18px 14px}
-  .research .lab .no{margin-bottom:6px}
-  .research .lab h3{font-size:17px;margin-bottom:6px}
-  .research .lab li{font-size:14px;line-height:1.7;margin-bottom:3px}
-  .research .lab .src{margin-top:8px;padding-top:6px;font-size:11.5px}
-  /* 予防プログラム：小さめに */
-  #course .sec-head{margin-bottom:28px}
-  #course .course{gap:12px}
-  #course .course .card{padding:18px 18px 16px}
-  #course .course .card h3{font-size:17px;margin-bottom:4px}
-  #course .course .card p{font-size:14.5px;line-height:1.75}
-  #course .course .card .for{font-size:12.5px;padding-top:6px}
-  #course .course-safe{margin-top:12px;padding:16px 18px}
-  #course .course-safe h3{font-size:16.5px;margin-bottom:8px}
-  #course .course-safe ol{gap:8px}
-  #course .course-safe li{font-size:13.5px;line-height:1.7;padding:10px 12px}
-  #course .course-lead{margin-top:18px}
-  .course-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;margin-top:8px}
-  .course-btns .btn{margin-top:0}
-  .course-note{text-align:center;font-size:13.5px;margin-top:12px;color:#4a3d0c}
-  .course-note b{color:var(--sango)}
-  /* もっと見る（長いところをたたむ） */
-  .js-more .more-box:not(.is-open){display:none}
-  .more-wrap{margin-top:22px}
-  .profile .more-wrap{text-align:left;margin-top:12px}
-  .faq-more{display:grid;gap:12px}
-  .faq .more-wrap{margin-top:6px}
-  @media(max-width:720px){.profile .more-wrap{text-align:center}}
-  /* 実際の写真 */
-  .goyomi-cards .card{overflow:hidden}
-  .goyomi-photo{display:block;width:calc(100% + 28px);max-width:none;height:auto;aspect-ratio:16/10;object-fit:cover;margin:-16px -14px 12px}
-  .chara .fruit-photo{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 12px rgba(90,60,0,.18)}
-  .herb-card:hover .chara .fruit-photo{animation:boing .7s ease}
-  /* ロゴ：長い名前がスマホで収まるように */
-  @media(max-width:520px){nav .logo-txt b{font-size:15px;letter-spacing:.02em}}
-  @media(max-width:420px){nav .logo-txt b{font-size:14px}}
-  @media(max-width:380px){nav .logo-txt b{font-size:12.5px;letter-spacing:0}nav .logo-txt small{font-size:9px;letter-spacing:0}}
-  /* ===== コンパクト化：カードのアイコン・図 ===== */
-  .card .pic{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--sora);color:var(--umi-deep);margin-bottom:10px}
-  .card .pic svg{width:30px;height:30px}
-  .cards .card:nth-child(2) .pic{background:#fde8e4;color:var(--sango)}
-  .cards .card:nth-child(3) .pic{background:#fff4d6;color:#8a5a00}
-  .icon-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:820px;margin:0 auto}
-  .icon-row li{list-style:none;background:#fff;border-radius:14px;padding:20px 14px;text-align:center;font-weight:700;color:var(--umi-deep);line-height:1.6;box-shadow:0 6px 18px rgba(90,60,0,.12)}
-  .icon-row li .pic{margin:0 auto 8px;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--sora)}
-  .icon-row li .pic svg{width:30px;height:30px}
-  .icon-row li small{display:block;font-weight:500;font-size:13px;color:var(--hai)}
-  @media(max-width:620px){.icon-row{grid-template-columns:1fr}.icon-row li{display:flex;align-items:center;gap:12px;text-align:left}.icon-row li .pic{margin:0;flex-shrink:0}}
-  .flow3{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:10px;max-width:860px;margin:0 auto 22px}
-  .flow3 .f{background:#fff;border-radius:14px;padding:16px 12px;text-align:center;box-shadow:0 6px 18px rgba(90,60,0,.12);border-top:4px solid var(--umi)}
-  .flow3 .f:nth-of-type(2){border-top-color:var(--sango)}
-  .flow3 .f:nth-of-type(3){border-top-color:var(--kusa)}
-  .flow3 .f b{display:block;font-size:13px;color:var(--hai);letter-spacing:.04em}
-  .flow3 .f strong{display:block;font-size:19px;color:var(--umi-deep);line-height:1.5}
-  .flow3 .f span{display:block;font-size:13.5px;color:var(--sumi);line-height:1.6}
-  .flow3 .ar{font-size:24px;font-weight:900;color:var(--sango)}
-  .flow-note{text-align:center;font-size:15px;margin:-8px auto 22px}
-  .flow-note b{color:var(--sango)}
-  @media(max-width:720px){.flow3{grid-template-columns:1fr}.flow3 .ar{transform:rotate(90deg);text-align:center}}
-  .kcal{margin-top:10px}
-  .kcal .row{display:grid;grid-template-columns:6.6em 1fr;white-space:nowrap;align-items:center;gap:8px;font-size:12.5px;color:var(--hai);line-height:1.4}
-  .kcal .row+.row{margin-top:6px}
-  .kcal .bar{height:16px;border-radius:999px;background:var(--umi);position:relative}
-  .kcal .bar.up{background:var(--sango)}
-  .kcal .bar em{position:absolute;left:calc(100% + 6px);top:-1px;font-style:normal;font-weight:700;font-size:12px;color:var(--umi-deep);white-space:nowrap}
-</style>
+<link rel="stylesheet" href="top.css">
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 </head>
 <body>
 
-<nav>
-  <div class="wrap nav-top">
-    <a href="#top" class="logo"><img src="logo-mark.svg" alt="" width="36" height="36"><span class="logo-txt"><b>ぬちぐすいデータラボ</b><small>Nuchigusui Data Lab</small></span></a>
-    <div class="nav-right">
-      <div class="lang-toggle" role="group" aria-label="言語 / Language">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
-        <a href="en.html" lang="en" hreflang="en">EN</a>
-        <span aria-current="true">日本語</span>
-      </div>
-      <a href="#course" class="nav-cta">予防プログラム</a>
-    </div>
-  </div>
-  <div class="nav-menu">
-    <ul>
-      <li><a href="#programs">取り組み</a></li>
-      <li><a href="#cost">沖縄の肥満</a></li>
-      <li><a href="#ippo">まずは今夜から</a></li>
-      <li><a href="#about">ファスティングとは</a></li>
-      <li><a href="#appetite">断食と食欲</a></li>
-      <li><a href="#faq">よくある質問</a></li>
-      <li><a href="#herb">果実図鑑</a></li>
-      <li><a href="dx-hospital.html">理想のDX病院</a></li>
-      <li><a href="#course">予防プログラム</a></li>
-      <li><a href="#profile">プロフィール</a></li>
-    </ul>
-  </div>
-</nav>
-
-<header class="hero" id="top">
-  <div class="wrap">
-   <div class="hero-text">
-    <span class="eyebrow">ぬちぐすいデータラボ</span>
-    <h1><span>島の恵みと、</span><span>世界の断食文化。</span><br><span>データと<span class="aka">ゆいまーる</span>でつなぎ、</span><span>届ける医療へ。</span></h1>
-    <p class="lead">沖縄の薬草・食材（ぬちぐすい）と、<br>世界の断食の知恵を、予防につなげ、<br>DXで、医療を届ける。</p>
-    <div class="hero-actions">
-      <a href="#programs" class="btn btn-main">取り組みを見る</a>
-      <a href="#fasting" class="btn btn-sub">個人向け：ゆいまーるファスティング</a>
-      <a href="#ippo" class="hero-link">まずは今夜から、12時間 →</a>
-    </div>
-   </div>
-    <img class="hero-photo" src="profile.jpg" alt="薬剤師 SHOKO の写真">
-    <ul class="hero-flowers" aria-label="タップすると断食中に果実を取り入れる効果へ：ぬちぐすい果実図鑑の果実の花">
-      <li><a href="#herb-effect"><img src="flower-guava.jpg" alt="">グァバ</a></li>
-      <li><a href="#herb-effect"><img src="flower-kinkan.jpg" alt="">キンカン</a></li>
-    </ul>
-  </div>
+<!-- ヘッダー -->
+<header class="hd" id="hd">
+  <a href="#top" class="hd-logo"><img src="logo-mark.svg" alt="" width="34" height="34"><span><b>ぬちぐすいデータラボ</b><small>Nuchigusui Data Lab</small></span></a>
+  <nav class="hd-nav" id="menu" aria-label="メニュー">
+    <a href="#message">メッセージ</a>
+    <a href="#programs">取り組み</a>
+    <a href="fasting.html">ゆいまーるファスティング</a>
+    <a href="#safety">医療安全</a>
+    <a href="#note">note</a>
+    <a href="#about">運営</a>
+    <a href="#contact">お問い合わせ</a>
+    <span class="hd-lang"><a href="en.html" lang="en" hreflang="en">EN</a><span aria-current="true">日本語</span></span>
+  </nav>
+  <button class="hd-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="メニューを開く"><i></i><i></i></button>
 </header>
 
-<div class="minsa"></div>
+<main>
+
+<!-- ファーストビュー -->
+<section class="hero" id="top">
+  <p class="hero-sub">OKINAWA ・ NUCHIGUSUI DATA LAB</p>
+  <img class="hero-mark" src="logo-mark.svg" alt="" width="96" height="96">
+  <h1 class="hero-title" aria-label="ぬちぐすいデータラボ">
+    <span class="row"><span>ぬ</span><span>ち</span><span>ぐ</span><span>す</span><span>い</span></span>
+    <span class="row"><span>デ</span><span>ー</span><span>タ</span><span>ラ</span><span>ボ</span></span>
+  </h1>
+  <p class="hero-copy">島の恵みと、世界の断食文化。<br>データと<em>ゆいまーる</em>でつなぎ、届ける医療へ。</p>
+  <a href="#message" class="scroll-cue" aria-label="下へ"><span>SCROLL</span><i></i></a>
+</section>
+
+<!-- アイコンが流れる帯 -->
+<div class="band" aria-hidden="true"><div class="band-track" id="band1"></div></div>
+
+<!-- メッセージ -->
+<section class="sec" id="message">
+  <div class="wrap msg">
+    <div class="msg-text">
+      <p class="label fade">MESSAGE</p>
+      <h2 class="big fade">島の<span class="c-kusa">ぬちぐすい</span>を、<br>未来の健康につなぐ</h2>
+      <p class="fade">「ぬちぐすい」は、沖縄の言葉で「命の薬」。<br>島の薬草や食材、そして世界で受け継がれてきた断食の知恵を、医療データで読み解きます。</p>
+      <p class="fade">予防につなげ、DXで、医療を届ける。<br>地域・医療・研究が、<b>ゆいまーる（助け合い）</b>でつながる場所をつくります。</p>
+      <a href="philosophy.html" class="arrow-link fade">私の想いを読む</a>
+    </div>
+    <div class="msg-photos">
+      <img class="ph ph1 fade" src="photos/fruit-guava.jpg" alt="グァバの実">
+      <img class="ph ph2 fade" src="photos/fruit-kinkan.jpg" alt="キンカンの実">
+    </div>
+  </div>
+</section>
 
 <!-- 取り組み -->
-<section id="programs" class="bg-ki">
+<section class="sec sec-tint" id="programs">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="en">PROGRAMS</span>
-      <h2>ぬちぐすいデータラボの取り組み</h2>
-      <p>島の恵みと断食の知恵を、データとゆいまーるで</p>
-    </div>
-    <div class="cards">
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.3-9.3-8.8A5.2 5.2 0 0 1 12 6a5.2 5.2 0 0 1 9.3 5.2C19 15.7 12 20 12 20z"/></svg></span>
-        <span class="tag">予防</span>
-        <h3>ゆいまーるファスティング</h3>
-        <p>医療者が伴走する、ふだんの飲食物での生活習慣病予防。</p>
-        <a class="card-link" href="#fasting">プログラムを見る →</a>
-      </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17V7h11v10M13 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/><path d="M7.5 9v4M5.5 11h4"/></svg></span>
-        <span class="tag">救急・災害</span>
-        <h3>理想のDX病院：救急車と薬局を1台にして病院につなぐ</h3>
-        <p>病院をコンパクトにした1台で、多職種が連携。車だから、医療を止めません。</p>
-        <a class="card-link" href="dx-hospital.html">DX病院のページへ →</a>
-      </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
-        <span class="tag">情報発信</span>
-        <h3>AIとデータで、確かな情報を</h3>
-        <p>論文や統計をAIで整理し、医療者が確かめて、出典つきでお届けします。</p>
-        <a class="card-link" href="#research">研究のいまを見る →</a>
-      </div>
-    </div>
-  </div>
-</section>
+    <p class="label fade">PROGRAMS</p>
+    <h2 class="big fade">つなぐための、<br>3つの取り組み</h2>
 
-<!-- 肥満改善と医療費削減 -->
-<section id="cost" class="bg-midori">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">WHY OKINAWA</span>
-      <h2>沖縄の肥満と医療費</h2>
-      <p>現役世代のうちの減量が、地域のくらしと働く力を支える</p>
-    </div>
+    <a class="prog fade" href="fasting.html">
+      <span class="prog-num">01</span>
+      <span class="prog-img"><img src="photos/goyomi-okayu.jpg" alt="おかゆ" loading="lazy"></span>
+      <span class="prog-body">
+        <span class="prog-tag">個人向け｜予防</span>
+        <b class="prog-title">ゆいまーるファスティング</b>
+        <span class="prog-text">国家資格をもつ医療者が伴走する、ふだんの飲食物でのファスティング。仲間と記録を見せ合い、生活習慣病を予防します。</span>
+        <span class="prog-go">くわしく見る</span>
+      </span>
+    </a>
 
-    <div class="cost-stats">
-      <div class="cost-stat ob"><div class="num">41.1<small>%</small></div><div class="label">沖縄県の男性（20歳以上）の肥満者の割合<br>（全国は31.5%）</div></div>
-      <div class="cost-stat ob"><div class="num">27.5<small>%</small></div><div class="label">沖縄県の女性（20歳以上）の肥満者の割合<br>（全国は21.1%）</div></div>
-      <div class="cost-stat"><div class="num">48<small>兆円</small></div><div class="label">日本の国民医療費<br>（令和5年度・過去最高）</div></div>
-      <div class="cost-stat"><div class="num">+22<small>%</small></div><div class="label">BMI30以上の人の医療費<br>（標準体重の人と比べて）</div></div>
-      <div class="cost-stat"><div class="num">3<small>%</small></div><div class="label">検査値の改善が見えはじめる<br>減量の目安</div></div>
-    </div>
+    <a class="prog prog-rev fade" href="dx-hospital.html">
+      <span class="prog-num">02</span>
+      <span class="prog-img prog-img-svg"><img src="mobile-car.svg" alt="救急車と薬局を1台にした車のイラスト" loading="lazy"></span>
+      <span class="prog-body">
+        <span class="prog-tag">救急・災害｜地域</span>
+        <b class="prog-title">DX病院構想</b>
+        <span class="prog-text">救急車と薬局を1台にして、病院につなぐ。病院をコンパクトにした1台で、多職種が連携。車だから、医療を止めません。</span>
+        <span class="prog-go">くわしく見る</span>
+      </span>
+    </a>
 
-    <div class="more-box">
-    <div class="cards">
-      <div class="card">
-        <span class="tag">現役世代の今</span>
-        <h3>男性の4割以上、女性の3割近くが肥満</h3>
-        <p>沖縄の肥満者（BMI25以上）は、20歳以上で男性41.1%・女性27.5%と、男女とも全国（男性31.5%・女性21.1%）より高い水準です（2024年度）。働きざかりの40代男性は55.0%、50代男性は56.0%と半数を超えます。だから、20〜60代の現役世代のうちに予防を。</p>
-      </div>
-      <div class="card">
-        <span class="tag">肥満と医療費</span>
-        <h3>体重が多いほど医療費も増える</h3>
-        <p>標準体重の人に比べ、医療費はBMI25〜29.9で9.8%、BMI30以上で22.3%高い（大崎研究）。国民医療費は過去最高の48兆円です。</p>
-      </div>
-      <div class="card">
-        <span class="tag">減量の効果</span>
-        <h3>まずは3%、できれば5〜10%</h3>
-        <p>3%の減量で血圧・血糖・脂質が改善。5〜10%減らすと、さらに改善が大きくなります。</p>
-      </div>
-    </div>
-
-    <div class="cost-msg">
-      <h3>だから「ダイエット」ではなく、地域の生活習慣病予防として</h3>
-      <ul>
-        <li><b>目標は見た目ではなく、健診の数値。</b>まずは体重の3%（60kgの人で約1.8kg）から、血圧・血糖・脂質の改善を目指します</li>
-        <li><b>予防は、本人だけのものではありません。</b>生活習慣病を防ぐことは、将来の通院やお薬を減らし、家族や地域の負担を軽くする可能性があります</li>
-        <li><b>一人ひとりの減量の積み重ねが、沖縄の医療費を支えうる。</b>ただし、効果の大きさは研究でもまだ議論が続いています</li>
-        <li><b>国家資格をもつ医療者が、食事と安全を確かめながら伴走します。</b>お薬を飲んでいる方は、減量で量の見直しが必要になることも。必要なときは主治医への相談をすすめます</li>
-      </ul>
-      <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">国家資格をもつ医療者が伴走する予防プログラムを見る</a></p>
-    </div>
-    <p class="cost-src">出典：<a href="https://ryukyushimpo.jp/national/entry-5035817.html" target="_blank" rel="noopener">沖縄県 県民健康・栄養調査 2024年度（琉球新報）</a>／<a href="https://www.mhlw.go.jp/stf/newpage_45540.html" target="_blank" rel="noopener">厚生労働省「令和5年 国民健康・栄養調査」</a>／<a href="https://www.mhlw.go.jp/toukei/saikin/hw/k-iryohi/23/" target="_blank" rel="noopener">厚生労働省「令和5年度 国民医療費の概況」</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/12119572/" target="_blank" rel="noopener">Int J Obes 2002（大崎研究）</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/25263836/" target="_blank" rel="noopener">Obes Res Clin Pract 2014</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/21593294/" target="_blank" rel="noopener">Diabetes Care 2011</a></p>
-    </div>
-    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="くわしい数字と、予防の考え方を見る" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">くわしい数字と、予防の考え方を見る</span></button></p>
-  </div>
-</section>
-
-<!-- 肥満と経済力 -->
-<section id="economy" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">HEALTH &amp; ECONOMY</span>
-      <h2>沖縄の肥満と経済力</h2>
-      <p>からだの健康は、くらしと働く力につながる</p>
-    </div>
-
-    <div class="cost-stats">
-      <div class="cost-stat"><div class="num">224.9<small>万円</small></div><div class="label">1人当たり県民所得<br>（令和4年度・全国最下位）</div></div>
-      <div class="cost-stat"><div class="num">72.1<small>%</small></div><div class="label">職場の健診で所見があった人<br>（令和4年・全国ワースト）</div></div>
-      <div class="cost-stat"><div class="num">1.81<small>倍</small></div><div class="label">肥満の男性の<br>長期休職のリスク</div></div>
-    </div>
-
-    <div class="more-box">
-    <div class="cards">
-      <div class="card">
-        <span class="tag">所得と肥満</span>
-        <h3>所得が低い世帯ほど肥満が多い</h3>
-        <p>世帯所得200万円未満の男性の肥満は38.8%、600万円以上は25.6%（全国調査）。健診を受けない人も多くなっていました。</p>
-      </div>
-      <div class="card">
-        <span class="tag">肥満と休職</span>
-        <h3>長く休むリスクが約1.8倍</h3>
-        <p>肥満の男性は、標準体重の男性に比べて30日以上の病気休業のリスクが1.81倍でした（日本の働く人約7万8千人の研究）。</p>
-      </div>
-      <div class="card">
-        <span class="tag">見えにくい損失</span>
-        <h3>損失の6割は「本調子でない」こと</h3>
-        <p>健康問題による会社の損失の64%は、出勤していても体調のせいで仕事がはかどらないことによるものでした。</p>
-      </div>
-    </div>
-
-    <div class="cost-msg">
-      <h3>お金をかけない予防で、よい循環へ</h3>
-      <ul>
-        <li><b>健康とお金は影響しあいます。</b>どちらが原因かは一つに決められません。数字は全国の調査で、沖縄だけの損失額はまだ示されていません</li>
-        <li><b>まずは健診で数値を知ることから。</b>特別な商品は使わず、ふだんの飲食物で予防します</li>
-      </ul>
-      <p style="margin-top:14px;text-align:center"><a href="#course" class="btn" style="margin-top:0">国家資格をもつ医療者が伴走する予防プログラムを見る</a></p>
-    </div>
-    <p class="cost-src">出典：<a href="https://www.esri.cao.go.jp/jp/sna/data/data_list/kenmin/files/contents/main_2022.html" target="_blank" rel="noopener">内閣府「県民経済計算（令和4年度）」</a>／<a href="https://www.mhlw.go.jp/content/10900000/H26-gaiyou.pdf" target="_blank" rel="noopener">厚生労働省「平成26年 国民健康・栄養調査」</a>／<a href="https://jsite.mhlw.go.jp/okinawa-roudoukyoku/hourei_seido_tetsuzuki/anzen_eisei/suisinirai.html" target="_blank" rel="noopener">沖縄労働局（定期健康診断の有所見率）</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/31970914/" target="_blank" rel="noopener">Obesity 2020</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/29394196/" target="_blank" rel="noopener">J Occup Environ Med 2018</a></p>
-    </div>
-    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="くわしく見る" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">くわしく見る</span></button></p>
-  </div>
-</section>
-
-<!-- 個人向けプログラム -->
-<section id="fasting" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">PROGRAM ｜ 個人向け</span>
-      <h2>ゆいまーるファスティング</h2>
-      <p>ぬちぐすいデータラボの、個人向けプログラムです</p>
-    </div>
-    <div style="margin-top:0">
-      <ul class="icon-row">
-        <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.3-9.3-8.8A5.2 5.2 0 0 1 12 6a5.2 5.2 0 0 1 9.3 5.2C19 15.7 12 20 12 20z"/></svg></span>国家資格をもつ医療者が伴走<small>食事・お薬・体の安全を確認</small></li>
-        <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4"/></svg></span>ふだんの飲食物で<small>特別な商品は使いません</small></li>
-        <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20a5.5 5.5 0 0 1 11 0M13.5 20a4 4 0 0 1 8 0"/></svg></span>仲間と記録を見せ合う<small>ゆいまーるで続ける</small></li>
-      </ul>
-      <p style="margin-top:18px;text-align:center"><a href="#course" class="btn" style="margin-top:0">参加のしかたを見る</a></p>
-    </div>
-  </div>
-</section>
-
-<!-- 1分でわかるファスティング -->
-<section id="ichibun" class="ichibun bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">IN 1 MINUTE</span>
-      <h2>1分でわかるファスティング</h2>
-      <p>はじめての方は、まずここから</p>
-    </div>
-    <div class="cards">
-      <div class="card">
-        <span class="num">1</span>
-        <h3>どんなもの？</h3>
-        <p>決めた時間だけ食事を休んで、胃腸と食習慣をととのえる方法です。「食べない」ではなく「整える」時間です。</p>
-        <div class="more"><a href="#about">ファスティングとは →</a><a href="#history">断食の歴史 →</a></div>
-      </div>
-      <div class="card">
-        <span class="num">2</span>
-        <h3>何から始める？</h3>
-        <p>いきなり何日も食べないのではなく、まずは「夜の12時間」から。慣れてきたら、3日間のプログラムへ。</p>
-        <div class="more"><a href="#ippo">まずは今夜から →</a><a href="#howto">3日間のやり方 →</a></div>
-      </div>
-      <div class="card">
-        <span class="num">3</span>
-        <h3>気をつけることは？</h3>
-        <p>お薬を飲んでいる方、持病のある方、妊娠中・授乳中の方は、始める前に医師・薬剤師・管理栄養士に相談を。体調が悪いときはすぐ中止します。</p>
-        <div class="more"><a href="#medical">確認事項 →</a><a href="#faq">よくある質問 →</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- まずは今夜から＋島の断食ごよみ -->
-<section id="ippo" class="goyomi bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">FIRST STEP</span>
-      <h2>まずは今夜から、12時間</h2>
-      <p>断食は、特別な修行ではなく「胃を休める」小さな習慣から</p>
-    </div>
-    <div class="ippo">
-      <h3>夕ごはんを早めに終えて、朝まで食べない</h3>
-      <div class="ippo-time">
-        <div class="t"><b>20:00</b><span>夕ごはん おわり</span></div>
-        <div class="mid">→ 12時間 →<small>ねている間も<br>おなかは休憩中</small></div>
-        <div class="t"><b>8:00</b><span>朝ごはん</span></div>
-      </div>
-      <ul class="ippo-tips">
-        <li><b>夜の空腹には</b>白湯・炭酸水・ノンカフェインのグァバ葉茶 <a href="#herb-effect" class="herb-link">グァバ葉茶の効果 →</a></li>
-        <li><b>時間はずらしてOK</b>19時〜7時、21時〜9時など、暮らしに合わせて</li>
-        <li><b>できた日に○をつける</b>週に2〜3日からで十分。続けることがいちばん大切</li>
-      </ul>
-      <p class="ippo-note">持病がある・お薬を飲んでいる・妊娠中や授乳中の方は、始める前に<a href="#medical">確認事項</a>を見て、医師・薬剤師・管理栄養士にご相談ください。</p>
-    </div>
-
-    <div class="sub-head">
-      <span class="en">ISLAND WISDOM</span>
-      <h3>島の断食ごよみ</h3>
-      <p>沖縄の暮らしの中にある「食べすぎない知恵」</p>
-    </div>
-    <div class="cards goyomi-cards">
-      <div class="card">
-        <img class="goyomi-photo" src="photos/goyomi-harahachibu.jpg" alt="沖縄料理の定食" width="640" height="400" loading="lazy">
-        <span class="tag">腹八分（はらはちぶ）</span>
-        <h3>「もう少し食べたい」で箸をおく</h3>
-        <p>長寿の島のお年寄りが大切にしてきた食べ方。断食の前に、まずはいつもの一口を減らすことから。</p>
-      </div>
-      <div class="card">
-        <img class="goyomi-photo" src="photos/goyomi-kachuyu.jpg" alt="かつお節" width="640" height="400" loading="lazy">
-        <span class="tag">かちゅーゆ</span>
-        <h3>お腹がすいたら、かつお節のお湯</h3>
-        <p>かつお節に熱いお湯を注ぐだけ。だしの香りで気持ちが落ち着きます。血圧が気になる方は、みそやしょうゆを控えめに。</p>
-        <a href="https://note.com/ichariba_fasting/n/n6f89f28e904c" target="_blank" rel="noopener">noteで読む →</a>
-      </div>
-      <div class="card">
-        <img class="goyomi-photo" src="photos/goyomi-sanshin.jpg" alt="三線" width="640" height="400" loading="lazy">
-        <span class="tag">没頭する時間</span>
-        <h3>三線・畑・散歩で、空腹を忘れる</h3>
-        <p>空腹は、手や体を動かしているうちに波のように過ぎていきます。夢中になれることを一つ用意しておくと楽に。</p>
-        <a href="https://note.com/ichariba_fasting/n/n3c94ecd7a4ac" target="_blank" rel="noopener">noteで読む →</a>
-      </div>
-      <div class="card">
-        <img class="goyomi-photo" src="photos/goyomi-okayu.jpg" alt="おかゆ" width="640" height="400" loading="lazy">
-        <span class="tag">行事のあと</span>
-        <h3>ごちそうの次の日は、胃をやすめる日</h3>
-        <p>お正月・シーミー・旧盆など、ごちそうが続いたあとは、おかゆや汁ものの軽い食事に。ゆるやかな「島のリセット」です。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ファスティングとは・やり方 -->
-<section id="about" class="bg-midori">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">ABOUT &amp; HOW TO</span>
-      <h2>ファスティング（断食）とは・やり方</h2>
-      <p>「食べない」ではなく「整える」時間</p>
-    </div>
-    <div class="flow3" aria-label="ファスティングの流れ">
-      <div class="f"><b>1日目</b><strong>準備期</strong><span>おかゆなどの半固形に</span></div>
-      <div class="ar" aria-hidden="true">→</div>
-      <div class="f"><b>2〜3日目</b><strong>ファスティング期</strong><span>野菜ジュース・豆乳などの液体で</span></div>
-      <div class="ar" aria-hidden="true">→</div>
-      <div class="f"><b>4日目から</b><strong>回復期</strong><span>半固形から戻し、16時間断食を続ける</span></div>
-    </div>
-    <p class="flow-note"><b>月2kg減</b>を目安に、<b>目標体重まで</b>続けます。高い酵素ドリンクやプロテインは使わず、<b>ふだんの飲食物で</b>。</p>
-    <div class="med med-list med-check" id="medical">
-      <h3>始める前に｜薬剤師からの確認事項</h3>
-      <ul>
-        <li><b>医師に相談してから：</b>妊娠中・授乳中、持病がある・通院中、成長期・ご高齢、やせ型の方</li>
-        <li><b>お薬を飲んでいる方：</b>血糖値・血圧のお薬などは効き方が変わることも。自己判断せず相談を</li>
-        <li><b>すぐ中止するサイン：</b>強いめまい・冷や汗・手のふるえ・動悸・頭痛・吐き気など。続くときは受診を</li>
-        <li><b>情報の見極め：</b>「必ず痩せる」などの断定や商品のすすめは慎重に</li>
-      </ul>
-    </div>
-    <div class="more-box" id="howto">
-    <div class="steps steps-row">
-      <div class="step" style="background:var(--suna)">
-        <div>
-          <h3>1日目｜準備期</h3>
-          <ul>
-            <li>おかゆ・スープなどの半固形の食事にする</li>
-          </ul>
-        </div>
-      </div>
-      <div class="step" style="background:var(--suna)">
-        <div>
-          <h3>2〜3日目｜ファスティング期（液体だけで過ごす）</h3>
-          <ul>
-            <li>野菜ジュース＋豆乳</li>
-            <li>水分をしっかりとる（グァバ葉茶やキンカンの香りのお湯をはさむと飲みやすい <a href="#herb-effect" class="herb-link">効果を見る →</a>）</li>
-            <li>めまい・強いだるさがあれば中止</li>
-          </ul>
-        </div>
-      </div>
-      <div class="step" style="background:var(--suna)">
-        <div>
-          <h3>4日目から｜回復期（16時間断食）</h3>
-          <p>半固形の食事から少しずつ戻し、その後は16時間断食を続けます。</p>
-          <ul>
-            <li>最初はおかゆ・味噌汁などの半固形から、ふだんの食事へ</li>
-            <li>よく噛んで、ゆっくり食べる</li>
-            <li>夜の空腹には炭酸水</li>
-            <li>食事と一緒にグァバ葉茶を飲むと、血糖値の上がり方がおだやかに <a href="#herb-effect" class="herb-link">効果を見る →</a></li>
-            <li>運動は軽いストレッチや散歩程度に</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <p class="course-cycle"><b>月2kg減</b>を目安に、<b>目標体重になるまで</b>続けます。</p>
-    <div class="alert">一般的な情報です。診断・治療に代わるものではありません。不安な方は医師・薬剤師・管理栄養士にご相談ください。</div>
-    </div>
-    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="スケジュールを見る" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">スケジュールを見る</span></button></p>
-  </div>
-</section>
-
-<!-- 断食の歴史 -->
-<!-- 断食と食欲 -->
-<section id="appetite" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">FASTING &amp; APPETITE</span>
-      <h2>断食と食欲</h2>
-      <p>空腹は波のようにやってきて、過ぎていく</p>
-    </div>
-
-    <div class="cards">
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-        <span class="tag">空腹のリズム</span>
-        <h3>空腹は「いつもの食事の時間」にやってくる</h3>
-        <p>食欲ホルモンは、ふだんの食事の時間に上がり、しばらくすると自然に下がります。</p>
-      </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10c2.5-3 5-3 7.5 0s5 3 7.5 0 3.5-2.5 5-1.5"/><path d="M2 16c2.5-2 5-2 7.5 0s5 2 7.5 0 3.5-1.5 5-1"/></svg></span>
-        <span class="tag">慣れ</span>
-        <h3>空腹は、慣れるとやわらぐことも</h3>
-        <p>続けるうちに、空腹がやわらぐ人もいます。感じ方には個人差があります。</p>
-      </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 1-18 0z"/><path d="M9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4"/></svg></span>
-        <span class="tag">断食のあと</span>
-        <h3>断食のあとも、食べる量は少し増えるだけ。合わせると、とる量は減る</h3>
-        <div class="kcal" role="img" aria-label="36時間の断食で減った量は約2,900kcal、翌日に増えた量は約480kcal">
-          <div class="row"><span>断食で減った</span><div class="bar" style="width:62%"><em>約2,900kcal</em></div></div>
-          <div class="row"><span>翌日に増えた</span><div class="bar up" style="width:10%"><em>約480kcal</em></div></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="more-box">
-    <div class="cards" style="margin-top:18px">
-      <div class="card">
-        <span class="tag">食べる時間</span>
-        <h3>朝型の食事で、食欲がおだやかに</h3>
-        <p>朝8時〜午後2時に食べる生活を4日続けると、夜8時まで食べる場合に比べ、グレリンが下がり、空腹感の波が小さくなりました（11人の研究）。</p>
-      </div>
-      <div class="card">
-        <span class="tag">ケトン体</span>
-        <h3>脂肪を使う体になると、空腹が少しやわらぐ</h3>
-        <p>断食や糖質をかなり減らした食事で体がケトン体を使いはじめると、空腹感が少し下がりました（まとめの研究）。ただし変化は小さめです。</p>
-      </div>
-      <div class="card">
-        <span class="tag">こんなときは中止を</span>
-        <h3>食べ物のことばかり考えてしまうとき</h3>
-        <p>食べ物が頭から離れない、断食明けにむちゃ食いしてしまう、などが続くときは、無理をせず中止して、医師・薬剤師にご相談ください。</p>
-      </div>
-    </div>
-
-    <div class="cost-msg">
-      <h3>空腹とつきあうコツ</h3>
-      <ul>
-        <li><b>空腹の波は、たいてい数十分で過ぎます。</b>白湯や炭酸水、ノンカフェインのお茶をゆっくり飲んで、波をやり過ごしましょう</li>
-        <li><b>いきなり長い断食をしない。</b>まずは夜12時間から。慣れるにつれ、空腹はやわらぐことがあります</li>
-        <li><b>断食明けは、おかゆなど消化のよいものから。</b>ゆっくりよくかんで食べると、食べすぎを防げます</li>
-      </ul>
-      <p style="margin-top:14px;text-align:center"><a href="#ippo" class="btn" style="margin-top:0">まずは今夜から、12時間</a></p>
-    </div>
-    <p class="cost-src">出典：<a href="https://pubmed.ncbi.nlm.nih.gov/15941923/" target="_blank" rel="noopener">Eur J Endocrinol 2005</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/20815899/" target="_blank" rel="noopener">Nutr J 2010</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/15640462/" target="_blank" rel="noopener">Am J Clin Nutr 2005</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/12461679/" target="_blank" rel="noopener">Int J Obes 2002</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/31339000/" target="_blank" rel="noopener">Obesity 2019</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/25402637/" target="_blank" rel="noopener">Obes Rev 2015</a></p>
-    </div>
-    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="食欲のくわしい研究と、空腹とつきあうコツを見る" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">食欲のくわしい研究と、空腹とつきあうコツを見る</span></button></p>
-  </div>
-</section>
-
-<section id="history" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">HISTORY</span>
-      <h2>断食の歴史</h2>
-      <p>世界で受けつがれてきた習慣</p>
-    </div>
-    <div class="cards">
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></span>
-        <span class="tag">古代〜</span>
-        <h3>祈りと修行の断食</h3>
-        <p>ラマダンや四旬節、仏教の修行など、世界の宗教で続く習慣。</p>
-      </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a4 4 0 0 0 8 0v-2"/><circle cx="18" cy="12" r="2"/></svg></span>
-        <span class="tag">20世紀</span>
-        <h3>医療と暮らしの中へ</h3>
-        <p>ドイツで医師の管理のもと広まり、日本にも「断食道場」が。</p>
-      </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/></svg></span>
-        <span class="tag">現代</span>
-        <h3>研究と新しいスタイル</h3>
-        <p>2016年、オートファジーの研究がノーベル賞に。続けやすい方法が広まっています。</p>
-      </div>
-      <div class="card" style="grid-column:1/-1;border-top-color:var(--sango)">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20c0-9 6-15 15-15 0 9-6 15-15 15z"/><path d="M5 20l8-8"/></svg></span>
-        <span class="tag">沖縄</span>
-        <h3>長寿の島と「腹八分目」</h3>
-        <p>昔のお年寄りは、野菜・いも・豆腐中心の「腹八分目」。食の変化とともに、長寿の順位は下がりました（2000年 男性26位）。昔の食べ方に、見直すヒントがあります。</p>
-        <p style="margin-top:10px;font-size:13px;color:var(--hai)">出典：<a href="https://www.okinawaprogram.com/study.html" target="_blank" rel="noopener" style="color:var(--umi)">沖縄百寿者研究</a>／<a href="https://sp.m.jiji.com/english/show/19768" target="_blank" rel="noopener" style="color:var(--umi)">時事通信「長寿県沖縄」今は昔</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- よくある質問 -->
-<section id="faq" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">Q&amp;A</span>
-      <h2>よくある質問</h2>
-      <p>はじめる前の「気になる」に、薬剤師がお答えします</p>
-    </div>
-    <div class="faq">
-      <details>
-        <summary>酵素ドリンクやプロテインを買う必要はありますか？</summary>
-        <div class="a"><div><p>いいえ、買う必要はありません。高い酵素ドリンクやプロテインは使わず、<b>ふだんの飲み物・食べ物</b>でおこなうのが私のモットーです。</p><p>空腹は、白湯や炭酸水、かちゅーゆ、または野菜ジュースや豆乳などで和らげます。</p><p>こちらから商品を販売したり、おすすめしたりすることもありません。</p></div></div>
-      </details>
-      <details>
-        <summary>お腹がすいて、夜眠れなくなりませんか？</summary>
-        <div class="a"><div><p>はじめの数日は空腹を感じやすいですが、空腹は波のようにやってきて、しばらくすると落ち着きます。白湯や炭酸水、かちゅーゆで乗り切る方が多いです。</p><p>どうしても眠れないほどつらい日は、無理をせず軽いものを少し食べてOK。睡眠を削ってまで続ける必要はありません。</p></div></div>
-      </details>
-      <details>
-        <summary>仕事や家事、育児をしながらでもできますか？</summary>
-        <div class="a"><div><p>「夜だけの12時間」なら、ほとんどが寝ている時間なので、ふだん通りに過ごせます。</p><p>液体だけで過ごす日は、予定の少ない日や休日に合わせるのがおすすめ。車の運転や力仕事、激しい運動が多い日は避けましょう。</p></div></div>
-      </details>
-      <details>
-        <summary>授乳中でもできますか？</summary>
-        <div class="a"><div><p>授乳中の断食の安全性は、研究でもまだわかっていません。液体だけで過ごす断食は避け、「腹八分」や「夜食をやめる」くらいから始めてください。</p><p>母乳の出や赤ちゃんの体重が気になるときはすぐにやめて、医師・助産師にご相談ください。</p></div></div>
-      </details>
-      <div class="more-box faq-more">
-      <details>
-        <summary>お薬を飲んでいてもできますか？</summary>
-        <div class="a"><div><p>血糖値を下げるお薬は低血糖、血圧のお薬はふらつきが起こりやすくなることがあります。食事に合わせて飲むお薬は、量やタイミングの見直しが必要なことも。</p><p>自己判断でお薬をやめたり減らしたりせず、始める前に主治医・薬剤師にご相談ください。</p></div></div>
-      </details>
-      <details>
-        <summary>頭が痛くなったり、ふらふらしたら？</summary>
-        <div class="a"><div><p>水分不足や、コーヒー・お茶のカフェインが急に減ったことが原因のこともあります。まずは水分をしっかりとりましょう。</p><p>強いめまい・冷や汗・手のふるえ・動悸があるときはすぐに中止して、糖分のあるものをとってください。症状が続くときは受診を。</p></div></div>
-      </details>
-      <details>
-        <summary>終わったあと、リバウンドしませんか？</summary>
-        <div class="a"><div><p>断食のあとに急にたくさん食べると、体重は戻りやすくなります。だからこそ「回復期」でゆっくり食事を戻すことが大切です。</p><p>終わったあとも体重の記録を続けると、増えはじめに早く気づけます。仲間と記録を見せ合うのは、そのためでもあります。</p></div></div>
-      </details>
-      <details>
-        <summary>運動はしたほうがいいですか？</summary>
-        <div class="a"><div><p>液体だけで過ごす日は、散歩や軽いストレッチ程度に。ふだんの食事に戻ってから、少しずつ体を動かす量を増やしていきましょう。</p></div></div>
-      </details>
-      </div>
-      <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="ほかの質問も見る（あと4問）" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">ほかの質問も見る（あと4問）</span></button></p>
-    </div>
-    <p style="text-align:center;margin-top:18px;color:#4a3d0c;font-size:14px">ほかに気になることは、<a href="#course">お問い合わせ</a>からお気軽にどうぞ。</p>
-  </div>
-</section>
-
-<!-- 研究 -->
-<section id="research" class="research bg-shiro">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">RESEARCH</span>
-      <h2>研究のいま</h2>
-      <p>わかっていること・いないこと</p>
-    </div>
-    <div class="lab-grid">
-      <div class="lab">
-        <span class="no">REPORT 01</span>
-        <h3>最新の研究報告</h3>
-        <ul>
-          <li>断食と、ふつうのカロリー制限で、体重の減り方に大きな差はない（2025年）</li>
-          <li>大切なのは「1日にとる量」。続けやすい方法を</li>
-          <li>授乳中の安全性はまだ不明</li>
-        </ul>
-        <p class="src">出典：<a href="https://bmjgroup.com/intermittent-fasting-comparable-to-traditional-diets-for-weight-loss/" target="_blank" rel="noopener">BMJ 2025;389:e082007</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/41036194/" target="_blank" rel="noopener">Front Nutr 2025</a>／<a href="https://onlinelibrary.wiley.com/doi/full/10.1002/oby.24252" target="_blank" rel="noopener">Obesity 2025</a></p>
-      </div>
-      <div class="lab">
-        <span class="no">REPORT 02</span>
-        <h3>細胞の「お掃除」オートファジー</h3>
-        <ul>
-          <li>細胞の古い部品を分解・再利用するしくみ（2016年ノーベル賞）</li>
-          <li>空腹で活発になることは、主に動物や細胞の実験で確認</li>
-          <li>「若返る」とまでは確かめられていない</li>
-        </ul>
-        <p class="src">出典：<a href="https://doaj.org/article/07535cae9755447cbf16d32138fdada8" target="_blank" rel="noopener">Nature Communications 2024</a>／<a href="https://www.researchgate.net/publication/391597820_Intermittent_time-restricted_eating_may_increase_autophagic_flux_in_humans_an_exploratory_analysis" target="_blank" rel="noopener">J Physiol 2025</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 薬学の学び（中高生向け・マンジャロとアライ） -->
-<section id="yakugaku" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">LEARN PHARMACY</span>
-      <h2>薬学の学び</h2>
-      <p>体と薬のしくみを、薬剤師がやさしく解説</p>
-    </div>
-    <div class="cards two">
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h13"/></svg></span>
-        <span class="tag">中高生向け</span>
-        <h3>教科とつながる薬学</h3>
-        <p>オートファジーや断食を、授業とつなげてやさしく。</p>
-        <a class="card-link" href="manabi.html">学びのページへ →</a>
-      </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></span>
-        <span class="tag">薬剤師の解説動画</span>
-        <h3>マンジャロ・GLP-1作動薬とアライのしくみ</h3>
-        <p>「やせる注射」や薬局のやせ薬のしくみを動画で。</p>
-        <a class="card-link" href="glp1.html">解説ページへ →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ぬちぐすい果実（キャラクター図鑑） -->
-<section id="herb" class="herb bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">NUCHIGUSUI FRUITS</span>
-      <h2>ぬちぐすい果実図鑑</h2>
-      <p>「ぬちぐすい（命の薬）」の果実たち</p>
-    </div>
-
-    <div class="herb-grid">
-
-      <!-- キンカンにぃにぃ -->
-      <article class="herb-card">
-        <div class="chara">
-          <img class="fruit-photo" src="photos/fruit-kinkan.jpg" alt="キンカンの実" width="360" height="360" loading="lazy">
-          <span class="say">わんは<br>皮ごと食べてね〜</span>
-        </div>
-        <h3>キンカンにぃにぃ</h3>
-        <p class="herb-name">キンカン（金柑）｜ミカン科</p>
-        <details class="herb-more">
-          <summary>くわしく見る</summary>
-        <dl>
-          <dt>暮らしでの使われ方</dt>
-          <dd>皮ごと生で食べたり、甘煮・はちみつ漬けにしたり。のどがイガイガするときの、昔ながらの家庭の知恵としても親しまれています。</dd>
-          <dt>研究では</dt>
-          <dd>皮にビタミンCやヘスペリジンなどのポリフェノールを含みます。人での効果を確かめた研究はまだ少ない段階です。</dd>
-        </dl>
-        <p class="memo"><b>薬剤師メモ</b><span class="m-tag m-eff">効果</span>皮ごと食べると、ビタミンCや食物繊維がとれる果実です。のどへの効果は言い伝えの段階です。<br><span class="m-tag m-care">注意</span>甘煮・はちみつ漬けは糖分が多いので食べすぎに注意。1歳未満の赤ちゃんには、はちみつを与えないで。</p>
-        </details>
-      </article>
-
-      <!-- バンシルーちゃん -->
-      <article class="herb-card">
-        <div class="chara">
-          <img class="fruit-photo" src="photos/fruit-guava.jpg" alt="グァバ（バンシルー）の実" width="360" height="360" loading="lazy">
-          <span class="say">実だけじゃなく<br>葉っぱのお茶もよろしくね〜</span>
-        </div>
-        <h3>バンシルーちゃん</h3>
-        <p class="herb-name">グァバ（バンシルー）｜フトモモ科</p>
-        <details class="herb-more">
-          <summary>くわしく見る</summary>
-        <dl>
-          <dt>島での使われ方</dt>
-          <dd>庭先でもよく見る果物。葉を乾かしてお茶にします。</dd>
-          <dt>研究では</dt>
-          <dd>食後の血糖値の上がり方への作用が、人で確かめられています。</dd>
-        </dl>
-        <p class="memo"><b>薬剤師メモ</b><span class="m-tag m-eff">効果</span>葉のポリフェノールが糖の吸収をおだやかにします（トクホの成分）。<br><span class="m-tag m-care">注意</span>糖尿病の薬を飲んでいる方は、血糖が下がりすぎないよう主治医に相談を。</p>
-        </details>
-      </article>
-
-    </div>
-
-    <div class="more-box">
-    <!-- 断食中にぬちぐすいを取り入れる効果 -->
-    <div class="herb-effect" id="herb-effect">
-      <h3>断食中に「ぬちぐすい」を取り入れる効果</h3>
-      <p class="lead">果実は、断食の効果を何倍にもする魔法ではありません。けれど、断食を<b>安全に、続けやすくする</b>心強い味方です。やり方とスケジュールの時期ごとに、期待できることを薬剤師が整理しました。</p>
-      <div class="he-grid">
-        <div class="he-item">
-          <span class="when">ファスティング期（2〜3日目）</span>
-          <h4>水分を、無理なくたっぷりとれる</h4>
-          <p>液体だけで過ごす日は、水分が不足しがち。水だけだと飽きてしまう人も、グァバ葉茶を温かくしたり冷やしたり、お湯にキンカンの皮をひとかけ浮かべて香りをつけたりすると、自然と量を飲めます。グァバ葉茶はノンカフェインで、カロリーもほとんどありません。</p>
-          <p class="ev"><b>ポイント</b>　水分補給としての効果です（お茶の成分の効果ではありません）</p>
-        </div>
-        <div class="he-item">
-          <span class="when">空腹がつらいとき</span>
-          <h4>温かい香りで、気持ちを切りかえる</h4>
-          <p>空腹の波は、たいてい数十分でおさまります。温かいグァバ葉茶をゆっくり飲むと、おなかが温まり、香りで気分が切りかわって、波をやり過ごしやすくなります。夜の空腹には、炭酸水と並ぶ選択肢に。</p>
-          <p class="ev"><b>ポイント</b>　体験としての工夫です。空腹をおさえる効果を確かめた人の研究は、まだありません</p>
-        </div>
-        <div class="he-item">
-          <span class="when">回復期（4日目から）</span>
-          <h4>食後の血糖値の上がり方を、おだやかに</h4>
-          <p>食事を再開するときは、血糖値が急に上がりやすいタイミング。食事と一緒にグァバ葉茶を飲むと、糖の吸収がおだやかになることが、人の研究で確かめられています（トクホの成分）。</p>
-          <p class="ev"><b>ポイント</b>　食事と一緒に飲んだときの働きです。何も食べていない時間に飲んでも、この効果はありません</p>
-        </div>
-        <div class="he-item">
-          <span class="when">回復期の食事</span>
-          <h4>キンカンで、回復食にさわやかな香りを</h4>
-          <p>薄味の回復食に、キンカンを1〜2個。皮ごとよく噛んで食べると、さわやかな香りと甘みで満足しやすくなり、ビタミンCや食物繊維もとれます。よく噛んで食べることは、食べすぎの予防にもつながります。</p>
-          <p class="ev"><b>ポイント</b>　生の果実としての取り入れ方です。甘煮・はちみつ漬けは糖分が多いので、回復期の最初は避けましょう</p>
-        </div>
-      </div>
-      <p class="he-myth"><b>よくある誤解</b>　「デトックスになる」「脂肪が早く燃える」「断食の効果が高まる」――こうした効果を人で確かめた研究はありません。果実は断食の主役ではなく、<b>そっと寄りそう名脇役</b>。おいしく楽しみながら、島の知恵を暮らしに取り入れましょう。</p>
-    </div>
-
-    <details class="herb-tips">
-      <summary><h3>ファスティング中にグァバ葉茶を飲むときは</h3></summary>
-      <ul>
-        <li>ノンカフェインなので、水分補給の選択肢になります。砂糖が入っていないものを選びましょう</li>
-        <li>空腹のときに濃いものをたくさん飲むと、胃に負担がかかることがあります</li>
-        <li>授乳中は、母乳への影響が十分わかっていないため、少量から・心配なら相談を</li>
-        <li>「天然だから安全」とは限りません。お薬を飲んでいる方は、飲み合わせを薬剤師に確認してください</li>
-      </ul>
-      <p class="src">参考：国立健康・栄養研究所「健康食品」の安全性・有効性情報（HFNet）、消費者庁 特定保健用食品の情報</p>
-    </details>
-    </div>
-    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="断食中に果実を取り入れる効果を見る" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">断食中に果実を取り入れる効果を見る</span></button></p>
-  </div>
-</section>
-
-<!-- 体重と体の痛み（根拠＋わたしの体験） -->
-<section id="story" class="bg-aka">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">BODY &amp; PAIN</span>
-      <h2>体重を落とすと、体の痛みは軽くなる？</h2>
-      <p>研究とわたしの体験から</p>
-    </div>
-    <div class="cards">
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M11 21l2-6-3-3 1-5 4 3 3 1M9.5 12 7 16"/></svg></span>
-        <span class="tag">ひざ</span>
-        <h3>1kg減ると、ひざの負担は約4kg分軽く</h3>
-        <p>体重を約1割減らすと、ひざの痛みも軽くなりました。</p>
-      </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M9 5h6M8.5 9h7M8.5 13h7M9 17h6"/></svg></span>
-        <span class="tag">腰</span>
-        <h3>体重が多いほど、腰痛が多い傾向</h3>
-        <p>減量で腰痛がよくなるかは、研究がまだ少なめです。</p>
-      </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 13.5c-1 3.2 0 7.5 3 7.5s3.2-3.2 2-6.3-4-4.2-5-1.2z"/><circle cx="9.5" cy="6.5" r="1.6"/><circle cx="13.5" cy="5" r="1.4"/><circle cx="16.5" cy="7" r="1.2"/><circle cx="18" cy="10.3" r="1"/></svg></span>
-        <span class="tag">足</span>
-        <h3>体重は、かかとの痛みの要因のひとつ</h3>
-        <p>ストレッチやインソールとの組み合わせが勧められています。</p>
-      </div>
-    </div>
-    <p class="note" style="text-align:center;margin-top:14px">出典：<a href="https://pubmed.ncbi.nlm.nih.gov/15986358/" target="_blank" rel="noopener">Arthritis Rheum 2005</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/24065013/" target="_blank" rel="noopener">JAMA 2013（IDEA試験）</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/20007994/" target="_blank" rel="noopener">Am J Epidemiol 2010</a>／<a href="https://pubmed.ncbi.nlm.nih.gov/38037331/" target="_blank" rel="noopener">JOSPT 2023</a></p>
-
-    <div class="more-box">
-    <div class="story" style="margin-top:34px">
-      <h3 class="mincho" style="color:var(--umi-deep);font-size:21px;margin-bottom:12px">わたしの場合｜足底腱膜炎（個人の体験です）</h3>
-      <p>かかとの痛みが続き「足底腱膜炎」と診断。体外衝撃波治療でも痛みは引きませんでした。転機は、体重を落とすこととリハビリ。少しずつ痛みがやわらぎ、研究で言われていることを自分の体で実感しました。</p>
-      <div class="note">
-        <h3>薬剤師として伝えたいこと</h3>
-        <ul>
-          <li>減量は、ひざ・腰・足の負担を減らす「自分でできる」こと</li>
-          <li>リハビリや治療と組み合わせるのが大切</li>
-          <li>痛みが続く・しびれる・急に強く痛むときは整形外科へ</li>
-        </ul>
-      </div>
-    </div>
-    </div>
-    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="わたしの場合（足底腱膜炎）を読む" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">わたしの場合（足底腱膜炎）を読む</span></button></p>
-  </div>
-</section>
-
-<!-- noteの記事（notes.json から自動で表示） -->
-<section id="note" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">NOTE</span>
-      <h2>noteの最新記事</h2>
-      <p>記録や気づきをnoteで発信中</p>
-    </div>
-    <div class="note-grid" id="noteList"></div>
-    <p style="text-align:center;margin-top:26px">
-      <a href="https://note.com/ichariba_fasting" class="btn" target="_blank" rel="noopener">noteをもっと読む</a>
-    </p>
-  </div>
-</section>
-
-<!-- 生活習慣病予防プログラム -->
-<section id="course" class="bg-midori">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">PREVENTION PROGRAM</span>
-      <h2>国家資格をもつ医療者が伴走する予防プログラム</h2>
-      <p>ゆいまーる（助け合い）で、沖縄の健康を一歩ずつ</p>
-    </div>
-    <div class="course">
-      <div class="card">
-        <h3>学ぶ｜はじめてのファスティング講座</h3>
-        <p>安全な断食の進め方、食事、お薬との付き合い方を、国家資格をもつ医療者が解説。</p>
-        <p class="for">こんな方に：健診で体重・血圧・血糖を指摘された方、何から始めればいいかわからない方</p>
-      </div>
-      <div class="card">
-        <h3>続ける｜みんなで伴走サポート</h3>
-        <p>仲間と体重の記録を見せ合い、決めた期間をやりぬきます。</p>
-        <p class="for">こんな方に：これまで減量が続かなかった方、仲間と一緒に取り組みたい方</p>
-      </div>
-    </div>
-    <div class="course-safe">
-      <h3>安全に伴走するための、医療者の約束</h3>
-      <ol>
-        <li><b>始める前に確認</b>　持病・お薬・妊娠や授乳を確かめます</li>
-        <li><b>無理な減量はしない</b>　<b>月2kg減</b>が目安です</li>
-        <li><b>体のサインを見逃さない</b>　めまい・動悸があれば中止します</li>
-        <li><b>商品は売りません</b>　酵素ドリンクやサプリの販売・勧誘はしません</li>
-      </ol>
-    </div>
-    <p class="course-lead">講座のご依頼、ホームページのご感想・ご質問、最新情報の受け取りはこちらから ↓</p>
-    <div class="course-btns">
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSc2XPHHwP6Wy0julv9a0-aFVQj_8VLFaHSxDTcKbVhbdrkOFA/viewform" class="btn" target="_blank" rel="noopener">ご感想・お問い合わせはこちら</a>
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSc2XPHHwP6Wy0julv9a0-aFVQj_8VLFaHSxDTcKbVhbdrkOFA/viewform" class="btn" target="_blank" rel="noopener">ホームページ制作のお問い合わせ</a>
-    </div>
-  </div>
-</section>
-
-<div class="minsa"></div>
-
-<!-- プロフィール -->
-<section id="profile" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">PROFILE</span>
-      <h2>プロフィール</h2>
-    </div>
-    <div class="profile">
-      <div class="avatar"><img src="profile.jpg" alt="プロフィール写真"></div>
-      <div>
-        <h3 class="nickname">（ニックネーム）</h3>
-        <p class="role">薬剤師／沖縄在住／産後ママ</p>
-        <p>県立病院で薬剤師として離島医療を学び、大学病院で臨床研究に携わり、調剤薬局では管理薬剤師を務めてきました。モットーは「正しく、安全に、着実に」。</p>
-        <p><b>覚悟を決めた日。</b>平らな道で転び、足が上がらなくなっていると気づきました。2人目の産後の今、5か月で−10kgをめざしています。</p>
-        <p>体重が減ると、気持ちも前向きに。仲間とやりぬく場所をつくっています。</p>
-        <ul class="prof-tags">
-          <li>京都の大学で薬学を学ぶ</li>
-          <li>衛生管理者の資格</li>
-          <li>栄養・救急・臨床研究の研修・資格</li>
-          <li>沖縄生まれ・沖縄育ち</li>
-        </ul>
-        <p style="margin-top:8px"><a href="#kiroku" style="font-weight:700">記録を見る ↓</a></p>
-      </div>
-    </div>
-
-    <!-- 記録の見える化 -->
-    <div class="sub-head" id="kiroku">
-      <span class="en">RECORD</span>
-      <h3>記録の見える化</h3>
-      <p>体重の経過を公開中（目安は月2kg減）</p>
-    </div>
-
-    <div class="more-box">
-    <div class="stats">
-      <div class="stat"><div class="label">スタート</div><div class="num" id="sStart">-<small>kg</small></div></div>
-      <div class="stat"><div class="label">現在</div><div class="num" id="sNow">-<small>kg</small></div></div>
-      <div class="stat hl"><div class="label">減った体重</div><div class="num" id="sLost">-<small>kg</small></div></div>
-      <div class="stat"><div class="label">目標まであと</div><div class="num" id="sLeft">-<small>kg</small></div></div>
-    </div>
-
-    <div class="stats">
-      <div class="stat"><div class="label">身長</div><div class="num" id="sHeight">-<small>cm</small></div></div>
-      <div class="stat"><div class="label">BMI（スタート）</div><div class="num" id="bStart">-</div></div>
-      <div class="stat hl"><div class="label">BMI（現在）</div><div class="num" id="bNow">-</div></div>
-      <div class="stat"><div class="label">BMI（目標）</div><div class="num" id="bGoal">-</div></div>
-    </div>
-
-    <div class="progress">
-      <div class="meta"><span>目標達成率</span><strong id="pText">0%</strong></div>
-      <div class="bar"><div class="fill" id="pFill"></div></div>
-    </div>
-
-    <div class="chart-box">
-      <svg id="chart" viewBox="0 0 800 340" role="img" aria-label="体重の推移グラフ"></svg>
-      <p class="note">※ 点線は目標体重です。</p>
-    </div>
-    </div>
-    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="体重の記録を見る" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">体重の記録を見る</span></button></p>
-  </div>
-</section>
-
-<!-- 私の想い（理念ページへの入口） -->
-<section id="omoi" class="bg-ki">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">OUR PHILOSOPHY</span>
-      <h2>私の想い</h2>
-      <p>なぜ、断食を「みんなの文化」にしたいのか</p>
-    </div>
-    <div class="omoi-grid">
-      <a class="omoi-item" href="philosophy.html#rinen"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span><b>理念</b><small>大切にしていること</small></a>
-      <a class="omoi-item" href="philosophy.html#rules"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 9l1.5 1.5 3-3M8.5 15l1.5 1.5 3-3M15 9.5h1M15 15.5h1"/></svg></span><b>8つの行動指針</b><small>日々の約束ごと</small></a>
-      <a class="omoi-item" href="philosophy.html#story"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/></svg></span><b>はじまりの物語</b><small>この活動が生まれるまで</small></a>
-      <a class="omoi-item" href="philosophy.html#message"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a7.5 7.5 0 0 1-11 6.6L4 20l1.4-4.6A7.5 7.5 0 1 1 20 12z"/><path d="M9 11h6M9 14h4"/></svg></span><b>代表メッセージ</b><small>薬剤師 SHOKO から</small></a>
-    </div>
-    <p class="omoi-link"><a href="philosophy.html">私の想いをすべて読む →</a></p>
-    <a class="dx-link" href="dx-hospital.html">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-4 8 4v13"/><path d="M2 21h20M12 8.5v5M9.5 11h5M10 21v-4h4v4"/></svg><span class="play"><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 4l15 8-15 8z"/></svg></span></span>
-      <span class="tx"><em>イメージ画像・動画つき</em><b>薬剤師が描く、理想のDX病院</b><small>時間も、いのち・救急車とモバイルファーマシーを1台に</small></span>
-      <span class="go" aria-hidden="true">→</span>
+    <a class="prog fade" href="manabi.html">
+      <span class="prog-num">03</span>
+      <span class="prog-img prog-img-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z"/><path d="M12 6.5v13"/></svg></span>
+      <span class="prog-body">
+        <span class="prog-tag">中高生向け｜学び</span>
+        <b class="prog-title">教科とつながる薬学</b>
+        <span class="prog-text">授業で習うことは、薬学につながっている。理科・数学・社会と、くすりや体のしくみを結びます。</span>
+        <span class="prog-go">くわしく見る</span>
+      </span>
     </a>
   </div>
 </section>
 
-<footer>
+<!-- 医療安全 -->
+<section class="sec" id="safety">
   <div class="wrap">
-    <p class="disc"><strong>ご注意：</strong>本サイトの体重記録は個人の経過であり、効果を保証するものではありません。掲載している医療情報は一般的な内容で、個別の診断・治療に代わるものではありません。ファスティングを行う際は、ご自身の体調に合わせ、必要に応じて医師・薬剤師・管理栄養士にご相談ください。</p>
-    <p style="margin-bottom:6px">当サイトでは、アクセス状況の把握のためGoogleアナリティクスを利用しています。</p>
-    <p style="margin-bottom:6px">花の写真：グァバ Joydeep（<a href="https://commons.wikimedia.org/wiki/File:Psidium_guajava_flower_26032014_01.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 3.0</a>）／キンカン KENPEI（<a href="https://commons.wikimedia.org/wiki/File:Citrus_japonica4.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 3.0</a>）。花の写真は丸く切り抜いています。</p>
-    <p id="credits" style="margin-bottom:6px">写真（ウィキメディア・コモンズ。切り抜き・縮小して使用）：グァバ Forest and Kim Starr（<a href="https://commons.wikimedia.org/wiki/File:Starr-130201-1656-Psidium_guajava-fruit-Hawea_Pl_Olinda-Maui_(24578485973).jpg" target="_blank" rel="noopener" style="color:inherit">CC BY 3.0 US</a>）／キンカン Ivar Leidus（<a href="https://commons.wikimedia.org/wiki/File:Kumquat_from_Spain.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>）／沖縄料理の定食 Yuet Man Lee（<a href="https://commons.wikimedia.org/wiki/File:Okinawan_cuisine_set.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 4.0</a>）／かつお節 Sakurai Midori（<a href="https://commons.wikimedia.org/wiki/File:Katsuobushi_02.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 3.0</a>）／三線 Universidad Nacional de La Plata（<a href="https://commons.wikimedia.org/wiki/File:Sanshin.png" target="_blank" rel="noopener" style="color:inherit">CC BY 3.0</a>）／おかゆ Daiju Azuma（<a href="https://commons.wikimedia.org/wiki/File:Chinese_rice_congee.jpg" target="_blank" rel="noopener" style="color:inherit">CC BY-SA 2.5</a>）</p>
-    <p>© 2026 ぬちぐすいデータラボ</p>
+    <p class="label fade">MEDICAL SAFETY</p>
+    <h2 class="big fade">こどもと家族の、医療安全</h2>
+    <p class="safe-lead fade">果物は体にやさしい食べ物ですが、アレルギーや窒息の心配もあります。家庭や保育の場で知っておきたいことを、薬剤師がまとめました。</p>
+
+    <div class="safe-call fade">
+      <a href="tel:119"><b>119</b>意識がおかしい・けいれん・息が苦しい<small>迷わず救急車を</small></a>
+      <a href="tel:%238000"><b>#8000</b>こども医療電話相談<small>受診するか迷ったとき</small></a>
+      <div><b>中毒110番</b>大阪 <a href="tel:0727272499" style="display:inline;padding:0;border:0">072-727-2499</a>（24時間）<small>つくば 029-852-9999（9〜21時）・相談は無料</small></div>
+    </div>
+
+    <div class="safe-grid">
+      <div class="safe-card fade">
+        <span class="safe-ic" style="background:#fdecea;color:var(--sango)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7c-3-2.5-8-1-8 4.5C4 17 8 21 12 19.5 16 21 20 17 20 11.5 20 6 15 4.5 12 7z"/><path d="M12 7c0-2 1-3.5 3-4"/></svg></span>
+        <h3>果物のアレルギー</h3>
+        <p>リンゴやモモを食べると、口やのどがイガイガ・かゆくなる。花粉症の人に多い<b>「花粉-食物アレルギー症候群」</b>かもしれません。</p>
+        <details>
+          <summary>くわしく見る</summary>
+          <ul>
+            <li>ハンノキ・シラカンバの花粉症がある人は、<b>リンゴ・モモ・サクランボ・ナシ</b>などバラ科の果物や、豆乳で症状が出ることがあります。</li>
+            <li>加熱した果物（ジャム・缶詰など）は症状が出にくいことが多い一方、加熱しても重い症状が出るタイプもあります。自己判断せず、医師に相談を。</li>
+            <li><b>キウイ・バナナ・アボカド</b>は、ゴム手袋などのラテックスアレルギーと関係することがあります。</li>
+            <li>りんご・もも・バナナ・キウイフルーツ・オレンジは、食品表示で「特定原材料に準ずるもの」として表示がすすめられています。</li>
+            <li>唇やまぶたの腫れ、じんましん、息苦しさ、ぐったりする → <b>すぐ119番</b>。エピペン®を処方されている人は使います。</li>
+            <li>ファスティング中に果物をとるときも、アレルギーのある果物は避けてください。</li>
+          </ul>
+          <p class="safe-src">参考：日本アレルギー学会・食物アレルギー診療ガイドライン、消費者庁「食物アレルギー表示」</p>
+        </details>
+      </div>
+
+      <div class="safe-card fade">
+        <span class="safe-ic" style="background:#fff6df;color:#b7860b" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="3"/><path d="M3 20a5 5 0 0 1 10 0"/><circle cx="17" cy="11" r="2.2"/><path d="M14 20a3 3 0 0 1 6 0"/></svg></span>
+        <h3>保育園での事故から学ぶ</h3>
+        <p>2020年9月、東京都の認定こども園で、4歳の子が給食の<b>ブドウ（直径約3cm）</b>をのどに詰まらせ、亡くなりました。2024年10月にも、札幌市の認可保育所で食事中の誤嚥による死亡事故が起きています。</p>
+        <details>
+          <summary>くわしく見る</summary>
+          <ul>
+            <li>丸くてつるっとした食べ物（<b>ブドウ・ミニトマト・うずらの卵・白玉団子</b>など）は、4等分など小さく切ってから。</li>
+            <li><b>豆やナッツ類は、5歳以下の子には食べさせない</b>（消費者庁）。</li>
+            <li>食べるときは座って。口に入れたまま走ったり話したりしない。眠いときや泣いているときは、食べさせない。</li>
+            <li>のどに詰まったら：119番をたのみ、背中を強くたたきます（1歳未満は胸部突き上げ、1歳以上は腹部突き上げも）。</li>
+            <li>アレルギーの<b>誤食</b>は、配膳の取り違えで起きやすいとされています。名札やトレーの色分け、声に出しての確認を。</li>
+          </ul>
+          <p class="safe-src">参考：こども家庭庁・文部科学省 事務連絡（2024年10月）、京都市「教育・保育施設等の事故防止」資料、消費者庁「食品による子どもの窒息事故に注意」、厚生労働省「保育所におけるアレルギー対応ガイドライン」</p>
+        </details>
+      </div>
+
+      <div class="safe-card fade">
+        <span class="safe-ic" style="background:#e6f1f5;color:var(--umi)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="8" width="10" height="13" rx="2"/><path d="M9 8V5h6v3M10 13h4M12 11v4"/></svg></span>
+        <h3>こどもの誤飲と解毒薬</h3>
+        <p>漂白剤、洗剤、大人の薬、たばこ…。家でのむ「解毒薬」はありません。<b>解毒薬は、病院で医師が使う薬</b>です。まずは電話で相談を。</p>
+        <details>
+          <summary>くわしく見る</summary>
+          <ul>
+            <li><b>漂白剤・洗剤は吐かせない。</b>吐くと、のどや食道がもう一度ただれます。口をすすぎ、水か牛乳を少し飲ませて受診を。漂白剤に効く解毒薬はなく、病院では、ただれの程度を確かめて治療します。</li>
+            <li>灯油・ボタン電池も吐かせません。<b>ボタン電池はすぐ受診</b>（食道にとどまると、短い時間で傷が深くなります）。</li>
+          </ul>
+          <table>
+            <tr><td>飲んだ薬</td><td>病院で使う解毒薬など</td></tr>
+            <tr><td>解熱鎮痛薬（アセトアミノフェン）</td><td>アセチルシステイン</td></tr>
+            <tr><td>鉄剤</td><td>デフェロキサミン</td></tr>
+            <tr><td>睡眠薬など（ベンゾジアゼピン系）</td><td>フルマゼニル</td></tr>
+            <tr><td>医療用麻薬（オピオイド）</td><td>ナロキソン</td></tr>
+            <tr><td>血糖を下げる薬</td><td>ブドウ糖</td></tr>
+            <tr><td>多くの薬に共通</td><td>活性炭（腸で薬を吸着）</td></tr>
+          </table>
+          <ul>
+            <li>受診のときは、容器・薬の袋・おくすり手帳を持参し、「いつ・何を・どれくらい」を伝えます。</li>
+            <li>予防がいちばん。薬や洗剤は、子どもの手が届かない高い所や、鍵のかかる場所に。</li>
+          </ul>
+          <p class="safe-src">参考：日本中毒情報センター（中毒110番）、自治体の誤飲対策資料</p>
+        </details>
+      </div>
+    </div>
+    <p class="safe-note fade">※ ここに書いたのは一般的な情報です。実際の対応は、医師・薬剤師・中毒110番の指示にしたがってください。</p>
   </div>
+</section>
+
+<!-- 写真が流れる帯 -->
+<div class="photo-loop" aria-hidden="true">
+  <div class="photo-track" id="photoTrack"></div>
+</div>
+
+<!-- note -->
+<section class="sec" id="note">
+  <div class="wrap">
+    <p class="label fade">NOTE</p>
+    <h2 class="big fade">noteの最新記事</h2>
+    <div class="note-grid" id="noteList"></div>
+    <a href="https://note.com/ichariba_fasting" class="arrow-link fade" target="_blank" rel="noopener">noteをもっと読む</a>
+  </div>
+</section>
+
+<!-- 運営 -->
+<section class="sec sec-tint" id="about">
+  <div class="wrap about">
+    <div class="about-head">
+      <p class="label fade">ABOUT</p>
+      <h2 class="big fade">運営について</h2>
+      <img class="about-photo fade" src="profile.jpg" alt="薬剤師 SHOKO の写真" loading="lazy">
+    </div>
+    <dl class="about-table fade">
+      <dt>名前</dt><dd>ぬちぐすいデータラボ<br><small>Nuchigusui Data Lab</small></dd>
+      <dt>代表</dt><dd>薬剤師 SHOKO</dd>
+      <dt>拠点</dt><dd>沖縄</dd>
+      <dt>取り組み</dt><dd>ゆいまーるファスティング（個人向け）<br>DX病院構想（救急・災害・地域）<br>教科とつながる薬学（中高生向け）</dd>
+      <dt>大切にしていること</dt><dd>商品は売りません。酵素ドリンク・プロテイン・サプリの販売や勧誘はせず、ふだんの飲み物・食べ物でおこないます。</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- お問い合わせ -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <p class="label fade">CONTACT</p>
+    <h2 class="big fade">いっしょに、つなぎませんか</h2>
+    <p class="fade">講座のご依頼、ホームページのご感想・ご質問は、<br>フォームからお気軽にどうぞ。</p>
+    <a class="btn-round fade" href="https://docs.google.com/forms/d/e/1FAIpQLSc2XPHHwP6Wy0julv9a0-aFVQj_8VLFaHSxDTcKbVhbdrkOFA/viewform" target="_blank" rel="noopener">お問い合わせフォーム</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <p class="ft-copy fade">島の恵みを、命の薬に。</p>
+  <div class="band band-ft" aria-hidden="true"><div class="band-track band-rev" id="band2"></div></div>
+  <div class="wrap ft-inner">
+    <p class="ft-links"><a href="fasting.html">ゆいまーるファスティング</a><a href="dx-hospital.html">DX病院構想</a><a href="manabi.html">教科とつながる薬学</a><a href="#safety">医療安全</a><a href="philosophy.html">私の想い</a><a href="glp1.html">マンジャロとアライ</a></p>
+    <p class="ft-small">掲載している医療情報は一般的な内容で、個別の診断・治療に代わるものではありません。当サイトでは、アクセス状況の把握のためGoogleアナリティクスを利用しています。</p>
+    <p class="ft-small">写真（ウィキメディア・コモンズ。切り抜き・縮小して使用）：グァバ Forest and Kim Starr（<a href="https://commons.wikimedia.org/wiki/File:Starr-130201-1656-Psidium_guajava-fruit-Hawea_Pl_Olinda-Maui_(24578485973).jpg" target="_blank" rel="noopener">CC BY 3.0 US</a>）／キンカン Ivar Leidus（<a href="https://commons.wikimedia.org/wiki/File:Kumquat_from_Spain.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a>）／沖縄料理の定食 Yuet Man Lee（<a href="https://commons.wikimedia.org/wiki/File:Okinawan_cuisine_set.jpg" target="_blank" rel="noopener">CC BY-SA 4.0</a>）／かつお節 Sakurai Midori（<a href="https://commons.wikimedia.org/wiki/File:Katsuobushi_02.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a>）／三線 Universidad Nacional de La Plata（<a href="https://commons.wikimedia.org/wiki/File:Sanshin.png" target="_blank" rel="noopener">CC BY 3.0</a>）／おかゆ Daiju Azuma（<a href="https://commons.wikimedia.org/wiki/File:Chinese_rice_congee.jpg" target="_blank" rel="noopener">CC BY-SA 2.5</a>）／花：グァバ Joydeep（<a href="https://commons.wikimedia.org/wiki/File:Psidium_guajava_flower_26032014_01.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a>）／キンカン KENPEI（<a href="https://commons.wikimedia.org/wiki/File:Citrus_japonica4.jpg" target="_blank" rel="noopener">CC BY-SA 3.0</a>）</p>
+    <p class="ft-c">© 2026 ぬちぐすいデータラボ</p>
+  </div>
+  <a href="#top" class="pagetop" aria-label="ページの上へ">↑</a>
 </footer>
 
 <script>
-/* =========================================================
-   ★ ここを書き換えます ★
-   ニックネーム、スタート体重、目標体重、体重の記録
-   ========================================================= */
-const NICKNAME = "SHOKO";   // 決まったら書き換え
-const START_DATE   = "10/11";         // スタートした日
-const START_WEIGHT = 64.0;            // スタート時の体重（kg）
-const GOAL_WEIGHT  = 54.0;           // 目標体重（kg）
-const HEIGHT_CM    = 153;            // 身長（cm）
-
-// 記録：["日付", 体重] を1行ずつ追加していきます（下はサンプルです）
-const RECORDS = [
-  ["11/01", 59.0],
-  ["11/04", 59.6],
-  ["11/07", 59.1],
-  ["11/14", 58.3],
-  ["11/19", 56.7],
-];
-/* ========================================================= */
-
-document.querySelectorAll(".nickname").forEach(el => el.textContent = NICKNAME);
-
-const now  = RECORDS.length ? RECORDS[RECORDS.length - 1][1] : START_WEIGHT;
-const lost = START_WEIGHT - now;
-const total = START_WEIGHT - GOAL_WEIGHT;
-const left = Math.max(now - GOAL_WEIGHT, 0);
-const rate = Math.min(Math.max(lost / total * 100, 0), 100);
-const kg = v => v.toFixed(1) + "<small>kg</small>";
-
-document.getElementById("sStart").innerHTML = kg(START_WEIGHT);
-document.getElementById("sNow").innerHTML   = kg(now);
-document.getElementById("sLost").innerHTML  = (lost > 0 ? "−" : "") + kg(Math.abs(lost));
-document.getElementById("sLeft").innerHTML  = kg(left);
-
-const bmi = w => (w / ((HEIGHT_CM / 100) ** 2)).toFixed(1);
-document.getElementById("sHeight").innerHTML = HEIGHT_CM + "<small>cm</small>";
-document.getElementById("bStart").textContent = bmi(START_WEIGHT);
-document.getElementById("bNow").textContent   = bmi(now);
-document.getElementById("bGoal").textContent  = bmi(GOAL_WEIGHT);
-document.getElementById("pText").textContent = rate.toFixed(0) + "%";
-setTimeout(() => document.getElementById("pFill").style.width = rate + "%", 200);
-
-// グラフを描く
-(function drawChart(){
-  const DATA = [[START_DATE, START_WEIGHT], ...RECORDS]; // グラフはスタート体重から描く
-  const svg = document.getElementById("chart");
-  const W = 800, H = 340, L = 56, R = 24, T = 24, B = 44;
-  const ys = DATA.map(r => r[1]).concat([START_WEIGHT, GOAL_WEIGHT]);
-  const yMax = Math.ceil(Math.max(...ys) + 0.5);
-  const yMin = Math.floor(Math.min(...ys) - 0.5);
-  // 日付（"月/日"）を、スタート日からの日数に直す（年をまたいだら翌年として数える）
-  let year = 2000, prevMonth = 0;
-  const days = DATA.map(r => {
-    const [m, d] = r[0].split("/").map(Number);
-    if (m < prevMonth) year++;
-    prevMonth = m;
-    return Date.UTC(year, m - 1, d) / 86400000;
-  });
-  const span = Math.max(days[days.length - 1] - days[0], 1);
-  const x = i => L + (W - L - R) * (days[i] - days[0]) / span;
-  const y = v => T + (H - T - B) * (yMax - v) / (yMax - yMin);
-  let s = "";
-
-  // 目盛り
-  const step = (yMax - yMin) > 8 ? 2 : 1;
-  for (let v = yMin; v <= yMax; v += step) {
-    s += `<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#eee6d6"/>`;
-    s += `<text x="${L-10}" y="${y(v)+4}" font-size="12" text-anchor="end" fill="#6b7280">${v}</text>`;
-  }
-  // 目標ライン
-  s += `<line x1="${L}" x2="${W-R}" y1="${y(GOAL_WEIGHT)}" y2="${y(GOAL_WEIGHT)}" stroke="#d9483b" stroke-width="2" stroke-dasharray="6 6"/>`;
-  s += `<text x="${W-R}" y="${y(GOAL_WEIGHT)-8}" font-size="12" text-anchor="end" fill="#d9483b" font-weight="700">目標 ${GOAL_WEIGHT.toFixed(1)}kg</text>`;
-
-  if (DATA.length) {
-    const pts = DATA.map((r, i) => `${x(i)},${y(r[1])}`).join(" ");
-    const area = `${x(0)},${H-B} ${pts} ${x(DATA.length-1)},${H-B}`;
-    s += `<polygon points="${area}" fill="#0b4f6c" opacity=".08"/>`;
-    s += `<polyline points="${pts}" fill="none" stroke="#0b4f6c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
-    // 日付ラベルが重ならないよう、間隔が狭いものは省く（最初と最後は必ず表示）
-    const GAP = 46, lastX = x(DATA.length - 1);
-    let prevX = -Infinity;
-    DATA.forEach((r, i) => {
-      const last = i === DATA.length - 1;
-      s += `<circle cx="${x(i)}" cy="${y(r[1])}" r="${last ? 6 : 4}" fill="${last ? '#d9483b' : '#0b4f6c'}" stroke="#fff" stroke-width="2"><title>${r[0]}：${r[1]}kg</title></circle>`;
-      if (last || (x(i) - prevX >= GAP && lastX - x(i) >= GAP)) {
-        prevX = x(i);
-        s += `<text x="${x(i)}" y="${H-B+22}" font-size="12" text-anchor="middle" fill="#6b7280">${r[0]}</text>`;
-      }
-    });
-    const lr = DATA[DATA.length - 1];
-    s += `<text x="${x(DATA.length-1)}" y="${y(lr[1])-14}" font-size="13" text-anchor="end" fill="#d9483b" font-weight="700">${lr[1].toFixed(1)}kg</text>`;
-  }
-  svg.innerHTML = s;
-})();
-
-/* メニュー：いま見ているコーナーを黄色で表示 */
-(function(){
-  const links = [...document.querySelectorAll(".nav-menu a")];
-  const map = new Map(links.map(a => [a.getAttribute("href").slice(1), a]));
-  const secs = [...map.keys()].map(id => document.getElementById(id)).filter(Boolean);
-  if (!("IntersectionObserver" in window)) return;
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      links.forEach(a => a.classList.remove("active"));
-      const a = map.get(e.target.id);
-      if (a) { a.classList.add("active"); const ul = a.closest("ul"); ul.scrollTo({left: a.offsetLeft - (ul.clientWidth - a.offsetWidth) / 2, behavior: "smooth"}); }
-    });
-  }, {rootMargin: "-45% 0px -50% 0px"});
-  secs.forEach(s => io.observe(s));
-})();
-
-/* noteの記事：GitHubが3時間ごとに notes.json を更新します */
-(async function(){
-  const box = document.getElementById("noteList");
-  const esc = t => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  let items = [];
-  try {
-    const res = await fetch("notes.json", {cache: "no-cache"});
-    if (res.ok) items = await res.json();
-  } catch (e) {}
-  if (!items.length) {
-    box.outerHTML = '<p class="note-empty">記事は準備中です。公開したら、ここに自動で表示されます。</p>';
-    return;
-  }
-  const SHOW = 3; // 最初に見せる件数。残りは「もっと見る」で開く
-  box.innerHTML = items.map((n, i) => `
-    <a class="note-card${i >= SHOW ? " is-hidden" : ""}" href="${esc(n.url)}" target="_blank" rel="noopener">
-      ${n.thumbnail ? `<img src="${esc(n.thumbnail)}" alt="" loading="lazy">` : ""}
-      <div class="body"><div class="date">${esc(n.date)}</div><h3>${esc(n.title)}</h3></div>
-    </a>`).join("");
-  if (items.length > SHOW) {
-    const more = document.createElement("p");
-    more.className = "note-more";
-    more.innerHTML = `<button type="button" class="note-more-btn" aria-expanded="false" aria-controls="noteList"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">もっと見る（残り${items.length - SHOW}件）</span></button>`;
-    box.after(more);
-    const btn = more.querySelector("button"), label = more.querySelector(".label");
-    btn.addEventListener("click", () => {
-      const open = btn.getAttribute("aria-expanded") !== "true";
-      btn.setAttribute("aria-expanded", open);
-      box.querySelectorAll(".note-card").forEach((c, i) => c.classList.toggle("is-hidden", !open && i >= SHOW));
-      label.textContent = open ? "閉じる" : `もっと見る（残り${items.length - SHOW}件）`;
-    });
-  }
-})();
-
-/* もっと見る：長いところをたたんでおき、ボタンやリンクで開く */
-(function(){
-  document.documentElement.classList.add("js-more");
-  const btnOf = box => box.nextElementSibling.querySelector(".more-btn");
-  function set(box, open){
-    const b = btnOf(box);
-    box.classList.toggle("is-open", open);
-    b.setAttribute("aria-expanded", open);
-    b.querySelector(".label").textContent = open ? b.dataset.close : b.dataset.open;
-    if (open) dispatchEvent(new Event("scroll"));
-  }
-  document.querySelectorAll(".more-box").forEach(box => {
-    const b = btnOf(box);
-    b.addEventListener("click", () => {
-      const open = !box.classList.contains("is-open");
-      set(box, open);
-      if (!open) b.scrollIntoView({block: "center"});
-    });
-  });
-  // リンク先がたたまれた中にあるときは、開いてから移動
-  function reveal(id, smooth){
-    const t = id && document.getElementById(id);
-    const nx = t && t.nextElementSibling;
-    const box = t && (t.closest(".more-box") || (nx && nx.classList.contains("more-box") ? nx : null));
-    if (!box || box.classList.contains("is-open")) return false;
-    set(box, true);
-    requestAnimationFrame(() => t.scrollIntoView({behavior: smooth ? "smooth" : "auto"}));
-    return true;
-  }
-  document.addEventListener("click", e => {
-    const a = e.target.closest('a[href^="#"]');
-    if (a && reveal(a.getAttribute("href").slice(1), true)) { e.preventDefault(); history.replaceState(null, "", a.getAttribute("href")); }
-  });
-  if (location.hash) reveal(decodeURIComponent(location.hash.slice(1)), false);
-  addEventListener("hashchange", () => reveal(decodeURIComponent(location.hash.slice(1)), true));
-})();
-
-/* 動き：スクロールでふわっと表示・数字のカウントアップ */
-(function(){
-  if (!window.matchMedia || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  document.documentElement.classList.add("js-anim");
-  const sel = ".sec-head,.sub-head,.card,.step,.ippo,.faq details,.herb-card,.cost-stat,.cost-msg,.profile,.sengen,.alert,.note-card,.course-cycle,.omoi-item,.dx-link";
-  const els = document.querySelectorAll(sel);
-  els.forEach(el => {
-    el.classList.add("reveal");
-    // 横に並んだものは、少しずつ時間をずらす
-    const sibs = Array.from(el.parentElement.children).filter(c => c.matches(sel));
-    el.style.setProperty("--d", (Math.min(sibs.indexOf(el), 6) * 0.08) + "s");
-  });
-  // 画面に入ったものから表示（読み込み時・スクロール時・サイズ変更時にチェック）
-  let pending = Array.from(els);
-  function show(el){
-    el.classList.add("is-in");
-    if (el.classList.contains("cost-stat")) countUp(el.querySelector(".num"));
-  }
-  function check(){
-    const h = window.innerHeight;
-    const atBottom = h + window.scrollY >= document.documentElement.scrollHeight - 4;
-    pending = pending.filter(el => {
-      if (!el.getClientRects().length) return true;
-      if (atBottom || el.getBoundingClientRect().top < h * 0.92) { show(el); return false; }
-      return true;
-    });
-  }
-  let timer = null;
-  function onScroll(){ if (!timer) timer = setTimeout(() => { timer = null; check(); }, 80); }
-  addEventListener("scroll", onScroll, {passive: true});
-  addEventListener("resize", onScroll);
-  addEventListener("load", check);
-  if (document.fonts) document.fonts.ready.then(check);
-  check();
-  setTimeout(check, 300);
-  // noteの記事など、あとから出てくるカードにも
-  new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => {
-    if (n.nodeType === 1 && n.matches(sel)) { n.classList.add("reveal"); pending.push(n); onScroll(); }
-  }))).observe(document.body, {childList: true, subtree: true});
-
-  function countUp(num){
-    if (!num) return;
-    const t = num.firstChild;
-    if (!t || t.nodeType !== 3) return;
-    const m = t.textContent.match(/^(\D*)([\d.]+)(.*)$/);
-    if (!m) return;
-    const goal = parseFloat(m[2]), dec = (m[2].split(".")[1] || "").length;
-    const start = performance.now(), dur = 1200;
-    (function step(now){
-      const k = Math.max(0, Math.min((now - start) / dur, 1)), v = goal * (1 - Math.pow(1 - k, 3));
-      t.textContent = m[1] + v.toFixed(dec) + m[3];
-      if (k < 1) requestAnimationFrame(step);
-    })(start);
-  }
-})();
-
-/* 薬草図鑑：キャラクターをタップすると跳ねる（スマホ用） */
-document.querySelectorAll(".herb-card .chara").forEach(c => c.addEventListener("click", () => {
-  const card = c.closest(".herb-card");
-  card.classList.remove("poke");
-  void card.offsetWidth; // アニメーションをもう一度動かすため
-  card.classList.add("poke");
-  setTimeout(() => card.classList.remove("poke"), 700);
-}));
+window.TOP_LANG = {
+  noteEmpty: "記事は準備中です。公開したら、ここに自動で表示されます。",
+  menuOpen: "メニューを開く", menuClose: "メニューを閉じる"
+};
 </script>
+<script src="top.js"></script>
 </body>
 </html>

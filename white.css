@@ -1,0 +1,5 @@
+/* 白背景にそろえる（トップページと同じ雰囲気に）。各ページのスタイルのあとに読み込む */
+body,.hero,footer,.bg-ki,.bg-midori,.bg-aka,.bg-shiro{background:#fff!important}
+section:nth-of-type(even){background:#f7f8f6!important}
+footer{border-top:1px solid #ececec}
+.card,.cost-stat,.cost-msg,.course-cycle{box-shadow:0 0 0 1px #ececec,0 6px 18px rgba(6,47,64,.06)}
