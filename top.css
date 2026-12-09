@@ -45,11 +45,11 @@ a{color:inherit}
 /* ファーストビュー */
 .hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 24px 90px;position:relative}
 .hero-sub{font-size:12px;letter-spacing:.35em;color:var(--hai);opacity:0;animation:fadeUp .9s .1s forwards}
-.hero-mark{width:84px;height:84px;margin:26px 0 18px;opacity:0;animation:pop 1s .3s cubic-bezier(.2,1.4,.4,1) forwards}
+.hero-mark{width:110px;height:auto;margin:26px 0 18px;opacity:0;animation:pop 1s .3s cubic-bezier(.2,1.4,.4,1) forwards}
 .hero-title{font-weight:900;color:var(--umi-deep);font-size:clamp(44px,9vw,104px);line-height:1.15;letter-spacing:.06em}
 .hero-title .row{display:block}
 .hero-title .row>span{display:inline-block;opacity:0;transform:translateY(.5em);animation:fadeUp .7s forwards}
-.hero-title .row:last-child>span{color:#e2325e}
+.hero-title .row:last-child>span{color:var(--umi)}
 .hero-copy{margin-top:28px;font-size:clamp(15px,2.2vw,19px);font-weight:500;opacity:0;animation:fadeUp 1s 1.7s forwards}
 .hero-copy em{font-style:normal;color:var(--sango);font-weight:700}
 .scroll-cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;font-size:10px;letter-spacing:.3em;color:var(--hai)}
