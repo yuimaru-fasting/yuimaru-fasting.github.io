@@ -666,10 +666,10 @@
   <div class="wrap nav-top">
     <a href="en.html" class="logo"><img src="logo-mark.svg" alt="" width="36" height="36"><span class="logo-txt"><b>Nuchigusui</b><small>Data Lab</small></span></a>
     <div class="nav-right">
-      <div class="lang-toggle" role="group" aria-label="Language / 言語">
+      <div class="lang-toggle" role="group" aria-label="Language">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
         <span aria-current="true">EN</span>
-        <a href="fasting.html" lang="ja" hreflang="ja">日本語</a>
+        <a href="fasting.html" lang="ja" hreflang="ja">JA</a>
       </div>
       <a href="#course" class="nav-cta">Prevention Program</a>
     </div>
@@ -1359,7 +1359,7 @@
       <h2>Latest on note</h2>
       <p>Sharing my progress and discoveries on note</p>
     </div>
-    <div class="note-grid" id="noteList"></div>
+    <p style="text-align:center">The articles are written in Japanese; your browser's translate feature can help.</p>
     <p style="text-align:center;margin-top:26px">
       <a href="https://note.com/ichariba_fasting" class="btn" target="_blank" rel="noopener">Read more on note</a>
     </p>
@@ -1615,6 +1615,7 @@ setTimeout(() => document.getElementById("pFill").style.width = rate + "%", 200)
 /* noteの記事：GitHubが3時間ごとに notes.json を更新します */
 (async function(){
   const box = document.getElementById("noteList");
+  if (!box) return;
   const esc = t => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let items = [];
   try {
