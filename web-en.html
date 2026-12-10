@@ -38,10 +38,6 @@
   .plan li::before{content:"";position:absolute;left:4px;top:14px;width:10px;height:6px;border-left:2.5px solid var(--midori);border-bottom:2.5px solid var(--midori);transform:rotate(-45deg)}
   .plan.osusume{box-shadow:0 0 0 3px var(--sango),0 6px 18px rgba(90,60,0,.12)}
   .plan .badge{align-self:flex-start;background:var(--sango);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:2px 12px;margin-bottom:8px}
-  .price-table{width:100%;max-width:760px;margin:0 auto;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(90,60,0,.12)}
-  .price-table th,.price-table td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left;font-size:15px}
-  .price-table tr:last-child th,.price-table tr:last-child td{border-bottom:0}
-  .price-table td{text-align:right;font-weight:700;color:var(--umi-deep);white-space:nowrap}
   .flow{list-style:none;counter-reset:f;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;max-width:900px;margin:0 auto;padding:0}
   .flow li{counter-increment:f;background:#fff;border-radius:14px;padding:18px 12px;text-align:center;box-shadow:0 6px 18px rgba(90,60,0,.12);font-weight:700;color:var(--umi-deep)}
   .flow li::before{content:counter(f);display:grid;place-items:center;width:32px;height:32px;margin:0 auto 8px;border-radius:50%;background:var(--kiiro);color:var(--umi-deep);font-weight:900}
@@ -66,7 +62,6 @@
   <div class="toc">
     <ul>
       <li><a href="#plans">Plans</a></li>
-      <li><a href="#options">Options</a></li>
       <li><a href="#flow">How It Works</a></li>
     </ul>
   </div>
@@ -132,24 +127,6 @@
         </ul>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- Options -->
-<section id="options">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">OPTIONS</span>
-      <h2>Options</h2>
-      <p>Add only what you need, even later</p>
-    </div>
-    <table class="price-table">
-      <tr><th>Extra page</th><td>¥10,000 per page</td></tr>
-      <tr><th>English version of a page</th><td>¥8,000 per page</td></tr>
-      <tr><th>Updates and upkeep after launch</th><td>¥3,000 per month</td></tr>
-      <tr><th>Logo design</th><td>¥20,000</td></tr>
-    </table>
-    <p class="concept" style="margin-top:18px">* Custom domain fees (such as example.jp) are separate. If preparing photos or text is hard, just ask.</p>
   </div>
 </section>
 
