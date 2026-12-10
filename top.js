@@ -31,8 +31,8 @@
   fillBand("band1"); fillBand("band2");
 
   /* 流れる写真 */
-  const photos = ["photos/fruit-guava.jpg", "flower-guava.jpg", "photos/goyomi-kachuyu.jpg", "photos/fruit-kinkan.jpg",
-                  "photos/yushi-tofu.jpg", "flower-kinkan.jpg", "photos/goyomi-harahachibu.jpg", "photos/goyomi-sanshin.jpg"];
+  const photos = ["photos/fruit-guava.jpg", "flower-guava.jpg", "photos/yushi-tofu.jpg", "photos/fruit-kinkan.jpg",
+                  "flower-kinkan.jpg", "photos/goyomi-harahachibu.jpg", "photos/goyomi-sanshin.jpg"];
   const pt = document.getElementById("photoTrack");
   if (pt) {
     const html = photos.map(p => `<img src="${p}" alt="" loading="lazy">`).join("");
