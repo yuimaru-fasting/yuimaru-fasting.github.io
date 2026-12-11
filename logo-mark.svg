@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ぬちぐすいデータラボ NDL">
-  <!-- 結月（ゆづき）：エイサー太鼓のふち（満月の鼓面）と、紅の松風の結び。黄色い鼓面のまんなかに NDL -->
+  <!-- 結月（ゆづき）：エイサー太鼓のふち（満月の鼓面）と、紅の松風の結び。肌色の鼓面のまんなかに NDL -->
   <g transform="translate(32 32) scale(.86) translate(-32 -33.5)">
-  <!-- エイサー太鼓：黄色い満月の鼓面と、紺のふち -->
-  <circle cx="32" cy="30" r="19.6" fill="#f5c518"/>
+  <!-- エイサー太鼓：肌色（皮）の鼓面と、紺のふち -->
+  <circle cx="32" cy="30" r="19.6" fill="#f1d3a9"/>
   <circle cx="32" cy="30" r="21.4" fill="none" stroke="#062f40" stroke-width="2"/>
   <!-- 結：太鼓のふちを包む紅のひもを、沖縄の祝い菓子「松風（まちかじ）」のように下で交差させて結ぶ -->
   <path d="M32 2 A28 28 0 0 1 43.83 55.38 C39 59.5 34 58 25 64.5" fill="none" stroke="#e2325e" stroke-width="7.6" stroke-linecap="round"/>
