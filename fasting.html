@@ -689,6 +689,7 @@
       <li><a href="#faq">よくある質問</a></li>
       <li><a href="#course">経験のシェア</a></li>
       <li><a href="#kiroku">体重の記録</a></li>
+      <li><a href="#shima">島めぐり</a></li>
       <li><a href="dx-hospital.html">DX病院構想</a></li>
     </ul>
   </div>
@@ -1339,6 +1340,24 @@
     <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="体重の記録を見る" data-close="閉じる"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">体重の記録を見る</span></button></p>
   </div>
 </section>
+
+<!-- ぬちぐすい島めぐり（アプリ） -->
+<section id="shima" class="bg-ki">
+  <div class="wrap">
+    <div class="sub-head">
+      <span class="en">GAME</span>
+      <h3>がまんより、島めぐり</h3>
+      <p>やせることを、つらいがまんではなくあそびに。体重が0.5kgかるくなるごとに、船が沖縄の島をひとつずつめぐります。毎日の小さなことは、ビンゴのスタンプに。</p>
+    </div>
+    <iframe id="shimaApp" src="shima-quest.html" title="ぬちぐすい島めぐり（アプリ）" loading="lazy" style="display:block;width:100%;height:1500px;border:0;background:transparent"></iframe>
+  </div>
+</section>
+<script>
+window.addEventListener("message", function(e){
+  if (e.origin !== location.origin || !e.data || e.data.type !== "nuchigusuiIslandHop") return;
+  document.getElementById("shimaApp").style.height = (e.data.h + 4) + "px";
+});
+</script>
 
 <!-- 私の想い（理念ページへの入口） -->
 <section id="omoi" class="bg-ki">
