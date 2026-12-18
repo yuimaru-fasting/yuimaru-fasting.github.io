@@ -38,6 +38,21 @@
   .plan li::before{content:"";position:absolute;left:4px;top:14px;width:10px;height:6px;border-left:2.5px solid var(--midori);border-bottom:2.5px solid var(--midori);transform:rotate(-45deg)}
   .plan.osusume{box-shadow:0 0 0 3px var(--sango),0 6px 18px rgba(90,60,0,.12)}
   .plan .badge{align-self:flex-start;background:var(--sango);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:2px 12px;margin-bottom:8px}
+  /* つくり方：3枚のカードの小さく動く絵 */
+  .way svg{display:block;width:100%;max-width:200px;height:auto;margin:0 auto 14px}
+  .way .mv{transform-box:fill-box;transform-origin:center}
+  @media(prefers-reduced-motion:no-preference){
+    .way .yura{animation:yura 4s ease-in-out infinite alternate;transform-origin:50% 100%}
+    .way .fuwa{animation:fuwa 2.6s ease-in-out infinite alternate}
+    .way .nami{animation:nami 3.6s ease-in-out infinite alternate}
+    .way .mawaru{animation:mawaru 24s linear infinite}
+    .way .michi{stroke-dasharray:4 7;animation:michi 2.4s linear infinite}
+  }
+  @keyframes yura{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+  @keyframes fuwa{from{transform:translateY(3px)}to{transform:translateY(-5px)}}
+  @keyframes nami{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
+  @keyframes mawaru{to{transform:rotate(360deg)}}
+  @keyframes michi{to{stroke-dashoffset:-22}}
   .flow{list-style:none;counter-reset:f;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;max-width:900px;margin:0 auto;padding:0}
   .flow li{counter-increment:f;background:#fff;border-radius:14px;padding:18px 12px;text-align:center;box-shadow:0 6px 18px rgba(90,60,0,.12);font-weight:700;color:var(--umi-deep)}
   .flow li::before{content:counter(f);display:grid;place-items:center;width:32px;height:32px;margin:0 auto 8px;border-radius:50%;background:var(--kiiro);color:var(--umi-deep);font-weight:900}
@@ -61,6 +76,7 @@
   </div>
   <div class="toc">
     <ul>
+      <li><a href="#way">つくり方</a></li>
       <li><a href="#plans">料金プラン</a></li>
       <li><a href="#flow">ご依頼の流れ</a></li>
     </ul>
@@ -76,6 +92,59 @@
 </header>
 
 <div class="minsa"></div>
+
+<!-- つくり方 -->
+<section id="way">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">OUR WAY</span>
+      <h2>つくり方で大切にしていること</h2>
+      <p>「だれが、どこで、どんな想いで」が伝わるように</p>
+    </div>
+    <div class="cards">
+      <div class="card way">
+        <svg viewBox="0 0 200 120" aria-hidden="true">
+          <g class="mv yura">
+            <path d="M58 118c2-24 18-34 36-34s34 10 36 34z" fill="#17744a"/>
+            <circle cx="94" cy="54" r="30" fill="#f6d3b3"/>
+            <path d="M63 54c-2-24 14-36 31-36s33 12 31 36c-6-4-10-11-12-18-10 8-30 10-40 7-4 3-7 7-10 11z" fill="#3a2a22"/>
+            <circle cx="83" cy="56" r="2.8" fill="#2a2a2a"/><circle cx="105" cy="56" r="2.8" fill="#2a2a2a"/>
+            <path d="M84 67q10 9 20 0" fill="none" stroke="#d9483b" stroke-width="3" stroke-linecap="round"/>
+          </g>
+          <g class="mv fuwa">
+            <path d="M140 14h38a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10h-24l-13 11 2-11h-3a10 10 0 0 1-10-10V24a10 10 0 0 1 10-10z" fill="#fff" stroke="#0b4f6c" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M159 45c-9-6-12-10-12-15 0-7 9-9 12-2 3-7 12-5 12 2 0 5-3 9-12 15z" fill="#d9483b"/>
+          </g>
+        </svg>
+        <h3>動きがあって、顔が見える</h3>
+        <p>お顔やお仕事のようすを、やさしい動きといっしょに見せます。会う前から、人柄と想いが伝わるように。</p>
+      </div>
+      <div class="card way">
+        <svg viewBox="0 0 200 120" aria-hidden="true">
+          <g class="mv mawaru"><circle cx="150" cy="34" r="15" fill="#f2b632"/><g stroke="#f2b632" stroke-width="3.5" stroke-linecap="round"><path d="M150 12v-8" transform="rotate(0 150 34)"/><path d="M150 12v-8" transform="rotate(45 150 34)"/><path d="M150 12v-8" transform="rotate(90 150 34)"/><path d="M150 12v-8" transform="rotate(135 150 34)"/><path d="M150 12v-8" transform="rotate(180 150 34)"/><path d="M150 12v-8" transform="rotate(225 150 34)"/><path d="M150 12v-8" transform="rotate(270 150 34)"/><path d="M150 12v-8" transform="rotate(315 150 34)"/></g></g>
+          <g class="mv nami" fill="none" stroke-width="5" stroke-linecap="round">
+            <path d="M18 96q10-9 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0" stroke="#0b4f6c"/>
+            <path d="M28 110q10-9 20 0t20 0 20 0 20 0 20 0 20 0 20 0" stroke="#7fc4d6"/>
+          </g>
+          <g class="mv yura"><g fill="#d9483b"><ellipse cx="62" cy="44" rx="11" ry="18" transform="rotate(0 62 60)"/><ellipse cx="62" cy="44" rx="11" ry="18" transform="rotate(72 62 60)"/><ellipse cx="62" cy="44" rx="11" ry="18" transform="rotate(144 62 60)"/><ellipse cx="62" cy="44" rx="11" ry="18" transform="rotate(216 62 60)"/><ellipse cx="62" cy="44" rx="11" ry="18" transform="rotate(288 62 60)"/></g><path d="M62 60l17-17" stroke="#f2b632" stroke-width="4" stroke-linecap="round"/><circle cx="62" cy="60" r="5" fill="#9c2b22"/></g>
+        </svg>
+        <h3>季節と場所を活かす</h3>
+        <p>花や海、行事や町なみ。その季節、その場所ならではの色や景色を、デザインに取り入れます。</p>
+      </div>
+      <div class="card way">
+        <svg viewBox="0 0 200 120" aria-hidden="true">
+          <path d="M100 62C82 50 56 48 34 54v52c22-6 48-4 66 8 18-12 44-14 66-8V54c-22-6-48-4-66 8z" fill="#fff" stroke="#0b4f6c" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M100 62v52" stroke="#0b4f6c" stroke-width="3"/>
+          <path d="M46 68q22-4 42 5M46 81q22-4 42 5M46 94q22-4 42 5" fill="none" stroke="#c9d6da" stroke-width="3" stroke-linecap="round"/>
+          <path class="michi" d="M112 96c14-14 30 2 40-14s-26-18-18-34 26-10 34-24" fill="none" stroke="#d9483b" stroke-width="3" stroke-linecap="round"/>
+          <path class="mv fuwa" d="M170 4l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="#f2b632"/>
+        </svg>
+        <h3>物語を大切にする</h3>
+        <p>はじめたきっかけ、乗り越えたこと、これからの夢。お話をうかがい、読みすすめたくなる物語にします。</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- 料金プラン -->
 <section id="plans">
