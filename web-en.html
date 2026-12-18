@@ -53,6 +53,13 @@
   @keyframes nami{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
   @keyframes mawaru{to{transform:rotate(360deg)}}
   @keyframes michi{to{stroke-dashoffset:-22}}
+  /* 制作サンプル：画面写真と説明を横ならびに */
+  .sample{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center}
+  .sample .shot{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+  .sample img{display:block;width:100%;height:auto;transition:transform .4s}
+  .sample .shot:hover img{transform:scale(1.03)}
+  .sample-txt{display:flex;flex-direction:column}
+  @media(max-width:760px){.sample{grid-template-columns:1fr;gap:18px}}
   .betsu{max-width:760px;margin:24px auto 0;padding:14px 20px;background:#fff;border:1px solid var(--line);border-radius:12px;text-align:center;font-size:15px;word-break:auto-phrase}
   .flow{list-style:none;counter-reset:f;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;max-width:900px;margin:0 auto;padding:0}
   .flow li{counter-increment:f;background:#fff;border-radius:14px;padding:18px 12px;text-align:center;box-shadow:0 6px 18px rgba(90,60,0,.12);font-weight:700;color:var(--umi-deep)}
@@ -78,6 +85,7 @@
   <div class="toc">
     <ul>
       <li><a href="#way">Our Way</a></li>
+      <li><a href="#sample">Sample</a></li>
       <li><a href="#plans">Plans</a></li>
       <li><a href="#flow">How It Works</a></li>
     </ul>
@@ -142,6 +150,26 @@
         </svg>
         <h3>Your story comes first</h3>
         <p>How you began, what you came through, where you hope to go. We listen, then shape it into a story people want to keep reading.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sample -->
+<section id="sample">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">SAMPLE</span>
+      <h2>Sample Work</h2>
+      <p>A website we actually built</p>
+    </div>
+    <div class="card sample">
+      <a href="https://ilabs-naha.github.io/" class="shot" target="_blank" rel="noopener"><img src="photos/web-sample-dosokai.jpg" alt="Screenshot of the Afternoon Reunion in Naha website" width="1280" height="800" loading="lazy"></a>
+      <div class="sample-txt">
+        <span class="tag">Event page</span>
+        <h3>Afternoon Reunion in Naha</h3>
+        <p>A page for a Christmas reunion held in Naha in December 2026. Twinkling lights, drifting petals and shisa in Santa hats bring out the fun of the local market streets. (In Japanese)</p>
+        <a href="https://ilabs-naha.github.io/" class="card-link" target="_blank" rel="noopener">See the sample (opens in a new tab)</a>
       </div>
     </div>
   </div>
