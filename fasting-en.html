@@ -423,6 +423,19 @@
   .cost-src a{color:#4a3d0c}
   section > .wrap > .note,section > .wrap > .note a{color:#4a3d0c}
 
+  /* 体重と体の痛み：一般的なデータとわたしの経験を分ける */
+  .pain-two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .pain-box{background:#fff;border-top:5px solid var(--midori);border-radius:12px;padding:22px 24px;box-shadow:0 6px 18px rgba(90,60,0,.12)}
+  .pain-box.mine{border-top-color:var(--aka)}
+  .pain-box h3{color:var(--midori-deep);font-size:19px;margin-bottom:10px}
+  .pain-box.mine h3{color:var(--aka)}
+  .pain-box h3 small{font-size:13px;font-weight:500;color:var(--hai);margin-left:8px}
+  .pain-box p{font-size:15px;line-height:1.8}
+  .pain-box dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;font-size:15px;line-height:1.7}
+  .pain-box dt{font-weight:700;color:var(--midori-deep)}
+  .pain-box .src{margin-top:12px;font-size:12.5px;color:var(--hai)}
+  @media(max-width:720px){.pain-two{grid-template-columns:1fr}.pain-box{padding:18px}}
+
   /* プロフィールをコンパクトに */
   .profile{grid-template-columns:150px 1fr;gap:24px;padding:24px 26px}
   .profile .avatar{width:140px;height:140px}
@@ -838,43 +851,22 @@
       <h2>Does Losing Weight Ease Body Pain?</h2>
       <p>From research and my own experience</p>
     </div>
-    <div class="cards">
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M11 21l2-6-3-3 1-5 4 3 3 1M9.5 12 7 16"/></svg></span>
-        <span class="tag">Knees</span>
-        <h3>Lose 1 kg, and your knees carry about 4 kg less</h3>
-        <p>Losing about 10% of body weight also eased knee pain.</p>
+    <div class="pain-two">
+      <div class="pain-box">
+        <h3>General data<small>From research</small></h3>
+        <dl>
+          <dt>Knees</dt><dd>Lose 1 kg, and your knees carry about 4 kg less. Losing about 10% of body weight also eased knee pain.</dd>
+          <dt>Back</dt><dd>More weight tends to mean more back pain. There is still little research on whether weight loss eases it.</dd>
+          <dt>Feet</dt><dd>Weight is one factor in heel pain. Combining weight care with stretching and insoles is recommended.</dd>
+        </dl>
+        <p class="src">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/15986358/" target="_blank" rel="noopener">Arthritis Rheum 2005</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/24065013/" target="_blank" rel="noopener">JAMA 2013 (IDEA trial)</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/20007994/" target="_blank" rel="noopener">Am J Epidemiol 2010</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/38037331/" target="_blank" rel="noopener">JOSPT 2023</a></p>
       </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M9 5h6M8.5 9h7M8.5 13h7M9 17h6"/></svg></span>
-        <span class="tag">Lower back</span>
-        <h3>More weight tends to mean more back pain</h3>
-        <p>There is still little research on whether weight loss eases back pain.</p>
-      </div>
-      <div class="card">
-        <span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 13.5c-1 3.2 0 7.5 3 7.5s3.2-3.2 2-6.3-4-4.2-5-1.2z"/><circle cx="9.5" cy="6.5" r="1.6"/><circle cx="13.5" cy="5" r="1.4"/><circle cx="16.5" cy="7" r="1.2"/><circle cx="18" cy="10.3" r="1"/></svg></span>
-        <span class="tag">Feet</span>
-        <h3>Weight is one factor in heel pain</h3>
-        <p>Combining it with stretching and insoles is recommended.</p>
+      <div class="pain-box mine">
+        <h3>My experience<small>One person’s story</small></h3>
+        <p>My heel pain wouldn’t go away, and I was diagnosed with plantar fasciitis. Even shockwave therapy didn’t relieve it. The turning point was losing weight and doing rehab. Little by little, the pain eased.</p>
       </div>
     </div>
-    <p class="note" style="text-align:center;margin-top:14px">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/15986358/" target="_blank" rel="noopener">Arthritis Rheum 2005</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/24065013/" target="_blank" rel="noopener">JAMA 2013 (IDEA trial)</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/20007994/" target="_blank" rel="noopener">Am J Epidemiol 2010</a> / <a href="https://pubmed.ncbi.nlm.nih.gov/38037331/" target="_blank" rel="noopener">JOSPT 2023</a></p>
-
-    <div class="more-box">
-    <div class="story" style="margin-top:34px">
-      <h3 class="mincho" style="color:var(--umi-deep);font-size:21px;margin-bottom:12px">My story | Plantar fasciitis (personal experience)</h3>
-      <p>My heel pain wouldn't go away, and I was diagnosed with plantar fasciitis. Even shockwave therapy didn't relieve it. The turning point was losing weight and doing rehab. Little by little the pain eased, and I felt firsthand what the research says.</p>
-      <div class="note">
-        <h3>What I want to share as a pharmacist</h3>
-        <ul>
-          <li>Losing weight is something "you can do yourself" to reduce the strain on your knees, back, and feet</li>
-          <li>It's important to combine it with rehab and treatment</li>
-          <li>If pain persists, you feel numbness, or pain suddenly becomes severe, see an orthopedist</li>
-        </ul>
-      </div>
-    </div>
-    </div>
-    <p class="note-more more-wrap"><button type="button" class="note-more-btn more-btn" aria-expanded="false" data-open="Read my own story" data-close="Close"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span><span class="label">Read my own story</span></button></p>
+    <p class="note" style="text-align:center;margin-top:14px">If pain persists, you feel numbness, or pain suddenly becomes severe, see an orthopedist.</p>
   </div>
 </section>
 
