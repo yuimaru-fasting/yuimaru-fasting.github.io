@@ -69,6 +69,7 @@ a{color:inherit}
 .hero-title .row>span{display:inline-block;opacity:0;transform:translateY(.5em);animation:fadeUp .7s forwards}
 .hero-title .row:last-child>span{color:var(--umi)}
 .hero-copy{margin-top:28px;font-size:clamp(15px,2.2vw,19px);font-weight:500;opacity:0;animation:fadeUp 1s 1.7s forwards}
+.hero-theme{display:block;margin-bottom:10px;font-size:clamp(21px,3.6vw,34px);font-weight:900;line-height:1.5;color:var(--kusa)}
 .hero-copy em{font-style:normal;color:var(--sango);font-weight:700}
 .scroll-cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;font-size:10px;letter-spacing:.3em;color:var(--hai)}
 .scroll-cue i{width:1px;height:46px;background:var(--line);position:relative;overflow:hidden}
