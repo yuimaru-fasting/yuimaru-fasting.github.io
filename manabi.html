@@ -11,13 +11,13 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>教科とつながる薬学｜ぬちぐすいデータラボ</title>
-<meta property="og:title" content="教科とつながる薬学｜沖縄を題材に、授業と薬学のつながりを中高生向けにやさしく解説">
-<meta property="og:description" content="ハブの血清、泡盛、島豆腐、離島の医療、"26ショック"。沖縄の身近な題材から、理科・化学・保健・社会・英語・数学が薬学とどうつながるかを、沖縄の薬剤師が中高生向けにやさしく解説します。">
+<title>小中高校生のための 教科とつながる薬学｜ぬちぐすいデータラボ</title>
+<meta property="og:title" content="教科とつながる薬学｜沖縄を題材に、授業と薬学のつながりを小中高校生向けにやさしく解説">
+<meta property="og:description" content="ハブの血清、泡盛、島豆腐、離島の医療、"26ショック"。沖縄の身近な題材から、理科・化学・保健・社会・英語・数学が薬学とどうつながるかを、沖縄の薬剤師が小中高校生向けにやさしく解説します。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://yuimaru-fasting.github.io/manabi.html">
 <meta property="og:site_name" content="ぬちぐすいデータラボ">
-<meta name="description" content="ハブの血清、泡盛、島豆腐、離島の医療、"26ショック"。沖縄の身近な題材から、理科・化学・保健・社会・英語・数学が薬学とどうつながるかを、沖縄の薬剤師が中高生向けにやさしく解説します。">
+<meta name="description" content="ハブの血清、泡盛、島豆腐、離島の医療、"26ショック"。沖縄の身近な題材から、理科・化学・保健・社会・英語・数学が薬学とどうつながるかを、沖縄の薬剤師が小中高校生向けにやさしく解説します。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -136,6 +136,7 @@
   /* できること */
   .todo{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   @media(max-width:820px){.todo{grid-template-columns:1fr}}
+  .todo .panel + .panel{margin-top:0}
   .todo .panel h3{font-size:18px}
   .todo .icon{font-size:30px;line-height:1;margin-bottom:6px}
 
@@ -179,12 +180,13 @@
 
 <nav>
   <div class="wrap">
-    <a href="./" class="logo"><img src="logo-mark.png?v=28" alt="" width="36" height="36"><span class="logo-txt"><b>ぬちぐすいデータラボ</b><small>Nuchigusui Data Lab</small></span></a>
+    <div class="logo"><a href="philosophy.html#logo" aria-label="ロゴの由来を見る" title="ロゴの由来を見る" style="display:flex;flex-shrink:0"><img src="logo-mark.png?v=28" alt="" width="36" height="36"></a><a href="./" style="color:inherit;text-decoration:none"><span class="logo-txt"><b>ぬちぐすいデータラボ</b><small>Nuchigusui Data Lab</small></span></a></div>
     <a href="./" class="back">トップページへ</a>
   </div>
   <div class="toc">
     <ul>
       <li><a href="#first">はじめに大事なこと</a></li>
+      <li><a href="#kamishibai">小学生のみなさんへ</a></li>
       <li><a href="#autophagy">オートファジーとは</a></li>
       <li><a href="#kyouka">沖縄で見る教科と薬学</a></li>
       <li><a href="#wakagaeri">「若返り」はほんと？</a></li>
@@ -199,9 +201,10 @@
 
 <header class="hero">
   <div class="wrap">
-    <span class="eyebrow">中高生のための特設ページ</span>
-    <h1>授業で習うことは、<br><span class="aka">薬学</span>につながっている</h1>
+    <span class="eyebrow">小中高校生のための特設ページ</span>
+    <h1>授業でならうことは、<br><span class="aka">科学</span>につながっている</h1>
     <p class="lead">島の恵みは、学びの入り口。<br>ハブ、泡盛、島豆腐、離島の医療。<br>沖縄の身近な題材から、理科・化学・保健・社会・英語・数学が、<br>薬学とどうつながるかを紹介します。</p>
+    <p class="who"><a href="#kamishibai">小学生のみなさんはこちら</a>　／　<a href="#kyouka">中学生・高校生のみなさんはこちら</a></p>
     <p class="who">文：沖縄の薬剤師（ぬちぐすいデータラボ）</p>
   </div>
 </header>
@@ -213,13 +216,48 @@
   <div class="wrap">
     <div class="caution">
       <h2>⚠ はじめに、いちばん大事なこと</h2>
-      <p>このページは「体のしくみを知る」ためのものです。<b class="mk">中学生・高校生のみなさんは、断食（食事をぬくこと）はしないでください。</b></p>
+      <p>このページは「体のしくみを知る」ためのものです。<b class="mk">小学生・中学生・高校生のみなさんは、<ruby>断食<rt>だんじき</rt></ruby>（食事をぬくこと）はしないでください。</b></p>
       <ul>
-        <li>成長期の体は、骨・筋肉・脳・血をつくるために、大人よりたくさんの栄養を必要としています。</li>
+        <li><ruby>成長期<rt>せいちょうき</rt></ruby>の体は、骨・筋肉・脳・血をつくるために、大人よりたくさんの栄養を必要としています。</li>
         <li>食事をぬくと、集中力が落ちたり、部活中に体調をくずしたりすることがあります。</li>
         <li>オートファジーは、<b>食事をぬかなくても</b>、ふだんから細胞の中ではたらいています。</li>
         <li>「やせなきゃ」と思いつめたり、食べることがつらく感じたりしたら、ひとりで抱えずに家族・保健室の先生・医師に相談してください。</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 小学生のみなさんへ -->
+<section id="kamishibai">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="en">FOR ELEMENTARY SCHOOL</span>
+      <h2>小学生のみなさんへ</h2>
+      <p>まずは<ruby>紙芝居<rt>かみしばい</rt></ruby>から。目に見えない小さな生きもの「<ruby>酵母<rt>こうぼ</rt></ruby>」のおはなし</p>
+    </div>
+    <figure class="movie-solo">
+      <video controls playsinline preload="metadata" src="videos/kobo-no-puku-okinawa.mp4#t=0.5" aria-label="酵母の科学の紙芝居"></video>
+      <figcaption>約2分40秒・音が出ます</figcaption>
+    </figure>
+    <div class="todo" style="margin-top:28px">
+      <div class="panel">
+        <div class="icon" aria-hidden="true">🍚</div>
+        <h3>ごはんは、体の中でどうなるの？</h3>
+        <p>口でかんで、<ruby>胃<rt>い</rt></ruby>や<ruby>小腸<rt>しょうちょう</rt></ruby>で細かくして、体にとりこみます。これが「<ruby>消化<rt>しょうか</rt></ruby>」と「<ruby>吸収<rt>きゅうしゅう</rt></ruby>」。よくかむと、消化のたすけになります。</p>
+        <p class="src"><b>習うところ：</b>6年生の理科「人の体のつくりとはたらき」</p>
+      </div>
+      <div class="panel">
+        <div class="icon" aria-hidden="true">💪</div>
+        <h3><ruby>島豆腐<rt>しまどうふ</rt></ruby>は、体をつくる食べもの</h3>
+        <p>島豆腐には「タンパク質」がたっぷり。<ruby>筋肉<rt>きんにく</rt></ruby>や<ruby>血<rt>ち</rt></ruby>など、体をつくるもとになります。大きくなるみなさんには、毎日の3食が大切です。</p>
+        <p class="src"><b>習うところ：</b>5・6年生の家庭科「<ruby>栄養<rt>えいよう</rt></ruby>を考えた食事」</p>
+      </div>
+      <div class="panel">
+        <div class="icon" aria-hidden="true">💊</div>
+        <h3><ruby>薬<rt>くすり</rt></ruby>は、おうちの人といっしょに</h3>
+        <p>薬は、飲む<ruby>量<rt>りょう</rt></ruby>と時間が決まっています。自分だけで飲んだり、友だちにあげたりしないでね。わからないことは、<ruby>薬剤師<rt>やくざいし</rt></ruby>に聞いてください。</p>
+        <p class="src"><b>つながる学び：</b>6年生の体育（<ruby>保健<rt>ほけん</rt></ruby>）「病気の<ruby>予防<rt>よぼう</rt></ruby>」</p>
+      </div>
     </div>
   </div>
 </section>
@@ -269,26 +307,12 @@
 </section>
 
 <!-- 教科と薬学のつながり -->
-<section id="kamishibai">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="en">SCIENCE KAMISHIBAI</span>
-      <h2>こども向け　科学の紙芝居</h2>
-      <p>目に見えない小さな生きもの「酵母」のおはなし</p>
-    </div>
-    <figure class="movie-solo">
-      <video controls playsinline preload="metadata" src="videos/kobo-no-puku-okinawa.mp4#t=0.5" aria-label="酵母の科学の紙芝居"></video>
-      <figcaption>約2分40秒・音が出ます</figcaption>
-    </figure>
-  </div>
-</section>
-
 <section id="kyouka">
   <div class="wrap">
     <div class="sec-head">
       <span class="en">OKINAWA × SUBJECTS × PHARMACY</span>
       <h2>沖縄で見る、授業と薬学のつながり</h2>
-      <p>沖縄の身近なものを、教科ごとに見てみよう</p>
+      <p>中学生・高校生のみなさんへ。沖縄の身近なものを、教科ごとに見てみよう</p>
     </div>
 
     <div class="subjects">
@@ -493,7 +517,7 @@
   <div class="wrap">
     <div class="sec-head">
       <span class="en">FOR YOU</span>
-      <h2>中高生が、今日からできること</h2>
+      <h2>小中高校生が、今日からできること</h2>
       <p>食事をぬかなくても、細胞をいたわる生活はできる</p>
     </div>
     <div class="todo">
@@ -579,7 +603,7 @@
 
 <footer>
   <div class="wrap">
-    <p class="disc"><strong>ご注意：</strong>このページは、体のしくみを学ぶための一般的な情報です。中学生・高校生など成長期の方に、断食や食事制限をすすめるものではありません。体調や食事について気になることがあれば、家族や学校の先生、医師・薬剤師・管理栄養士に相談してください。</p>
+    <p class="disc"><strong>ご注意：</strong>このページは、体のしくみを学ぶための一般的な情報です。小学生・中学生・高校生など成長期の方に、断食や食事制限をすすめるものではありません。体調や食事について気になることがあれば、家族や学校の先生、医師・薬剤師・管理栄養士に相談してください。</p>
     <p style="margin-bottom:6px">当サイトでは、アクセス状況の把握のためGoogleアナリティクスを利用しています。</p>
     <p style="margin-bottom:6px;font-weight:700">島の恵みを、命の薬に。</p>
     <p>© 2026 ぬちぐすいデータラボ</p>
