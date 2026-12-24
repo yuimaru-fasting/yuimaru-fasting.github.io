@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="top.css?v=13">
+<link rel="stylesheet" href="top.css?v=14">
 <link rel="icon" href="logo-mark.png?v=28" type="image/png">
 </head>
 <body>
@@ -153,6 +153,20 @@
   </div>
 </section>
 
+<!-- Instagram：insta.json に投稿のURLを入れると表示されます（空のあいだは非表示） -->
+<section class="sec insta" id="instagram" hidden>
+  <div class="wrap">
+    <p class="label fade">INSTAGRAM</p>
+    <div class="insta-head">
+      <h2 class="big fade">Posts and reels on Instagram</h2>
+      <div class="insta-nav"><button type="button" id="instaPrev" aria-label="Previous post">←</button><button type="button" id="instaNext" aria-label="Next post">→</button></div>
+    </div>
+    <div class="insta-track" id="instaTrack" tabindex="0" role="region" aria-label="Posts and reels on Instagram"></div>
+    <a class="arrow-link" id="instaMore" target="_blank" rel="noopener">See more on Instagram</a>
+    <p class="insta-note">Posts are shown using the embed feature of Instagram (Meta). Viewing them sends browsing information to Meta.</p>
+  </div>
+</section>
+
 <!-- 運営 -->
 <section class="sec sec-tint" id="about">
   <div class="wrap about">
@@ -170,7 +184,7 @@
       <dt>Qualifications</dt><dd>Pharmacist, Health Supervisor (occupational health) / training in nutrition, emergency care and clinical research</dd>
       <dt>Activities</dt><dd>Sharing my 16-hour fasting experience / health information / learning content for elementary to high school students / website building on request</dd>
       <dt>Sales</dt><dd>We do not sell or promote products such as enzyme drinks, protein powders or supplements.</dd>
-      <dt>Find us</dt><dd><a href="https://note.com/ichariba_fasting" target="_blank" rel="noopener">note</a></dd>
+      <dt>Find us</dt><dd><a href="https://note.com/ichariba_fasting" target="_blank" rel="noopener">note</a> / <a href="https://www.instagram.com/nuchigusui.datalab/" target="_blank" rel="noopener">Instagram</a></dd>
       <dt>What we value</dt><dd>Accurately and steadily, moving forward. We check the data and evidence one by one, and move forward step by step.</dd>
     </dl>
   </div>
@@ -203,9 +217,10 @@
 <script>
 window.TOP_LANG = {
   noteEmpty: "Articles are coming soon. They will appear here automatically.",
+  instaOpen: "View on Instagram",
   menuOpen: "Open menu", menuClose: "Close menu"
 };
 </script>
-<script src="top.js"></script>
+<script src="top.js?v=2"></script>
 </body>
 </html>

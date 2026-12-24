@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="top.css?v=13">
+<link rel="stylesheet" href="top.css?v=14">
 <link rel="icon" href="logo-mark.png?v=28" type="image/png">
 </head>
 <body>
@@ -153,6 +153,20 @@
   </div>
 </section>
 
+<!-- Instagram：insta.json に投稿のURLを入れると表示されます（空のあいだは非表示） -->
+<section class="sec insta" id="instagram" hidden>
+  <div class="wrap">
+    <p class="label fade">INSTAGRAM</p>
+    <div class="insta-head">
+      <h2 class="big fade">Instagramの投稿と動画</h2>
+      <div class="insta-nav"><button type="button" id="instaPrev" aria-label="前の投稿へ">←</button><button type="button" id="instaNext" aria-label="次の投稿へ">→</button></div>
+    </div>
+    <div class="insta-track" id="instaTrack" tabindex="0" role="region" aria-label="Instagramの投稿と動画"></div>
+    <a class="arrow-link" id="instaMore" target="_blank" rel="noopener">Instagramをもっと見る</a>
+    <p class="insta-note">投稿の表示には、Instagram（Meta社）の埋め込み機能を利用しています。表示すると、閲覧の情報がMeta社に送られます。</p>
+  </div>
+</section>
+
 <!-- 運営 -->
 <section class="sec sec-tint" id="about">
   <div class="wrap about">
@@ -170,7 +184,7 @@
       <dt>資格</dt><dd>薬剤師、衛生管理者／栄養・救急・臨床研究の研修</dd>
       <dt>活動内容</dt><dd>16時間断食の経験のシェア／健康情報の発信／小中高校生向けの学びの発信／ホームページ制作の受託</dd>
       <dt>販売について</dt><dd>酵素ドリンク・プロテイン・サプリなどの商品販売や勧誘はおこなっていません。</dd>
-      <dt>発信</dt><dd><a href="https://note.com/ichariba_fasting" target="_blank" rel="noopener">note</a></dd>
+      <dt>発信</dt><dd><a href="https://note.com/ichariba_fasting" target="_blank" rel="noopener">note</a>／<a href="https://www.instagram.com/nuchigusui.datalab/" target="_blank" rel="noopener">Instagram</a></dd>
       <dt>大切にしていること</dt><dd>正確に、着実に、前へ。データと根拠を一つずつ確かめながら、一歩ずつ着実に前へすすめていきます。</dd>
     </dl>
   </div>
@@ -203,9 +217,10 @@
 <script>
 window.TOP_LANG = {
   noteEmpty: "記事は準備中です。公開したら、ここに自動で表示されます。",
+  instaOpen: "Instagramで見る",
   menuOpen: "メニューを開く", menuClose: "メニューを閉じる"
 };
 </script>
-<script src="top.js"></script>
+<script src="top.js?v=2"></script>
 </body>
 </html>

@@ -86,4 +86,54 @@
       watch(c);
     });
   })();
+
+  /* Instagram：insta.json の投稿・リールを横スライドで見せる（空なら非表示のまま） */
+  (async function(){
+    const sec = document.getElementById("instagram");
+    if (!sec) return;
+    let data = {};
+    try {
+      const res = await fetch("insta.json", {cache: "no-cache"});
+      if (res.ok) data = await res.json();
+    } catch (e) {}
+    /* 投稿のURLだけを取り出す（共有用の ?igsh=… などは外す） */
+    const urls = (data.posts || []).map(u => {
+      const m = String(u).match(/instagram\.com\/(?:[\w.]+\/)?(?:p|reels?|tv)\/([\w-]+)/);
+      return m && `https://www.instagram.com/p/${m[1]}/`;
+    }).filter(Boolean);
+    if (!urls.length) return;
+
+    const track = document.getElementById("instaTrack");
+    track.innerHTML = urls.map(u => `<div class="insta-item"><blockquote class="instagram-media" data-instgrm-permalink="${u}" data-instgrm-version="14"><a href="${u}" target="_blank" rel="noopener">${L.instaOpen || "Instagram"}</a></blockquote></div>`).join("");
+    const more = document.getElementById("instaMore");
+    if (/^[\w.]+$/.test(data.account || "")) more.href = `https://www.instagram.com/${data.account}/`;
+    else more.hidden = true, more.style.display = "none";
+    sec.hidden = false;
+
+    const prev = document.getElementById("instaPrev"), next = document.getElementById("instaNext");
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      prev.parentElement.hidden = max < 4;
+      prev.disabled = track.scrollLeft < 4;
+      next.disabled = track.scrollLeft > max - 4;
+    };
+    const move = dir => track.scrollBy({left: dir * (track.firstElementChild.offsetWidth + 24),
+      behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"});
+    prev.addEventListener("click", () => move(-1));
+    next.addEventListener("click", () => move(1));
+    track.addEventListener("scroll", update, {passive: true});
+    addEventListener("resize", update); update();
+
+    /* 埋め込み用の部品は、コーナーが近づいてから読み込む */
+    const load = () => {
+      const s = document.createElement("script");
+      s.async = true; s.src = "https://www.instagram.com/embed.js";
+      document.body.appendChild(s);
+    };
+    if (!("IntersectionObserver" in window)) return load();
+    const near = new IntersectionObserver(es => {
+      if (es.some(e => e.isIntersecting)) { near.disconnect(); load(); }
+    }, {rootMargin: "600px 0px"});
+    near.observe(sec);
+  })();
 })();
