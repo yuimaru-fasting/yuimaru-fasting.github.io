@@ -169,6 +169,11 @@ a.prog-go{text-decoration:none}
 .insta-item{flex:0 0 min(400px,100%);min-width:0;scroll-snap-align:start}
 .insta-item .instagram-media{width:100%!important;min-width:0!important;max-width:none!important;margin:0!important}
 .insta-item blockquote{display:grid;place-items:center;min-height:420px;border:1px solid var(--line);border-radius:20px;font-weight:700}
+.insta-video{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff}
+.insta-video video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.insta-video .body{padding:16px 18px 20px}
+.insta-video h3{font-size:15px;line-height:1.6;color:var(--umi-deep)}
+.insta-video .body a{font-size:13px;font-weight:700;color:var(--kusa)}
 .insta-note{font-size:11px;color:var(--hai);margin-top:18px}
 
 /* 運営 */

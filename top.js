@@ -96,15 +96,27 @@
       const res = await fetch("insta.json", {cache: "no-cache"});
       if (res.ok) data = await res.json();
     } catch (e) {}
-    /* 投稿のURLだけを取り出す（共有用の ?igsh=… などは外す） */
-    const urls = (data.posts || []).map(u => {
-      const m = String(u).match(/instagram\.com\/(?:[\w.]+\/)?(?:p|reels?|tv)\/([\w-]+)/);
-      return m && `https://www.instagram.com/p/${m[1]}/`;
+    /* 投稿のURLだけを取り出す（共有用の ?igsh=… などは外す）。video があれば、その動画をHPで直接流す */
+    const posts = (data.posts || []).map(p => {
+      const o = typeof p === "string" ? {url: p} : (p || {});
+      const m = String(o.url).match(/instagram\.com\/(?:[\w.]+\/)?(?:p|reels?|tv)\/([\w-]+)/);
+      return m && Object.assign({}, o, {url: `https://www.instagram.com/p/${m[1]}/`});
     }).filter(Boolean);
-    if (!urls.length) return;
+    if (!posts.length) return;
 
     const track = document.getElementById("instaTrack");
-    track.innerHTML = urls.map(u => `<div class="insta-item"><blockquote class="instagram-media" data-instgrm-permalink="${u}" data-instgrm-version="14"><a href="${u}" target="_blank" rel="noopener">${L.instaOpen || "Instagram"}</a></blockquote></div>`).join("");
+    const esc = t => String(t || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const en = document.documentElement.lang === "en";
+    const open = L.instaOpen || "Instagram";
+    track.innerHTML = posts.map(p => {
+      const title = esc(en && p.title_en || p.title);
+      return `<div class="insta-item">` + (p.video
+        ? `<div class="insta-video"><video controls playsinline preload="none" src="${esc(p.video)}" poster="${esc(p.poster)}" aria-label="${title}"></video><div class="body"><h3>${title}</h3><a href="${p.url}" target="_blank" rel="noopener">${open}</a></div></div>`
+        : `<blockquote class="instagram-media" data-instgrm-permalink="${p.url}" data-instgrm-version="14"><a href="${p.url}" target="_blank" rel="noopener">${open}</a></blockquote>`) + `</div>`;
+    }).join("");
+    /* 1本を再生したら、ほかの動画は止める */
+    const vs = [...track.querySelectorAll("video")];
+    vs.forEach(v => v.addEventListener("play", () => vs.forEach(o => { if (o !== v) o.pause(); })));
     const more = document.getElementById("instaMore");
     if (/^[\w.]+$/.test(data.account || "")) more.href = `https://www.instagram.com/${data.account}/`;
     else more.hidden = true, more.style.display = "none";
@@ -125,6 +137,7 @@
     addEventListener("resize", update); update();
 
     /* 埋め込み用の部品は、コーナーが近づいてから読み込む */
+    if (!track.querySelector(".instagram-media")) return;
     const load = () => {
       const s = document.createElement("script");
       s.async = true; s.src = "https://www.instagram.com/embed.js";

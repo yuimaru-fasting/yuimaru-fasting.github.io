@@ -1,8 +1,20 @@
 {
   "account": "nuchigusui.datalab",
   "posts": [
-    "https://www.instagram.com/reel/DhVSISYif1K/",
-    "https://www.instagram.com/reel/DhTU1PdCJ3W/",
+    {
+      "url": "https://www.instagram.com/reel/DhVSISYif1K/",
+      "video": "videos/beniimo-kamishibai.mp4",
+      "poster": "videos/beniimo-kamishibai.jpg",
+      "title": "べにくんといもちゃんの かがくかみしばい",
+      "title_en": "Beni-kun and Imo-chan's Science Picture Show (in Japanese)"
+    },
+    {
+      "url": "https://www.instagram.com/reel/DhTU1PdCJ3W/",
+      "video": "videos/kobo-no-puku-movie.mp4",
+      "poster": "videos/kobo-no-puku-movie.jpg",
+      "title": "こうぼの プクと ふしぎな あわ",
+      "title_en": "Puku the Yeast and the Mysterious Bubbles (in Japanese)"
+    },
     "https://www.instagram.com/p/DhTTAnznzlx/"
   ]
 }
