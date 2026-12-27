@@ -2,10 +2,18 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ぬちぐすいデータラボ</title>
-<link rel="canonical" href="https://yuimaru-fasting.github.io/">
-<meta http-equiv="refresh" content="0; url=./">
-<script>location.replace("./" + location.hash);</script>
+<link rel="canonical" href="https://nuchigusui-datalab.github.io/">
+<script>
+/* 新しいアドレスの同じページへ移る。島めぐりアプリの記録があれば、一緒に渡す（サーバーには送られない） */
+(function(){
+  var N = "https://nuchigusui-datalab.github.io/", p = "", d = null;
+  try { d = localStorage.getItem("nuchigusuiIslandHop.v1"); } catch(e){}
+  location.replace(d ? N + "shima-quest.html#move=" + encodeURIComponent(d) + "&next=" + p + location.hash : N + p + location.search + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://nuchigusui-datalab.github.io/"></noscript>
 </head>
-<body><p><a href="./">ぬちぐすいデータラボのトップページへ</a></p></body>
+<body style="font-family:sans-serif;text-align:center;padding:60px 20px;line-height:2"><p>ホームページのアドレスが新しくなりました。自動で移ります。</p><p><a href="https://nuchigusui-datalab.github.io/">新しいページへ</a></p></body>
 </html>
